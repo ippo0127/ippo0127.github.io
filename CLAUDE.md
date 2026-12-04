@@ -46,6 +46,7 @@
 - 日本語の文章は「，」「．」で区切る（論文コメントに合わせる）。ラベルの後ろは全角の「：」。
 - 自己紹介は「**ラベル**: 内容」の形で1行ずつ書く（日本語版は「**ラベル**：内容」）。
 - 資料の PDF は `static/files/` に `YYYY-MM-<会の短い名前>-slides.pdf`（原稿は `-draft.pdf`、ポスターは `-poster.pdf`）という名前で置き、data には `/files/<ファイル名>` と書く。Google Drive や研究会のサイトなど、外部の場所にだけ置くことはしない（スライド・原稿・ポスターはすべてここで管理する）。
+- スライドの PDF は、`\uncover` や `\pause` で途中まで見せるページを除いた版を置く（各スライドの最後の状態だけ）。Beamer なら `\documentclass[handout]{beamer}` でコンパイルするか、`swift scripts/drop-overlay-pages.swift --write <出力フォルダ> <PDF>` で途中のページを取り除く。
 
 ## 数式
 
