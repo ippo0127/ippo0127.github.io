@@ -17,8 +17,8 @@
 | 経歴（CV） | `content/cv.en.md`, `content/cv.ja.md` |
 | スライドなどの PDF | `static/files/`（`static/files/a.pdf` → `/files/a.pdf` で公開される） |
 | 論文の証明動画（HTML） | `static/movies/`（論文の `movies:` に載せる。元のファイルは `~/Documents/論文/<論文>/movies/site/`） |
-| arXiv digest（平日に毎日、クラウドの定期実行が自動で追加） | `data/arxiv/<発表日>.json`（`scripts/arxiv_digest.py` が作る。選ぶ基準は `docs/automation/arxiv-digest.md`） |
-| 研究会情報（毎週、クラウドの定期実行が自動で更新） | `data/events.yaml`（書き方と基準は `docs/automation/events.md`） |
+| arXiv digest（平日に毎日、この Mac の定期実行が自動で追加） | `data/arxiv/<発表日>.json`（`scripts/arxiv_digest.py` が作る。選ぶ基準は `docs/automation/arxiv-digest.md`） |
+| 研究会情報・セミナー講演（毎週、この Mac の定期実行が自動で更新） | `data/events.yaml`（書き方と基準は `docs/automation/events.md`） |
 | 写真 | `static/images/profile.jpg` |
 | メールアドレス・写真のパス | `hugo.toml` の `[params]` |
 | 色・フォント・レイアウト | `assets/css/style.css`, `layouts/` |

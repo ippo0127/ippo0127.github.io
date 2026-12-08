@@ -1,5 +1,5 @@
-# 研究会情報（Events ページ）の一覧。毎週クラウドの定期実行（Claude）が更新する。
-# 書き方と基準は docs/automation/events.md を参照。開始日の順に並べ、seminar は末尾にまとめる。
+# 研究会情報（Events ページ）の一覧。毎週この Mac の定期実行（Claude）が更新する。
+# 書き方と基準は docs/automation/events.md を参照。研究会・スクールは開始日の順、その後に talk（日付の順）、最後に seminar。
 
 - title: "Geometry and Topology 2026"
   kind: workshop
@@ -156,6 +156,17 @@
   note_ja: "高次形式・高次群・非可逆な対称性，アノマリー，量子状態のトポロジカルな族についての ICTS の討論会．大学院の上級生，ポスドク，研究者が対象．"
   checked: 2026-12-08
 
+- title: "Quantum error correction and topological phases (intensive lectures)"
+  title_ja: "集中講義：量子誤り訂正とトポロジカル相"
+  kind: school
+  start: 2027-03-08
+  end: 2027-03-10
+  place: "Kyoto, Japan"
+  place_ja: "京都（日本）"
+  url: "https://www.yukawa.kyoto-u.ac.jp/seminar/s53721"
+  note: "Lectures at YITP by Ryohei Kobayashi (University of Tokyo) on quantum error correction and its relation to topological order, anyons, logical gates and generalized symmetries, and mixed-state phases; the announcement is in Japanese."
+  note_ja: "小林良平氏（東京大学）による基研での集中講義．量子誤り訂正と，トポロジカル秩序・エニオン，論理ゲートと一般化対称性，混合状態の相との関わりを扱う．"
+  checked: 2026-12-08
 - title: "KMI-Math School 2027"
   kind: school
   start: 2027-03-16
@@ -364,6 +375,177 @@
   note_ja: "弦理論のいちばん大きな国際年次研究会．公式ページはまだなく，日程は String Theory Wiki による．"
   checked: 2026-12-08
 
+- title: "Spin link homology and equivariant categorification"
+  kind: talk
+  speaker: "Ben Elias (University of Oregon)"
+  series: "Tokyo-Nagoya Algebra Seminar"
+  series_ja: "東京名古屋代数セミナー"
+  start: 2026-12-09
+  time: "9:00 JST"
+  place: "Online"
+  place_ja: "オンライン"
+  url: "https://www.ms.u-tokyo.ac.jp/seminar/2026/sem26-234_e.html"
+  checked: 2026-12-08
+- title: 'Galois-theoretic insights into $\hat{Z}$-invariants'
+  kind: talk
+  speaker: "Shoma Sugimoto (Caltech)"
+  series: "Higher structures in geometry and mathematical physics (RIMS)"
+  start: 2026-12-09
+  time: "10:30 JST"
+  place: "Kyoto, Japan"
+  place_ja: "京都（日本）"
+  url: "https://www.kurims.kyoto-u.ac.jp/en/seminar/seminar-ikeda.html"
+  checked: 2026-12-08
+- title: "Complex conformal field theories and their defects"
+  kind: talk
+  speaker: "Yuma Furuta (Institute for Advanced Study, Kyushu University)"
+  series: "Kyoto University Particle Theory Seminar"
+  start: 2026-12-09
+  time: "15:30 JST"
+  place: "Kyoto, Japan"
+  place_ja: "京都（日本）"
+  url: "https://www-gauge.scphys.kyoto-u.ac.jp/seminar/seminar.html"
+  checked: 2026-12-08
+- title: "A Semiclassical Limit of Large-Colour State Sums for Semisimple Lie Algebras"
+  kind: talk
+  speaker: "Atushide Nagasaka (Graduate School of Mathematical Sciences, The University of Tokyo)"
+  series: "iTHEMS Math Seminar"
+  series_ja: "iTHEMS数学セミナー"
+  start: 2026-12-11
+  time: "15:00 JST"
+  place: "Wako, Japan / Online"
+  place_ja: "和光（日本）／オンライン"
+  url: "https://ithems.riken.jp/en/events/a-semiclassical-limit-of-large-colour-state-sums-for-semisimple-lie-algebras"
+  checked: 2026-12-08
+- title: "Drinfeld associators and the Kashiwara-Vergne problem in higher genera"
+  kind: talk
+  speaker: "Toyo Taniguchi (The University of Tokyo)"
+  series: "Tuesday Seminar on Topology"
+  series_ja: "トポロジー火曜セミナー"
+  start: 2026-12-15
+  time: "16:00 JST"
+  place: "Tokyo, Japan / Online"
+  place_ja: "東京（日本）／オンライン"
+  url: "https://www.ms.u-tokyo.ac.jp/seminar/2026/sem26-227_e.html"
+  checked: 2026-12-08
+- title: "On Higher-Rank Instanton Gauge Theory"
+  kind: talk
+  speaker: "Nobuo Iida (Kavli IPMU)"
+  series: "Kavli IPMU GTM Seminar"
+  start: 2026-12-17
+  time: "15:30 JST"
+  place: "Kashiwa, Japan"
+  place_ja: "柏（日本）"
+  url: "https://research.ipmu.jp/seminar/?seminar_id=3675"
+  checked: 2026-12-08
+- title: "On OpenAI's disproof of the 4-dimensional smooth Poincaré conjecture"
+  kind: talk
+  speaker: "Taketo Sano (RIKEN iTHEMS)"
+  series: "AI in Mathematical Research WG Seminar"
+  series_ja: "AI in Mathematical Research WG セミナー"
+  start: 2026-12-18
+  time: "16:00 JST"
+  place: "Wako, Japan / Online"
+  place_ja: "和光（日本）／オンライン"
+  url: "https://ithems.riken.jp/en/events/on-openais-disproof-of-the-4-dimensional-smooth-poincare-conjecture"
+  checked: 2026-12-08
+- title: "Differential Anderson duals and classification of invertible QFTs"
+  kind: talk
+  speaker: "Mayuko Yamashita (Perimeter Institute for Theoretical Physics)"
+  series: "RFCMP2026 Mini Workshop on Invertible Quantum Field Theories"
+  start: 2026-12-22
+  end: 2026-12-23
+  place: "Kyoto, Japan / Online"
+  place_ja: "京都（日本）／オンライン"
+  url: "https://indico.global/event/19157/"
+  note: "Lectures over two days at YITP on the Yonekura–Yamashita differential models of Anderson duals, the Freed–Hopkins classification, and anomalies; registration on the page."
+  note_ja: "米倉–山下の Anderson 双対の微分モデル，Freed–Hopkins の分類，anomaly との関係についての，基研での2日間の講義．参加登録はページから．"
+  checked: 2026-12-08
+- title: "Bootstrapping Wilson lines in Critical Bosonic QED3"
+  kind: talk
+  speaker: "Toshiki Onagi (YITP, Kyoto University)"
+  series: "Rikkyo Theoretical Physics Colloquium"
+  series_ja: "理論物理学コロキウム（素粒子）"
+  start: 2026-12-22
+  place: "Tokyo, Japan"
+  place_ja: "東京（日本）"
+  url: "https://www2.rikkyo.ac.jp/grp/itp/jp/jp_events.html"
+  checked: 2026-12-08
+- title: "Numerical tests of APS eta-invariant phase and continuum chiral fermions coupled to lattice gauge fields"
+  kind: talk
+  speaker: "Tatsuhiro Misumi (Kindai University)"
+  series: "Nagoya University E-lab Seminar"
+  start: 2027-01-12
+  time: "17:00 JST"
+  place: "Nagoya, Japan"
+  place_ja: "名古屋（日本）"
+  url: "https://www.eken.phys.nagoya-u.ac.jp/seminar/detail/261"
+  checked: 2026-12-08
+- title: "Exact module categories over the representation category of small quantum $SL_2$"
+  kind: talk
+  speaker: "Kenichi Shimizu (Shibaura Institute of Technology)"
+  series: "iTHEMS Math Seminar"
+  series_ja: "iTHEMS数学セミナー"
+  start: 2027-01-14
+  time: "14:00 JST"
+  place: "Wako, Japan"
+  place_ja: "和光（日本）"
+  url: "https://ithems.riken.jp/en/events/exact-module-categories-over-the-representation-category-of-small-quantum-sl-2"
+  checked: 2026-12-08
+- title: "Numerical tests of APS eta-invariant phase and continuum chiral fermions coupled to lattice gauge fields"
+  kind: talk
+  speaker: "Tatsuhiro Misumi (Kindai University)"
+  series: "iTHEMS Theoretical Physics Seminar"
+  series_ja: "iTHEMS理論物理学セミナー"
+  start: 2027-01-18
+  end: 2027-01-19
+  time: "10:00 JST"
+  place: "Wako, Japan / Online"
+  place_ja: "和光（日本）／オンライン"
+  url: "https://ithems.riken.jp/en/events/numerical-tests-of-aps-eta-invariant-phase-and-continuum-chiral-fermions-coupled-to-lattice-gauge-fields"
+  checked: 2026-12-08
+- title: "Recent and Future Context for Mathematical Physics (RFCMP)"
+  kind: seminar
+  place: "Online"
+  place_ja: "オンライン"
+  url: "https://t2sp.github.io/RFCMP"
+  note: "Japan-based series for graduate students and early-career researchers on mathematics for QFT and topological phases (TQFT, anomalies, generalized symmetries, higher categories), with roughly monthly online seminars and hybrid workshops; registration is via Indico."
+  note_ja: "場の量子論とトポロジカル相のための数学（TQFT，anomaly，一般化対称性，高次圏など）を扱う，大学院生と若手研究者向けの日本のシリーズ．ほぼ毎月のオンラインセミナーとハイブリッドの研究会があり，Indico で参加登録する．"
+  checked: 2026-12-08
+- title: "Kavli IPMU MS Seminar (Mathematics - String Theory)"
+  kind: seminar
+  place: "Kashiwa, Japan"
+  place_ja: "柏（日本）"
+  url: "https://research.ipmu.jp/seminar/?mode=seminar_coming"
+  note: "Kavli IPMU's regular in-person seminar on mathematics and string theory; upcoming talks are listed together with the institute's other seminars."
+  note_ja: "Kavli IPMU の数学と弦理論の定例セミナー（柏で対面）．今後の講演は研究所のほかのセミナーと一緒に載る．"
+  checked: 2026-12-08
+- title: "iTHEMS Math Seminar"
+  title_ja: "iTHEMS数学セミナー"
+  kind: seminar
+  place: "Wako, Japan / Online"
+  place_ja: "和光（日本）／オンライン"
+  url: "https://ithems.riken.jp/en/events/math-seminar"
+  note: "RIKEN iTHEMS seminar on mathematics, including knot theory, quantum groups, tensor categories, and topology; talks are at Wako and many are also on Zoom."
+  note_ja: "結び目理論，量子群，テンソル圏，トポロジーなどを扱う理研 iTHEMS の数学セミナー．会場は和光で，Zoom でも参加できる回が多い．"
+  checked: 2026-12-08
+- title: "Higher structures in geometry and mathematical physics"
+  kind: seminar
+  place: "Kyoto, Japan / Online"
+  place_ja: "京都（日本）／オンライン"
+  url: "https://www.kurims.kyoto-u.ac.jp/en/seminar/seminar-ikeda.html"
+  note: "RIMS seminar on mathematical physics such as vertex algebras, quantum invariants, W-algebras, and integrable systems, held about weekly in Kyoto, with some talks online."
+  note_ja: "頂点代数，量子不変量，W 代数，可積分系などの数理物理についての数理研のセミナー．ほぼ毎週京都で開かれ，オンラインの回もある．"
+  checked: 2026-12-08
+- title: "Tuesday Seminar on Topology"
+  title_ja: "トポロジー火曜セミナー"
+  kind: seminar
+  place: "Tokyo, Japan / Online"
+  place_ja: "東京（日本）／オンライン"
+  url: "https://www.ms.u-tokyo.ac.jp/seminar/topology_e/index_e.html"
+  note: "Weekly topology seminar at the University of Tokyo (Komaba, Tuesdays 16:00 JST) covering low-dimensional and quantum topology; hybrid, with Zoom pre-registration for online attendance."
+  note_ja: "低次元トポロジーや量子トポロジーも扱う，東京大学（駒場）の毎週のトポロジーのセミナー（火曜16時）．ハイブリッド開催で，Zoom で参加するには事前登録が要る．"
+  checked: 2026-12-08
 - title: "Symmetry Seminar"
   kind: seminar
   place: "Online"

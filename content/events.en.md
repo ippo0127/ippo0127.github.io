@@ -15,9 +15,17 @@ Upcoming meetings, schools, and seminars close to my research interests.
 
 {{< events meetings >}}
 
+## Long-term programs
+
+{{< events programs >}}
+
 ## Schools
 
 {{< events schools >}}
+
+## Seminar talks
+
+{{< events talks >}}
 
 ## Seminar series
 

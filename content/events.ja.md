@@ -15,10 +15,18 @@ menus:
 
 {{< events meetings >}}
 
+## 長期プログラム
+
+{{< events programs >}}
+
 ## スクール
 
 {{< events schools >}}
 
-## セミナー
+## セミナー講演
+
+{{< events talks >}}
+
+## セミナーシリーズ
 
 {{< events seminars >}}
