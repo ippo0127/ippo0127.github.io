@@ -1,19 +1,22 @@
 {{- /*
   研究会情報: data/events.yaml の一覧。
-    {{< events meetings >}}  conference と workshop（終わったものは出さない。開始日の順）
-    {{< events programs >}}  program = 数週間〜数か月の長期プログラム（同上）
-    {{< events schools >}}   school（同上）
-    {{< events talks >}}     talk = 個々のセミナー講演（終わったものは出さない。日付の順）
-    {{< events seminars >}}  seminar = 定期的なセミナーシリーズ（日付なし。書いた順）
-    {{< events upcoming 6 >}} 研究会とスクールを合わせて、近い順に 6 件（Digest のページ）
+    {{< events group="meetings" label="研究会・ワークショップ" >}}
+      label を付けると、その見出しの折りたたみ（<details>、最初は閉じている）の中に一覧を出す。見出しには件数も付ける。
+      label がなければ一覧だけを出す。limit="6" で先頭の 6 件だけにする。
+  group:
+    meetings  conference と workshop（終わったものは出さない。開始日の順）
+    programs  program = 数週間〜数か月の長期プログラム（同上）
+    schools   school（同上）
+    talks     talk = 個々のセミナー講演（同上）
+    seminars  seminar = 定期的なセミナーシリーズ（日付なし。書いた順）
+    upcoming  研究会・長期プログラム・スクールを合わせて近い順
   1行目にタイトル（公式ページへのリンク）、2行目に日程・場所・締切（過ぎた締切は出さない）、3行目に一言の説明。
   講演（talk）は、1行目が講演題目、2行目が講演者・セミナー名・日時・場所。
 */ -}}
 {{- $lang := .Page.Language.Lang -}}
-{{- $group := .Get 0 -}}
+{{- $group := .Get "group" -}}
+{{- $label := .Get "label" -}}
 {{- $kinds := dict "meetings" (slice "conference" "workshop") "programs" (slice "program") "schools" (slice "school") "talks" (slice "talk") "seminars" (slice "seminar") "upcoming" (slice "conference" "workshop" "program" "school") -}}
-{{- $sep := cond (eq $lang "ja") "，" ", " -}}
-{{- $deadlineLabel := dict "registration" (cond (eq $lang "ja") "参加登録" "registration") "application" (cond (eq $lang "ja") "応募" "application") "abstract" (cond (eq $lang "ja") "講演申込" "abstract submission") "support" (cond (eq $lang "ja") "旅費支援の申請" "travel support") -}}
 {{- $today := now.Format "2006-01-02" -}}
 {{- $items := slice -}}
 {{- range hugo.Data.events }}
@@ -22,36 +25,17 @@
   {{- end }}
 {{- end -}}
 {{- if ne $group "seminars" }}{{ $items = sort $items "start" }}{{ end -}}
-{{- with .Get 1 }}{{ $items = first (int .) $items }}{{ end -}}
-{{- if $items }}
-<ul class="papers events">
-{{- range $items }}
-  {{- $e := . }}
-  {{- $bits := slice }}
-  {{- with $e.speaker }}{{ $bits = $bits | append . }}{{ end }}
-  {{- with partial "field.html" (dict "item" $e "key" "series" "lang" $lang) }}{{ $bits = $bits | append . }}{{ end }}
-  {{- with $e.start }}
-    {{- $date := partial "date-range.html" (dict "start" . "end" $e.end "lang" $lang) }}
-    {{- with $e.time }}{{ $date = printf (cond (eq $lang "ja") "%s %s" "%s, %s") $date . }}{{ end }}
-    {{- $bits = $bits | append $date }}
-  {{- end }}
-  {{- with partial "field.html" (dict "item" $e "key" "place" "lang" $lang) }}{{ $bits = $bits | append . }}{{ end }}
-  {{- with $e.deadline }}{{ if ge (string .) $today }}
-    {{- $what := index $deadlineLabel (or $e.deadline_note "registration") | default $e.deadline_note }}
-    {{- $when := partial "date-range.html" (dict "start" . "lang" $lang) }}
-    {{- $bits = $bits | append (cond (eq $lang "ja") (printf "締切（%s）：%s" $what $when) (printf "deadline (%s): %s" $what $when)) }}
-  {{- end }}{{ end }}
-  <li>
-    <a class="paper-title" href="{{ $e.url }}">{{ partial "math-text-safe.html" (dict "text" (partial "field.html" (dict "item" $e "key" "title" "lang" $lang)) "page" $.Page) }}</a>
-    {{- with $bits }}
-    <span class="paper-meta">{{ delimit . $sep }}</span>
-    {{- end }}
-    {{- with partial "field.html" (dict "item" $e "key" "note" "lang" $lang) }}
-    <span class="event-note">{{ . }}</span>
-    {{- end }}
-  </li>
-{{- end }}
-</ul>
+{{- with .Get "limit" }}{{ $items = first (int .) $items }}{{ end -}}
+{{- $list := "" -}}
+{{- with $items }}{{ $list = partial "event-list.html" (dict "items" . "lang" $lang "page" $.Page) }}{{ end -}}
+{{- if $label }}
+<details class="block fold" id="{{ $group }}">
+  <summary>{{ $label }}{{ if eq $lang "ja" }}（{{ len $items }}）{{ else }} ({{ len $items }}){{ end }}</summary>
+  <div class="block-body">
+  {{- if $list }}{{ $list }}{{ else }}<p>{{ if eq $lang "ja" }}今のところ掲載している情報はありません．{{ else }}Nothing listed at the moment.{{ end }}</p>{{ end }}
+  </div>
+</details>
+{{- else if $list }}{{ $list }}
 {{- else }}
 <p>{{ if eq $lang "ja" }}今のところ掲載している情報はありません．{{ else }}Nothing listed at the moment.{{ end }}</p>
 {{- end }}

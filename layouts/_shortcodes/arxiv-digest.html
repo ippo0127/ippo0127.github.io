@@ -28,7 +28,7 @@
   {{- $date := cond (eq $lang "ja") (printf "%d年%d月%d日" $t.Year ($t.Month | int) $t.Day) ($t.Format "January 2, 2006") }}
   {{- $list := partial "arxiv-day.html" (dict "papers" $d.papers "lang" $lang "page" $.Page) }}
   {{- if $collapsible }}
-<details class="block digest-day"{{ if eq $i 0 }} open{{ end }}>
+<details class="block fold"{{ if eq $i 0 }} open{{ end }}>
   <summary>{{ $date }}</summary>
   <div class="block-body">{{ $list }}</div>
 </details>

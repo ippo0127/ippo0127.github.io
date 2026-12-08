@@ -29,7 +29,9 @@ TQFT，CFT，一般化対称性（higher-form，non-invertible，categorical，S
 - 上のテーマの講演
 - 下の「研究者の一覧」の人の講演（題目は問わない。"TBA" でもよい）
 
-対象は主に日本の研究機関（Kavli IPMU，理研 iTHEMS，京大基研・数理研・数学教室，東大本郷の物理・駒場の数理，名大，阪大，OIST，KEK など）のセミナーで，対面・ハイブリッド・オンラインのどれでもよい。海外のものは，一覧の人がオンラインで話す，部外者も参加できる講演だけ。すでに seminar として載せているオンラインのシリーズの個々の講演は，一覧の人の講演だけ入れる。日本の研究機関で上のテーマの講演を定期的にしていて，予定の講演を公開しているセミナーは，シリーズとしても（kind: seminar）載せる。
+対象は日本の研究機関（Kavli IPMU，理研 iTHEMS，京大基研・数理研・数学教室，東大本郷の物理・駒場の数理，名大，阪大，OIST，KEK など）のセミナーだけで，対面・ハイブリッド・オンラインのどれでもよい。海外の講演は入れない。講演の欄は日本語のページにだけ出る。
+
+日本の研究機関の一般的なセミナー（Kavli IPMU のセミナー，iTHEMS 数学セミナー，数理研のセミナー，東大のトポロジー火曜セミナーなど）は，シリーズとしては（kind: seminar）載せない。個々の講演を talk で拾う。
 
 ### 研究者の一覧
 
@@ -42,7 +44,7 @@ TQFT，CFT，一般化対称性（higher-form，non-invertible，categorical，S
 ## 手順
 
 1. `data/events.yaml` を読み，今ある項目を把握する。
-2. WebSearch で新しい情報を探す。研究会は「研究者の一覧」の人の名前でも探す（例：「Tachikawa invited speakers 2027 workshop」）。セミナー講演は，上に挙げた日本の研究機関のセミナーのページと，載せているセミナーシリーズのページを毎回開いて確かめる（例：「workshop generalized symmetries 2027」「TQFT school 2027」「categorical symmetries conference」「YITP workshop 2027」「Simons Center workshop 2027 symmetries」など。毎回少しずつ言い回しを変える）。
+2. WebSearch で新しい情報を探す。研究会は「研究者の一覧」の人の名前でも探す（例：「Tachikawa invited speakers 2027 workshop」）。セミナー講演は，上に挙げた日本の研究機関のセミナーのページを毎回開いて確かめる（例：「workshop generalized symmetries 2027」「TQFT school 2027」「categorical symmetries conference」「YITP workshop 2027」「Simons Center workshop 2027 symmetries」など。毎回少しずつ言い回しを変える）。
 3. 候補ごとに **公式ページを WebFetch で開き**，タイトル・日程・場所をそこで確かめる。公式ページがない大きな研究会は，上の「信頼できる一覧」で日程を確かめる。どこにも日程が書かれていないものは載せない。日付を推測で書いてはいけない。
 4. 既存の項目も，日程や締切が変わっていないか公式ページで確かめ，`checked` を今日の日付にする。中止になったものは消す。終わった研究会と講演は表示から自動で消えるので，ファイルからは終了から 1 か月以上たったものだけ消す。
 5. `hugo --logLevel warn --destination /tmp/site-check` でビルドが通ることを確かめる（hugo が無ければ省略してよい）。

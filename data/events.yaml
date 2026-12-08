@@ -663,40 +663,6 @@
   note: "Japan-based series for graduate students and early-career researchers on mathematics for QFT and topological phases (TQFT, anomalies, generalized symmetries, higher categories), with roughly monthly online seminars and hybrid workshops; registration is via Indico."
   note_ja: "場の量子論とトポロジカル相のための数学（TQFT，アノマリー，一般化対称性，高次圏など）を扱う，大学院生と若手研究者向けの日本のシリーズ．ほぼ毎月のオンラインセミナーとハイブリッドの研究会があり，Indico で参加登録する．"
   checked: 2026-12-08
-- title: "Kavli IPMU MS Seminar (Mathematics - String Theory)"
-  kind: seminar
-  place: "Kashiwa, Japan"
-  place_ja: "柏（日本）"
-  url: "https://research.ipmu.jp/seminar/?mode=seminar_coming"
-  note: "Kavli IPMU's regular in-person seminar on mathematics and string theory; upcoming talks are listed together with the institute's other seminars."
-  note_ja: "Kavli IPMU の数学と弦理論の定例セミナー（柏で対面）．今後の講演は研究所のほかのセミナーと一緒に載る．"
-  checked: 2026-12-08
-- title: "iTHEMS Math Seminar"
-  title_ja: "iTHEMS数学セミナー"
-  kind: seminar
-  place: "Wako, Japan / Online"
-  place_ja: "和光（日本）／オンライン"
-  url: "https://ithems.riken.jp/en/events/math-seminar"
-  note: "RIKEN iTHEMS seminar on mathematics, including knot theory, quantum groups, tensor categories, and topology; talks are at Wako and many are also on Zoom."
-  note_ja: "結び目理論，量子群，テンソル圏，トポロジーなどを扱う理研 iTHEMS の数学セミナー．会場は和光で，Zoom でも参加できる回が多い．"
-  checked: 2026-12-08
-- title: "Higher structures in geometry and mathematical physics"
-  kind: seminar
-  place: "Kyoto, Japan / Online"
-  place_ja: "京都（日本）／オンライン"
-  url: "https://www.kurims.kyoto-u.ac.jp/en/seminar/seminar-ikeda.html"
-  note: "RIMS seminar on mathematical physics such as vertex algebras, quantum invariants, W-algebras, and integrable systems, held about weekly in Kyoto, with some talks online."
-  note_ja: "頂点代数，量子不変量，W 代数，可積分系などの数理物理についての数理研のセミナー．ほぼ毎週京都で開かれ，オンラインの回もある．"
-  checked: 2026-12-08
-- title: "Tuesday Seminar on Topology"
-  title_ja: "トポロジー火曜セミナー"
-  kind: seminar
-  place: "Tokyo, Japan / Online"
-  place_ja: "東京（日本）／オンライン"
-  url: "https://www.ms.u-tokyo.ac.jp/seminar/topology_e/index_e.html"
-  note: "Weekly topology seminar at the University of Tokyo (Komaba, Tuesdays 16:00 JST) covering low-dimensional and quantum topology; hybrid, with Zoom pre-registration for online attendance."
-  note_ja: "低次元トポロジーや量子トポロジーも扱う，東京大学（駒場）の毎週のトポロジーのセミナー（火曜16時）．ハイブリッド開催で，Zoom で参加するには事前登録が要る．"
-  checked: 2026-12-08
 - title: "Symmetry Seminar"
   kind: seminar
   place: "Online"

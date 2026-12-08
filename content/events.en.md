@@ -11,22 +11,7 @@ menus:
 
 Upcoming meetings, schools, and seminars close to my research interests.
 
-## Conferences and workshops
-
-{{< events meetings >}}
-
-## Long-term programs
-
-{{< events programs >}}
-
-## Schools
-
-{{< events schools >}}
-
-## Seminar talks
-
-{{< events talks >}}
-
-## Seminar series
-
-{{< events seminars >}}
+{{< events group="meetings" label="Conferences and workshops" >}}
+{{< events group="programs" label="Long-term programs" >}}
+{{< events group="schools" label="Schools" >}}
+{{< events group="seminars" label="Seminar series" >}}

@@ -359,8 +359,8 @@ a:hover { color: var(--emph); }
 
 /* ---------- arXiv digest / 研究会情報 ---------- */
 
-/* arXiv のページ: 1 日ずつ折りたたみ。見出しはブロックの黒い帯と同じ見た目で、押すと開閉する */
-.digest-day > summary {
+/* 折りたたみのブロック（arXiv の 1 日分、研究会情報の各欄）。見出しはブロックの黒い帯と同じ見た目で、押すと開閉する */
+.fold > summary {
   padding: .3rem .85rem;
   background: var(--ink);
   color: #fff;
@@ -370,9 +370,9 @@ a:hover { color: var(--emph); }
   cursor: pointer;
   list-style: none;
 }
-.digest-day > summary::-webkit-details-marker { display: none; }
-.digest-day > summary::after { content: "▸"; margin-left: .5em; font-size: .8em; }
-.digest-day[open] > summary::after { content: "▾"; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::after { content: "▸"; margin-left: .5em; font-size: .8em; }
+.fold[open] > summary::after { content: "▾"; }
 .digest a.paper-title { color: var(--text); text-decoration: none; }
 .digest a.paper-title:hover { color: var(--link); text-decoration: underline; }
 .event-note { display: block; font-size: .9em; }
