@@ -3,13 +3,13 @@
     {{< events meetings >}}  conference と workshop（終わったものは出さない。開始日の順）
     {{< events schools >}}   school（同上）
     {{< events seminars >}}  seminar = 定期的なセミナーシリーズ（日付なし。書いた順）
-  1行目にタイトル（公式ページへのリンク）、2行目に日程・場所・締切、3行目に一言の説明。
+  1行目にタイトル（公式ページへのリンク）、2行目に日程・場所・締切（過ぎた締切は出さない）、3行目に一言の説明。
 */ -}}
 {{- $lang := .Page.Language.Lang -}}
 {{- $group := .Get 0 -}}
 {{- $kinds := dict "meetings" (slice "conference" "workshop") "schools" (slice "school") "seminars" (slice "seminar") -}}
 {{- $sep := cond (eq $lang "ja") "，" ", " -}}
-{{- $deadlineLabel := dict "registration" (cond (eq $lang "ja") "参加登録" "registration") "application" (cond (eq $lang "ja") "応募" "application") "abstract" (cond (eq $lang "ja") "講演申込" "abstract submission") -}}
+{{- $deadlineLabel := dict "registration" (cond (eq $lang "ja") "参加登録" "registration") "application" (cond (eq $lang "ja") "応募" "application") "abstract" (cond (eq $lang "ja") "講演申込" "abstract submission") "support" (cond (eq $lang "ja") "旅費支援の申請" "travel support") -}}
 {{- $today := now.Format "2006-01-02" -}}
 {{- $items := slice -}}
 {{- range hugo.Data.events }}
@@ -25,11 +25,11 @@
   {{- $bits := slice }}
   {{- with $e.start }}{{ $bits = $bits | append (partial "date-range.html" (dict "start" . "end" $e.end "lang" $lang)) }}{{ end }}
   {{- with partial "field.html" (dict "item" $e "key" "place" "lang" $lang) }}{{ $bits = $bits | append . }}{{ end }}
-  {{- with $e.deadline }}
+  {{- with $e.deadline }}{{ if ge (string .) $today }}
     {{- $what := index $deadlineLabel (or $e.deadline_note "registration") | default $e.deadline_note }}
     {{- $when := partial "date-range.html" (dict "start" . "lang" $lang) }}
     {{- $bits = $bits | append (cond (eq $lang "ja") (printf "締切（%s）：%s" $what $when) (printf "deadline (%s): %s" $what $when)) }}
-  {{- end }}
+  {{- end }}{{ end }}
   <li>
     <a class="paper-title" href="{{ $e.url }}">{{ $e.title }}</a>
     {{- with $bits }}

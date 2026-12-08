@@ -1,0 +1,296 @@
+# 研究会情報（Events ページ）の一覧。毎週クラウドの定期実行（Claude）が更新する。
+# 書き方と基準は docs/automation/events.md を参照。開始日の順に並べ、seminar は末尾にまとめる。
+
+- title: "Geometry and Topology 2026"
+  kind: workshop
+  start: 2026-12-16
+  end: 2026-12-18
+  place: "Fukuoka, Japan"
+  place_ja: "福岡（日本）"
+  url: "https://sites.google.com/g.ecc.u-tokyo.ac.jp/geometry-and-topology2026/"
+  note: "Workshop at Kyushu University on geometry and topology, with talks on Khovanov homology, the volume conjecture, knots, and the homotopy theory of SPT phases."
+  note_ja: "九州大学で開かれる幾何学とトポロジーの研究集会．Khovanov ホモロジー，体積予想，結び目，SPT 相のホモトピー論などの講演がある．"
+  checked: 2026-12-08
+
+- title: "Modern Trends in Mathematical Physics 2027"
+  kind: school
+  start: 2027-01-10
+  end: 2027-01-15
+  place: "Les Diablerets, Switzerland"
+  place_ja: "レ・ディアブルレ（スイス）"
+  url: "https://indico.global/event/16526/"
+  deadline: 2026-11-15
+  deadline_note: registration
+  note: "Week-long school (formerly the Winter School in Mathematical Physics) for PhD students and postdocs, with mini-courses including Ingo Runkel on topological defects and Yilin Wang on the holography of the Liouville action."
+  note_ja: "博士課程の学生とポスドク向けの1週間のスクール（旧 Winter School in Mathematical Physics）．Ingo Runkel による位相的欠陥の講義や，Yilin Wang による Liouville 作用のホログラフィーの講義などがある．"
+  checked: 2026-12-08
+
+- title: "Functional Analysis, Higher Categories and Quantum Field Theory"
+  kind: workshop
+  start: 2027-01-11
+  end: 2027-01-15
+  place: "Vienna, Austria"
+  place_ja: "ウィーン（オーストリア）"
+  url: "https://www.esi.ac.at/events/e618/"
+  note: "ESI workshop combining functional analysis and higher categories toward a mathematical theory of QFT, including functorial field theories and defects; space is limited."
+  note_ja: "関数解析と高次圏を組み合わせて場の量子論の数学的理論を目指す ESI のワークショップ．関手的場の理論や欠陥も扱う．定員が限られている．"
+  checked: 2026-12-08
+
+- title: "Frontiers in Supersymmetric Theories 2027"
+  kind: conference
+  start: 2027-01-11
+  end: 2027-01-15
+  place: "Shanghai, China"
+  place_ja: "上海（中国）"
+  url: "https://jiang-hongliang.github.io/FIST2027/"
+  deadline: 2026-12-15
+  deadline_note: registration
+  note: "Conference on supersymmetric field theories, including superconformal field theories and vertex operator algebras, localization, holography, and string/M-theory."
+  note_ja: "超共形場理論と頂点作用素代数，局所化，ホログラフィー，弦理論・M 理論など，超対称な場の理論についての研究会．"
+  checked: 2026-12-08
+
+- title: "Recent advances in low-dimensional topology"
+  kind: workshop
+  start: 2027-02-01
+  end: 2027-02-12
+  place: "Bengaluru, India"
+  place_ja: "ベンガルール（インド）"
+  url: "https://www.icts.res.in/program/raldt"
+  deadline: 2026-11-05
+  deadline_note: application
+  note: "Two-week ICTS program, held with the Clay Mathematics Institute, on the topology of 3- and 4-manifolds for PhD students, postdocs, and faculty."
+  note_ja: "3次元・4次元多様体のトポロジーについての ICTS の2週間のプログラム（クレイ数学研究所と共催）．博士課程の学生，ポスドク，教員が対象．"
+  checked: 2026-12-08
+
+- title: "SFT 2027 - Lectures on Statistical Field Theories"
+  kind: school
+  start: 2027-02-01
+  end: 2027-02-12
+  place: "Florence, Italy"
+  place_ja: "フィレンツェ（イタリア）"
+  url: "https://www.ggi.infn.it/single-event.php?id=570"
+  deadline: 2026-11-15
+  deadline_note: application
+  note: "Two-week GGI school for PhD students on field theory methods in statistical mechanics and condensed matter, including a course by Sal Pace on symmetries in quantum lattice models."
+  note_ja: "統計力学と物性への場の理論の応用についての，博士課程の学生向けの GGI の2週間のスクール．Sal Pace による量子格子模型の対称性の講義がある．"
+  checked: 2026-12-08
+
+- title: "Novel Quantum States in Condensed Matter 2027 (NQS2027)"
+  kind: workshop
+  start: 2027-02-08
+  end: 2027-03-12
+  place: "Kyoto, Japan"
+  place_ja: "京都（日本）"
+  url: "https://indico.yukawa.kyoto-u.ac.jp/event/104/"
+  note: "Five-week YITP long-term workshop on novel quantum states in condensed matter, including topological phases and field-theoretic and mathematical methods."
+  note_ja: "物性の新しい量子状態についての基研の5週間の長期研究会．トポロジカル相や，場の理論的・数学的な手法も扱う．"
+  checked: 2026-12-08
+
+- title: "Generalized Symmetries, Anomalies and Topological Families in Quantum Matter"
+  kind: workshop
+  start: 2027-03-08
+  end: 2027-03-12
+  place: "Bengaluru, India"
+  place_ja: "ベンガルール（インド）"
+  url: "https://www.icts.res.in/discussion-meeting/gsaqpm"
+  deadline: 2027-01-10
+  deadline_note: application
+  note: "ICTS discussion meeting on higher-form, higher-group and non-invertible symmetries, anomalies, and topological families of quantum states, for advanced graduate students, postdocs, and researchers."
+  note_ja: "高次形式・高次群・非可逆な対称性，アノマリー，量子状態のトポロジカルな族についての ICTS の討論会．大学院の上級生，ポスドク，研究者が対象．"
+  checked: 2026-12-08
+
+- title: "KMI-Math School 2027"
+  kind: school
+  start: 2027-03-16
+  end: 2027-03-19
+  place: "Nagoya, Japan"
+  place_ja: "名古屋（日本）"
+  url: "https://sites.google.com/view/kmi-mathschool/2027"
+  note: "School on categorical aspects of QFT (higher categorical symmetry, tensor networks, the Segal–Stolz–Teichner program, elliptic cohomology) with lectures by Kantaro Ohmori and Mayuko Yamashita, open to students and non-experts."
+  note_ja: "場の量子論の圏論的な側面（高次圏的対称性，テンソルネットワーク，Segal–Stolz–Teichner の描像，楕円コホモロジー）についてのスクール．講師は大森寛太郎と山下真由子で，学生や専門外の人も対象．"
+  checked: 2026-12-08
+
+- title: "Winter Braids XVI"
+  kind: school
+  start: 2027-03-30
+  end: 2027-04-02
+  place: "Rennes, France"
+  place_ja: "レンヌ（フランス）"
+  url: "https://winterbraids.math.cnrs.fr/archive/winterbraids16/"
+  note: "School on braids and low-dimensional topology with mini-courses by Thomas Gobet, Delphine Moussard, and Saul Schleimer, plus short talks and posters by students."
+  note_ja: "組みひもと低次元トポロジーのスクール．Thomas Gobet，Delphine Moussard，Saul Schleimer のミニコースのほか，学生の短い講演とポスター発表がある．"
+  checked: 2026-12-08
+
+- title: "The Conformal Bootstrap and Mathematics"
+  kind: workshop
+  start: 2027-04-05
+  end: 2027-04-09
+  place: "Cambridge, USA"
+  place_ja: "ケンブリッジ（アメリカ）"
+  url: "https://cmsa.fas.harvard.edu/event/bootstrap27/"
+  note: "Harvard CMSA workshop on connections between the conformal bootstrap and mathematics, such as the spectral theory of automorphic forms, sphere packing, geometry, and number theory."
+  note_ja: "共形ブートストラップと数学（保型形式のスペクトル理論，球充填問題，幾何学，数論）とのつながりについての，ハーバード大学 CMSA のワークショップ．"
+  checked: 2026-12-08
+
+- title: "New Directions in Quantum Topology"
+  kind: conference
+  start: 2027-05-18
+  end: 2027-05-22
+  place: "Singapore"
+  place_ja: "シンガポール"
+  url: "https://personal.ntu.edu.sg/AJKricker/QuantumTopology2027/"
+  note: "IAS@NTU conference on recent developments in quantum topology (TQFTs, skein theory, 4-dimensional quantum topology, the volume conjecture, categorification), with an emphasis on early-career mathematicians connected to Asia."
+  note_ja: "量子トポロジーの最近の進展（TQFT，スケイン理論，4次元の量子トポロジー，体積予想，圏化）についての IAS@NTU の研究会．アジアにゆかりのある若手の数学者を重視している．"
+  checked: 2026-12-08
+
+- title: "Strings, Symmetries, and Singularities"
+  kind: workshop
+  start: 2027-05-31
+  end: 2027-06-04
+  place: "Mainz, Germany"
+  place_ja: "マインツ（ドイツ）"
+  url: "https://indico.mitp.uni-mainz.de/event/483/"
+  deadline: 2027-01-31
+  deadline_note: application
+  note: "One-week MITP workshop on string theory, symmetries, and singularities."
+  note_ja: "弦理論，対称性，特異点についての MITP の1週間のワークショップ．"
+  checked: 2026-12-08
+
+- title: "New Perspectives in Low-dimensional Topology"
+  kind: conference
+  start: 2027-06-14
+  end: 2027-06-18
+  place: "Princeton, USA"
+  place_ja: "プリンストン（アメリカ）"
+  url: "https://www.claymath.org/events/new-perspectives-in-low-dimensional-topology/"
+  note: "Clay-supported conference at Princeton University on recent advances in low-dimensional topology driven by gauge theory, symplectic geometry, and representation theory."
+  note_ja: "ゲージ理論，シンプレクティック幾何，表現論による低次元トポロジーの最近の進展についての，プリンストン大学での研究会（クレイ数学研究所が支援）．"
+  checked: 2026-12-08
+
+- title: "Structure and Symmetry in Quantum Lattice Matter"
+  kind: workshop
+  start: 2027-06-20
+  end: 2027-07-11
+  place: "Aspen, USA"
+  place_ja: "アスペン（アメリカ）"
+  url: "https://aspenphys.org/summer-workshops/"
+  deadline: 2027-01-15
+  deadline_note: application
+  note: "Aspen summer workshop on lattice approaches to quantum many-body systems, including quantum cellular automata as generalized symmetries, fracton phases, and the entanglement bootstrap; everyone, including speakers, must apply."
+  note_ja: "格子の上で量子多体系を調べるアスペンのサマーワークショップ．一般化対称性としての量子セルオートマトン，フラクトン相，エンタングルメント・ブートストラップなどを扱う．講演者も含め全員が応募する．"
+  checked: 2026-12-08
+
+- title: "Bootstrap 2027"
+  kind: conference
+  start: 2027-06-21
+  end: 2027-07-02
+  place: "Paris, France"
+  place_ja: "パリ（フランス）"
+  url: "https://indico.in2p3.fr/event/41391/"
+  note: "Annual meeting on bootstrap approaches to QFT, centred on the conformal bootstrap and also covering the S-matrix and matrix-model bootstraps and AdS/CFT."
+  note_ja: "共形ブートストラップを中心に，S 行列や行列模型のブートストラップ，AdS/CFT も扱う，場の量子論のブートストラップの年次研究会．"
+  checked: 2026-12-08
+
+- title: "Foundations and Applications of Generalized Symmetries"
+  kind: workshop
+  start: 2027-06-28
+  end: 2027-07-16
+  place: "Mainz, Germany"
+  place_ja: "マインツ（ドイツ）"
+  url: "https://indico.mitp.uni-mainz.de/event/484/"
+  deadline: 2027-02-28
+  deadline_note: application
+  note: "Three-week MITP program on generalized global symmetries as organizing principles of QFT and particle physics, covering anomaly constraints, selection rules, phase structure, and lattice studies."
+  note_ja: "場の量子論と素粒子物理を整理する原理としての一般化された大域的対称性についての，MITP の3週間のプログラム．アノマリーによる制約，選択則，相構造，格子での研究などを扱う．"
+  checked: 2026-12-08
+
+- title: "Classification of Fusion Categories"
+  kind: school
+  start: 2027-07-12
+  end: 2027-07-23
+  place: "Berkeley, USA"
+  place_ja: "バークレー（アメリカ）"
+  url: "https://legacy.slmath.org/summer_schools/1155"
+  note: "Two-week SLMath summer graduate school introducing tensor categories, from basic structure to key examples and modern constructions of fusion categories."
+  note_ja: "テンソル圏の基本的な構造から，融合圏の主な例と最近の構成法までを学ぶ，SLMath の2週間の大学院生向けサマースクール．"
+  checked: 2026-12-08
+
+- title: "String-Math 2027"
+  kind: conference
+  start: 2027-07-19
+  end: 2027-07-23
+  place: "Blacksburg, USA"
+  place_ja: "ブラックスバーグ（アメリカ）"
+  url: "https://indico.phys.vt.edu/event/83/"
+  note: "Annual conference at the interface of string theory, quantum field theory, and mathematics, hosted by Virginia Tech; registration opens in early spring 2027."
+  note_ja: "弦理論・場の量子論と数学の境界領域についての年次研究会（バージニア工科大学）．参加登録は2027年の春の初めに始まる．"
+  checked: 2026-12-08
+
+- title: "Categories and Symmetries"
+  kind: conference
+  start: 2027-08-23
+  end: 2027-08-27
+  place: "Münster, Germany"
+  place_ja: "ミュンスター（ドイツ）"
+  url: "https://thomasnikolaus.de/categories_and_symmetries.html"
+  deadline: 2027-02-07
+  deadline_note: support
+  note: "Conference in honour of Christoph Schweigert's 60th birthday on tensor and fusion categories, higher categorical structures in QFT, vertex operator algebras, and representation theory."
+  note_ja: "Christoph Schweigert の60歳を記念する研究会．テンソル圏・融合圏，場の量子論の高次圏的な構造，頂点作用素代数，表現論を扱う．"
+  checked: 2026-12-08
+
+- title: "Quantum Fields, Analysis, and Geometry"
+  kind: workshop
+  start: 2027-08-30
+  end: 2028-05-05
+  place: "Cambridge, USA / Online"
+  place_ja: "ケンブリッジ（アメリカ）／オンライン"
+  url: "https://cmsa.fas.harvard.edu/event/cmsaqft_2027/"
+  note: "Year-long Harvard CMSA program bringing analytic and geometric approaches to QFT together; the first semester covers axiomatic QFT and symmetry, anomalies, and topology, with hybrid lectures."
+  note_ja: "場の量子論への解析的な手法と幾何的な手法を結びつける，ハーバード大学 CMSA の1年間のプログラム．前期は公理的場の量子論と，対称性・アノマリー・トポロジーを扱う．講義はオンラインでも聴ける．"
+  checked: 2026-12-08
+
+- title: "Symmetry Seminar"
+  kind: seminar
+  place: "Online"
+  place_ja: "オンライン"
+  url: "https://sites.google.com/view/symmetryseminar"
+  note: "Weekly Zoom seminar (Thursdays, 3pm UK time) on symmetries and their generalizations across QFT, condensed matter, quantum information, and string theory; talks are posted on YouTube."
+  note_ja: "対称性とその一般化についての，場の量子論・物性・量子情報・弦理論にまたがる毎週の Zoom セミナー（木曜15時，英国時間）．講演は YouTube で公開される．"
+  checked: 2026-12-08
+
+- title: "GCS Postdoc and Student Colloquium"
+  kind: seminar
+  place: "Online"
+  place_ja: "オンライン"
+  url: "https://sites.google.com/view/gcsspcolloquium/home"
+  note: "Biweekly online colloquium (Mondays, usually 8am Pacific) of the Simons Collaboration on Global Categorical Symmetries, where students and postdocs speak on SymTFTs, anomalies, TQFTs, and related mathematics."
+  note_ja: "Simons Collaboration on Global Categorical Symmetries の学生とポスドクが，SymTFT，アノマリー，TQFT や関連する数学について話す隔週のオンラインコロキウム（月曜，通常は太平洋時間8時）．"
+  checked: 2026-12-08
+
+- title: "European Quantum Algebra Lectures (EQuAL)"
+  kind: seminar
+  place: "Online"
+  place_ja: "オンライン"
+  url: "https://sites.google.com/view/equalseminar/home"
+  note: "Biweekly online seminar (Wednesdays, MS Teams) on quantum algebra and related topics, including topological and conformal field theory and quantum topology."
+  note_ja: "位相的場の理論，共形場理論，量子トポロジーなどを含む量子代数についての隔週のオンラインセミナー（水曜，MS Teams）．"
+  checked: 2026-12-08
+
+- title: "Topological Quantum Field Theory Club"
+  kind: seminar
+  place: "Lisbon, Portugal / Online"
+  place_ja: "リスボン（ポルトガル）／オンライン"
+  url: "https://tqft.math.tecnico.ulisboa.pt/"
+  note: "Long-running seminar at Instituto Superior Técnico on TQFT, categorification, higher algebra, and mathematical approaches to QFT; talks are on Zoom (password sent after registration) and recorded."
+  note_ja: "TQFT，圏化，高次代数，場の量子論への数学的な手法についての，リスボン工科大学（IST）の長く続くセミナー．Zoom で参加でき（登録するとパスワードが届く），録画も公開される．"
+  checked: 2026-12-08
+
+- title: "Quantum Symmetry Seminar"
+  kind: seminar
+  place: "Columbus, USA / Online"
+  place_ja: "コロンバス（アメリカ）／オンライン"
+  url: "https://www.asc.ohio-state.edu/math/vqss/"
+  note: "Ohio State seminar on tensor and fusion categories, higher categories, subfactors, topological phases of matter, and quantum information; some talks are virtual, with Zoom links available from the organizers."
+  note_ja: "テンソル圏・融合圏，高次圏，部分因子環，トポロジカル相，量子情報についてのオハイオ州立大学のセミナー．一部の講演はオンラインで，Zoom のリンクは主催者に問い合わせる．"
+  checked: 2026-12-08

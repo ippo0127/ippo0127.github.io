@@ -37,7 +37,7 @@ TQFT，CFT，一般化対称性（higher-form，non-invertible，categorical，S
   place_ja: 京都（日本）    # 日本語ページ用。"京都（日本）"，"オンライン"，"京都（日本）／オンライン" の形
   url: 公式ページ
   deadline: 2027-01-15     # 参加登録・応募の締切が公式ページにあるときだけ
-  deadline_note: registration | application | abstract
+  deadline_note: registration | application | abstract | support   # support = 旅費支援の申請
   note: One short English sentence about what the event covers.
   note_ja: 同じ内容の自然な日本語の一文（「，」「．」で区切る）．
   checked: 2026-12-08      # 公式ページで最後に確かめた日
