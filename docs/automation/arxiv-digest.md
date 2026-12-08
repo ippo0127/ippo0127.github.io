@@ -1,4 +1,4 @@
-# arXiv digest の毎日の更新（クラウドの定期実行が読む手順書）
+# arXiv digest の毎日の更新（この Mac の定期実行が読む手順書）
 
 このリポジトリは折井 一歩の研究サイト（Hugo、https://ippo0127.github.io/）。
 平日に1回、arXiv の新着からサイトの持ち主の専門に関係する論文を選んで `data/arxiv/<発表日>.json` に書き、公開する。
