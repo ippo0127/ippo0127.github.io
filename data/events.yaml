@@ -141,6 +141,16 @@
   note: "Annual week-long winter school at CERN with lecture courses on string theory, supergravity, and gauge theory for PhD students and young researchers."
   note_ja: "CERN で毎年開かれる1週間の冬の学校．弦理論，超重力，ゲージ理論の講義があり，博士課程の学生と若手研究者が対象．"
   checked: 2026-12-08
+- title: "Quantum Fields, Probability, and Geometry"
+  kind: program
+  start: 2027-02-10
+  end: 2027-05-21
+  place: "Stockholm, Sweden"
+  place_ja: "ストックホルム（スウェーデン）"
+  url: "https://www.mittag-leffler.se/activities/quantum-fields-probability-and-geometry"
+  note: "Institut Mittag-Leffler semester program bringing physicists, probabilists, and geometers together toward a rigorous framework for quantum field theory, with workshops on February 15–19 and May 17–21."
+  note_ja: "場の量子論の厳密な数学的枠組みを目指して，物理学者・確率論の研究者・幾何学者が集まる，ミッタク＝レフラー研究所の1学期のプログラム．2月15〜19日と5月17〜21日にワークショップがある．"
+  checked: 2026-12-08
 - title: "Aspects of Supersymmetric Quantum Field Theories 2027"
   kind: workshop
   start: 2027-02-15
@@ -243,8 +253,8 @@
   place: "Stony Brook, USA"
   place_ja: "ストーニーブルック（アメリカ）"
   url: "https://scgp.stonybrook.edu/archives/47169"
-  note: "Two-month Simons Center program on non-perturbative QFT across high-energy and condensed-matter theory; participants include Zohar Komargodski, Shu-Heng Shao, Ho Tat Lam, and Kantaro Ohmori."
-  note_ja: "高エネルギー理論と物性理論にまたがる非摂動的な場の量子論についての Simons Center の2か月のプログラム．参加者に Zohar Komargodski，Shu-Heng Shao，Ho Tat Lam，大森寛太郎らが含まれる．"
+  note: "Two-month Simons Center program on strongly coupled, non-perturbative QFT across high-energy and condensed-matter theory, organized by Thomas Dumitrescu, Zohar Komargodski, Mithat Ünsal and others; participants include Shu-Heng Shao, Ho Tat Lam, and Kantaro Ohmori. Participation is by application."
+  note_ja: "高エネルギー理論と物性理論にまたがる，強結合・非摂動的な場の量子論についての Simons Center の2か月のプログラム．世話人は Thomas Dumitrescu，Zohar Komargodski，Mithat Ünsal ら，参加者に Shu-Heng Shao，Ho Tat Lam，大森寛太郎らが含まれる．参加は応募制．"
   checked: 2026-12-08
 - title: "Structures and Frontiers in Skein Theory"
   kind: program
@@ -268,6 +278,18 @@
   note: "IAS@NTU conference on recent developments in quantum topology (TQFTs, skein theory, 4-dimensional quantum topology, the volume conjecture, categorification), with an emphasis on early-career mathematicians connected to Asia."
   note_ja: "量子トポロジーの最近の進展（TQFT，スケイン理論，4次元の量子トポロジー，体積予想，圏化）についての IAS@NTU の研究会．アジアにゆかりのある若手の数学者を重視している．"
   checked: 2026-12-08
+- title: "Quantum Groups and Operator Algebras"
+  kind: program
+  start: 2027-05-24
+  end: 2027-06-25
+  place: "Warsaw, Poland"
+  place_ja: "ワルシャワ（ポーランド）"
+  url: "https://sites.google.com/impan.pl/simons-semester-qgoa/home-page"
+  deadline: 2027-02-28
+  deadline_note: registration
+  note: "Five-week Simons Semester at IMPAN on quantum groups, operator algebras, and neighbouring areas such as tensor categories: a school at Będlewo (May 24–28), three weeks of seminars and research groups in Warsaw, and a closing conference (June 21–25)."
+  note_ja: "量子群と作用素環，およびテンソル圏などの周辺分野についての，ポーランド科学アカデミー数学研究所（IMPAN）の5週間の Simons Semester．ベンドレヴォでのスクール（5月24〜28日），ワルシャワでの3週間のセミナーと研究グループ，最後の研究会（6月21〜25日）からなる．"
+  checked: 2026-12-08
 - title: "Strings, Symmetries, and Singularities"
   kind: workshop
   start: 2027-05-31
@@ -279,6 +301,28 @@
   deadline_note: application
   note: "One-week MITP workshop on string theory, symmetries, and singularities."
   note_ja: "弦理論，対称性，特異点についての MITP の1週間のワークショップ．"
+  checked: 2026-12-08
+- title: "TASI 2027: Quantum Fields, Strings, and Geometry"
+  kind: school
+  start: 2027-06-07
+  end: 2027-07-02
+  place: "Boulder, USA"
+  place_ja: "ボルダー（アメリカ）"
+  url: "https://colorado.edu/physics/events/summer-intensive-programs/theoretical-advanced-study-institute-elementary-particle-physics-current"
+  deadline: 2027-03-02
+  deadline_note: application
+  note: "The TASI summer school for PhD students, this year on quantum fields, strings, and geometry; lecturers have not been announced yet."
+  note_ja: "博士課程の学生向けの TASI の夏の学校．2027年のテーマは場の量子論・弦理論・幾何．講師はまだ発表されていない．"
+  checked: 2026-12-08
+- title: "Symmetries and geometry for fundamental physics"
+  kind: workshop
+  start: 2027-06-07
+  end: 2027-06-11
+  place: "Primošten, Croatia"
+  place_ja: "プリモシュテン（クロアチア）"
+  url: "https://www.theory-challenges.eu/events/2027"
+  note: "Theory-Challenges workshop on generalized and categorical symmetries, non-Lorentzian symmetries and geometries, and higher structures, bringing physicists and mathematicians together."
+  note_ja: "一般化対称性・圏論的対称性，非ローレンツ的な対称性と幾何，高次構造を扱う Theory-Challenges のワークショップ．物理学者と数学者が集まる．"
   checked: 2026-12-08
 - title: "New Perspectives in Low-dimensional Topology"
   kind: conference
@@ -386,6 +430,16 @@
   note: "Conference at Monte Verità on the connections between string theory, quantum field theory, and gravity."
   note_ja: "モンテ・ヴェリタで開かれる，弦理論，場の量子論，重力のつながりについての研究会．"
   checked: 2026-12-08
+- title: "Entanglement and topology in interacting quantum matter"
+  kind: workshop
+  start: 2027-08-15
+  end: 2027-08-28
+  place: "Benasque, Spain"
+  place_ja: "ベナスケ（スペイン）"
+  url: "https://benasque.org/2027etqm/"
+  note: "Two-week Benasque workshop on entanglement and topology in interacting quantum matter, including symmetry-protected and symmetry-enriched phases with higher symmetries."
+  note_ja: "相互作用する量子物質のエンタングルメントとトポロジーについての，ベナスケの2週間のワークショップ．高次の対称性をもつ SPT 相・SET 相なども扱う．"
+  checked: 2026-12-08
 - title: "Categories and Symmetries"
   kind: conference
   start: 2027-08-23
@@ -447,6 +501,30 @@
   url: "https://stats.birs.ca/location/iasm/2027/5-day-workshops"
   note: "BIRS five-day workshop (27w5841) at IASM in Hangzhou on vertex algebras, quantum groups, and tensor categories; participation by invitation."
   note_ja: "頂点代数，量子群，テンソル圏についての BIRS の5日間のワークショップ（27w5841）で，杭州の IASM で開かれる．参加は招待制．"
+  checked: 2026-12-08
+- title: "Seeing Through Defects: New Lenses on Strongly Coupled Systems"
+  kind: program
+  start: 2028-04-03
+  end: 2028-05-18
+  place: "Santa Barbara, USA"
+  place_ja: "サンタバーバラ（アメリカ）"
+  url: "https://www.kitp.ucsb.edu/activities/coupled28"
+  deadline: 2027-02-14
+  deadline_note: application
+  note: "KITP program on defects as probes of strongly coupled gapless systems, including the lattice–continuum correspondence, topological defects and generalized symmetries, and holography; coordinators include Meng Cheng, Yifan Wang, and Gabriel Cuomo. Applications stay open after the primary deadline until the program is full."
+  note_ja: "強結合のギャップレス系を調べる道具としての欠陥についての KITP の長期プログラム．格子と連続理論の対応，トポロジカルな欠陥と一般化対称性，ホログラフィーなどを扱う．世話人に Meng Cheng，Yifan Wang，Gabriel Cuomo らが含まれる．主な締切の後も定員まで応募を受け付ける．"
+  checked: 2026-12-08
+- title: "Defects, Dualities and Generalized Symmetries"
+  kind: conference
+  start: 2028-05-15
+  end: 2028-05-18
+  place: "Santa Barbara, USA"
+  place_ja: "サンタバーバラ（アメリカ）"
+  url: "https://www.kitp.ucsb.edu/activities/coupled-c28"
+  deadline: 2028-02-13
+  deadline_note: registration
+  note: "KITP conference on defects, dualities, and generalized symmetries, held with the program Seeing Through Defects; coordinators include Meng Cheng, Shu-Heng Shao, and Gabriel Cuomo."
+  note_ja: "欠陥，双対性，一般化対称性についての KITP の研究会で，長期プログラム Seeing Through Defects に合わせて開かれる．世話人に Meng Cheng，Shu-Heng Shao，Gabriel Cuomo らが含まれる．"
   checked: 2026-12-08
 - title: "Spin link homology and equivariant categorification"
   kind: talk
