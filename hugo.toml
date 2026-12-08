@@ -28,11 +28,11 @@ enableRobotsTXT = true
     [languages.en.params]
       affiliation = "Kavli Institute for the Physics and Mathematics of the Universe"
       description = "Ippo Orii (折井 一歩), a doctoral student at Kavli IPMU working on generalized symmetries, TQFT/CFT, time-reversal symmetry, and low-dimensional topology."
-    # メニューの Digest: 開くと Events のページ。Events と arXiv のページは front matter で parent = "digest" にしてあり、ページ上部のタブで切り替える
+    # メニューの Digest: 開くと arXiv のページ。arXiv と Events のページは front matter で parent = "digest" にしてあり、ページ上部のタブで切り替える
     [[languages.en.menus.main]]
       identifier = "digest"
       name = "Digest"
-      url = "/events/"
+      url = "/arxiv/"
       weight = 3
   [languages.ja]
     label = "日本語"
@@ -44,5 +44,5 @@ enableRobotsTXT = true
     [[languages.ja.menus.main]]
       identifier = "digest"
       name = "新着情報"
-      url = "/ja/events/"
+      url = "/ja/arxiv/"
       weight = 3

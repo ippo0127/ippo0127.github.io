@@ -1,12 +1,11 @@
 ---
 title: Events
 tabs: digest
-aliases: ["/digest/"]
 menus:
   main:
     parent: digest
     name: Events
-    weight: 1
+    weight: 2
 ---
 
 Upcoming meetings, schools, and seminars close to my research interests.

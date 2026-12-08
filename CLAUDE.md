@@ -72,7 +72,7 @@
 
 ## 構成
 
-- サイトの柱は Research に加えて **Digest**（日本語版は「新着情報」）。メニューの Digest（`hugo.toml` で定義）を押すと **研究会情報**（`/events/`）が開き、ページ上部のタブで **arXiv digest**（`/arxiv/`）と切り替える（2つのページの front matter の `tabs: digest` と `parent: digest`、表示は `layouts/page.html`）。arXiv のページは直近4週間の分を1日ずつ折りたたみで出す（最新の日だけ開く）。研究会情報のページは欄（研究会・長期プログラム・スクール・セミナー講演・セミナーシリーズ）ごとに折りたたみで、最初はすべて閉じている（`layouts/_shortcodes/events.html`、一覧の1行は `layouts/_partials/event-list.html`）。セミナー講演（日本の講演だけ）は日本語版にだけ出す。`/digest/` は `/events/` に転送する。
+- サイトの柱は Research に加えて **Digest**（日本語版は「新着情報」）。メニューの Digest（`hugo.toml` で定義）を押すと **arXiv digest**（`/arxiv/`）が開き、ページ上部のタブで **研究会情報**（`/events/`）と切り替える（タブの順は front matter の `weight`）（2つのページの front matter の `tabs: digest` と `parent: digest`、表示は `layouts/page.html`）。arXiv のページは直近4週間の分を1日ずつ折りたたみで出す（最新の日だけ開く）。研究会情報のページは欄（研究会・長期プログラム・スクール・セミナー講演・セミナーシリーズ）ごとに折りたたみで、最初はすべて閉じている（`layouts/_shortcodes/events.html`、一覧の1行は `layouts/_partials/event-list.html`）。セミナー講演（日本の講演だけ）は日本語版にだけ出す。`/digest/` は `/arxiv/` に転送する。
 - arXiv のタイトルの数式は `layouts/_partials/math-text-safe.html` で変換する（KaTeX が読めないときはビルドを止めずに元の文字列を出す）。研究会の日程の表示は `layouts/_partials/date-range.html`。
 
 - Hugo v0.168。新しいテンプレート構成（`layouts/baseof.html`, `home.html`, `page.html`, `_partials/`, `_shortcodes/`）で、外部テーマは使っていない。
