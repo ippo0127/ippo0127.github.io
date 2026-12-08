@@ -1,0 +1,22 @@
+{{- /*
+  "2027-03-02" と "2027-03-06" -> "March 2–6, 2027" / "2027年3月2日〜6日"（月・年が違えばその分も書く）。
+  Usage: partial "date-range.html" (dict "start" .start "end" .end "lang" $lang)
+*/ -}}
+{{- $s := time.AsTime .start -}}
+{{- $e := $s -}}
+{{- with .end }}{{ $e = time.AsTime . }}{{ end -}}
+{{- $out := "" -}}
+{{- if eq .lang "ja" -}}
+  {{- $out = printf "%d年%d月%d日" $s.Year ($s.Month | int) $s.Day -}}
+  {{- if ne $s $e -}}
+    {{- if ne $s.Year $e.Year }}{{ $out = printf "%s〜%d年%d月%d日" $out $e.Year ($e.Month | int) $e.Day -}}
+    {{- else if ne $s.Month $e.Month }}{{ $out = printf "%s〜%d月%d日" $out ($e.Month | int) $e.Day -}}
+    {{- else }}{{ $out = printf "%s〜%d日" $out $e.Day }}{{ end -}}
+  {{- end -}}
+{{- else -}}
+  {{- if eq $s $e }}{{ $out = $s.Format "January 2, 2006" -}}
+  {{- else if ne $s.Year $e.Year }}{{ $out = printf "%s – %s" ($s.Format "January 2, 2006") ($e.Format "January 2, 2006") -}}
+  {{- else if ne $s.Month $e.Month }}{{ $out = printf "%s – %s" ($s.Format "January 2") ($e.Format "January 2, 2006") -}}
+  {{- else }}{{ $out = printf "%s–%d, %d" ($s.Format "January 2") $e.Day $e.Year }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

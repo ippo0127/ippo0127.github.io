@@ -1,0 +1,25 @@
+{{- /*
+  math-text.html と同じく $...$ を KaTeX で数式にするが、自動で取り込む文字列（arXiv のタイトルなど）用。
+  $ の数が合わない、KaTeX が読めないコマンドがある、などのときはビルドを止めずに元の文字列をそのまま出す。
+  Usage: partial "math-text-safe.html" (dict "text" .title "page" $page)
+*/ -}}
+{{- $text := string .text -}}
+{{- $parts := split $text "$" -}}
+{{- $out := "" -}}
+{{- $ok := not (modBool (len $parts) 2) -}}
+{{- if $ok -}}
+  {{- range $i, $part := $parts -}}
+    {{- if modBool $i 2 -}}
+      {{- $out = printf "%s%s" $out (htmlEscape $part) -}}
+    {{- else if $ok -}}
+      {{- with try (transform.ToMath $part (dict "output" "htmlAndMathml")) -}}
+        {{- if .Err }}{{ $ok = false }}{{ else }}{{ $out = printf "%s%s" $out .Value }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $ok -}}
+  {{- if gt (len $parts) 1 }}{{ .page.Store.Set "hasMath" true }}{{ end -}}
+  {{- return ($out | safeHTML) -}}
+{{- end -}}
+{{- return ($text | htmlEscape | safeHTML) -}}

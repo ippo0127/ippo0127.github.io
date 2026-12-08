@@ -17,6 +17,8 @@
 | 経歴（CV） | `content/cv.en.md`, `content/cv.ja.md` |
 | スライドなどの PDF | `static/files/`（`static/files/a.pdf` → `/files/a.pdf` で公開される） |
 | 論文の証明動画（HTML） | `static/movies/`（論文の `movies:` に載せる。元のファイルは `~/Documents/論文/<論文>/movies/site/`） |
+| arXiv digest（平日に毎日、クラウドの定期実行が自動で追加） | `data/arxiv/<発表日>.json`（`scripts/arxiv_digest.py` が作る。選ぶ基準は `docs/automation/arxiv-digest.md`） |
+| 研究会情報（毎週、クラウドの定期実行が自動で更新） | `data/events.yaml`（書き方と基準は `docs/automation/events.md`） |
 | 写真 | `static/images/profile.jpg` |
 | メールアドレス・写真のパス | `hugo.toml` の `[params]` |
 | 色・フォント・レイアウト | `assets/css/style.css`, `layouts/` |
@@ -69,6 +71,9 @@
 - Claude デスクトップアプリのプレビュー（`.claude/launch.json` の `hugo`）が起動しないときは、macOS が hugo の「書類」フォルダへのアクセスを止めている。システム設定で hugo にアクセスを許可してもらうか、`hugo -d <一時フォルダ>` でビルドしたものを確認する。
 
 ## 構成
+
+- サイトの柱は Research に加えて **arXiv digest**（`/arxiv/`）と **研究会情報**（`/events/`）。どちらも Claude のクラウドの定期実行（claude.ai/code/routines）が `docs/automation/` の手順書に従って data を更新し、`main` に push して公開する。手順や選ぶ基準を変えたいときは手順書を直す。
+- arXiv のタイトルの数式は `layouts/_partials/math-text-safe.html` で変換する（KaTeX が読めないときはビルドを止めずに元の文字列を出す）。研究会の日程の表示は `layouts/_partials/date-range.html`。
 
 - Hugo v0.168。新しいテンプレート構成（`layouts/baseof.html`, `home.html`, `page.html`, `_partials/`, `_shortcodes/`）で、外部テーマは使っていない。
 - Research ページのリストは shortcode（`{{< papers >}}`, `{{< talks selected >}}`, `{{< posters >}}`, `{{< awards >}}`）が `data/` から作る。1行の表示形式は `layouts/_partials/event-item.html` と `layouts/_shortcodes/papers.html` で決まる。

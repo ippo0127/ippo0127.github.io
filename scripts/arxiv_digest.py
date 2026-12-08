@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""arXiv digest の材料集めと書き出し（標準ライブラリだけで動く）。
+
+  python3 scripts/arxiv_digest.py fetch
+      arXiv の RSS から、その日に発表された新着（new と cross-list）を集めて
+      .cache/arxiv-candidates.json に保存し、選ぶための一覧を表示する。
+      すでに data/arxiv/ に載っている論文と、改訂版（replace）は除く。
+
+  python3 scripts/arxiv_digest.py write 2612.06409 2612.06412 ...
+      fetch で集めた候補のうち、指定した arXiv 番号の論文を
+      data/arxiv/<発表日>.json に書き出す。タイトル・著者は arXiv のデータをそのまま使う。
+      関連する論文がない日は、番号を付けずに write だけ実行する（空のリストを書く）。
+"""
+import email.utils
+import json
+import re
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CACHE = ROOT / ".cache" / "arxiv-candidates.json"
+DATA = ROOT / "data" / "arxiv"
+CATEGORIES = ["hep-th", "math-ph", "math.QA", "math.GT", "math.CT", "math.AT", "cond-mat.str-el"]
+NS = {"arxiv": "http://arxiv.org/schemas/atom", "dc": "http://purl.org/dc/elements/1.1/"}
+
+ACCENTS = {"'": "\u0301", "`": "\u0300", "^": "\u0302", '"': "\u0308", "~": "\u0303", "=": "\u0304", ".": "\u0307",
+           "c": "\u0327", "v": "\u030c", "u": "\u0306", "H": "\u030b", "k": "\u0328", "r": "\u030a"}
+LETTERS = {"o": "ø", "O": "Ø", "aa": "å", "AA": "Å", "ae": "æ", "AE": "Æ", "oe": "œ", "OE": "Œ", "ss": "ß", "l": "ł", "L": "Ł", "i": "ı", "j": "ȷ"}
+
+
+def detex(s):
+    r"""TeX のアクセント記号（Jos\'e, Stefa\'nski, {\o} など）を Unicode の文字に直す。$...$ の数式の中は触らない。"""
+    import unicodedata
+
+    def fix(text):
+        text = re.sub(r"\{?\\(aa|AA|ae|AE|oe|OE|ss|o|O|l|L|i|j)(?![A-Za-z])\}?", lambda m: LETTERS[m.group(1)], text)
+        text = re.sub(r"\\([cvuHkr])\s*\{\s*(\\?[A-Za-z]{1,2})\s*\}|\\([cvuHkr])\s+([A-Za-z])",
+                      lambda m: (LETTERS.get((m.group(2) or m.group(4)).lstrip("\\"), (m.group(2) or m.group(4)).lstrip("\\"))) + ACCENTS[m.group(1) or m.group(3)], text)
+        text = re.sub(r"\{?\\(['`^\"~=.])\s*\{?\s*(\\?[A-Za-z])\}?\}?",
+                      lambda m: LETTERS.get(m.group(2).lstrip("\\"), m.group(2).lstrip("\\")) + ACCENTS[m.group(1)], text)
+        return unicodedata.normalize("NFC", text)
+
+    parts = s.split("$")
+    return "$".join(fix(p) if i % 2 == 0 else p for i, p in enumerate(parts))
+
+
+def fetch_feed(cat):
+    req = urllib.request.Request(f"https://rss.arxiv.org/rss/{cat}", headers={"User-Agent": "ippo0127.github.io arXiv digest"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return ET.fromstring(r.read())
+
+
+def already_listed():
+    ids = set()
+    for f in DATA.glob("*.json"):
+        for p in json.loads(f.read_text(encoding="utf-8")).get("papers", []):
+            ids.add(p["id"])
+    return ids
+
+
+def fetch():
+    seen = already_listed()
+    papers, date = {}, None
+    for cat in CATEGORIES:
+        channel = fetch_feed(cat).find("channel")
+        pub = channel.findtext("pubDate")
+        if pub:
+            d = email.utils.parsedate_to_datetime(pub).date().isoformat()
+            date = max(date or d, d)
+        for item in channel.findall("item"):
+            kind = item.findtext("arxiv:announce_type", default="", namespaces=NS)
+            if kind not in ("new", "cross"):
+                continue
+            pid = item.findtext("link", "").rsplit("/", 1)[-1]
+            if not pid or pid in seen or pid in papers:
+                continue
+            desc = item.findtext("description", "")
+            abstract = desc.split("Abstract:", 1)[-1].strip()
+            authors = [detex(a.strip()) for a in re.split(r",\s*", item.findtext("dc:creator", default="", namespaces=NS)) if a.strip()]
+            papers[pid] = {
+                "id": pid,
+                "title": detex(" ".join(item.findtext("title", "").split())),
+                "authors": authors,
+                "categories": [c.text for c in item.findall("category")],
+                "abstract": " ".join(abstract.split()),
+            }
+    CACHE.parent.mkdir(exist_ok=True)
+    CACHE.write_text(json.dumps({"date": date, "papers": list(papers.values())}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"announcement date: {date}   candidates: {len(papers)}   (saved to {CACHE.relative_to(ROOT)})\n")
+    for p in papers.values():
+        print(f"[{p['id']}] ({', '.join(p['categories'])}) {p['title']}")
+        print(f"    {', '.join(p['authors'][:6])}{' et al.' if len(p['authors']) > 6 else ''}")
+        print(f"    {p['abstract'][:450]}{'…' if len(p['abstract']) > 450 else ''}\n")
+
+
+def write(ids):
+    cache = json.loads(CACHE.read_text(encoding="utf-8"))
+    by_id = {p["id"]: p for p in cache["papers"]}
+    missing = [i for i in ids if i not in by_id]
+    if missing:
+        sys.exit(f"not among today's candidates: {', '.join(missing)}")
+    chosen = [{k: by_id[i][k] for k in ("id", "title", "authors", "categories")} for i in sorted(set(ids))]
+    DATA.mkdir(parents=True, exist_ok=True)
+    out = DATA / f"{cache['date']}.json"
+    out.write_text(json.dumps({"date": cache["date"], "papers": chosen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"wrote {out.relative_to(ROOT)} ({len(chosen)} papers)")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) >= 2 and sys.argv[1] == "fetch":
+        fetch()
+    elif len(sys.argv) >= 2 and sys.argv[1] == "write":
+        write(sys.argv[2:])
+    else:
+        sys.exit(__doc__)

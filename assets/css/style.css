@@ -356,3 +356,14 @@ a:hover { color: var(--emph); }
   font-size: .85rem;
 }
 .site-footer p { margin: 0; }
+
+/* ---------- arXiv digest / 研究会情報 ---------- */
+
+.digest-count {
+  margin-left: .6em;
+  font-size: .8em;
+  font-weight: 400;
+}
+.digest a.paper-title { color: var(--text); text-decoration: none; }
+.digest a.paper-title:hover { color: var(--link); text-decoration: underline; }
+.event-note { display: block; font-size: .9em; }

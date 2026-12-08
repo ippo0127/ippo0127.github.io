@@ -1,0 +1,32 @@
+{{- /*
+  arXiv digest: data/arxiv/<発表日>.json を新しい日から順に表示する（直近 10 日分）。
+  データは scripts/arxiv_digest.py が作る。論文はタイトル（arXiv へのリンク）と著者。
+  1 日分ごとに <h2> の見出しを出すと、layouts/page.html がポスターのブロックで囲む（ここでは囲まない）。
+*/ -}}
+{{- $lang := .Page.Language.Lang -}}
+{{- $days := slice -}}
+{{- range $k, $v := hugo.Data.arxiv }}{{ $days = $days | append $k }}{{ end -}}
+{{- range first 10 (sort $days "value" "desc") }}
+  {{- $d := index hugo.Data.arxiv . }}
+  {{- $t := time.AsTime $d.date }}
+  {{- $n := len $d.papers }}
+<h2>
+    {{- if eq $lang "ja" }}{{ $t.Year }}年{{ $t.Month | int }}月{{ $t.Day }}日（{{ index (slice "日" "月" "火" "水" "木" "金" "土") ($t.Weekday | int) }}）<span class="digest-count">{{ $n }}本</span>
+    {{- else }}{{ $t.Format "Monday, January 2, 2006" }}<span class="digest-count">{{ $n }} paper{{ if ne $n 1 }}s{{ end }}</span>{{ end -}}
+  </h2>
+  {{- if $d.papers }}
+    <ul class="papers digest">
+    {{- range $d.papers }}
+      {{- $authors := .authors }}
+      <li>
+        <a class="paper-title" href="https://arxiv.org/abs/{{ .id }}">{{ partial "math-text-safe.html" (dict "text" .title "page" $.Page) }}</a>
+        <span class="paper-meta">
+          {{- if gt (len $authors) 10 }}{{ delimit (first 10 $authors) ", " }} et al.{{ else }}{{ delimit $authors ", " }}{{ end -}}
+          , arXiv:{{ .id }} [{{ index .categories 0 }}]</span>
+      </li>
+    {{- end }}
+    </ul>
+  {{- else }}
+    <p>{{ if eq $lang "ja" }}この日は該当する論文がありませんでした．{{ else }}No matching papers on this day.{{ end }}</p>
+  {{- end }}
+{{- end }}

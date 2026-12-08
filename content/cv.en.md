@@ -2,7 +2,7 @@
 title: CV
 menus:
   main:
-    weight: 4
+    weight: 6
 ---
 
 ## Education

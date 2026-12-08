@@ -2,7 +2,7 @@
 title: 経歴
 menus:
   main:
-    weight: 4
+    weight: 6
 ---
 
 ## 学歴

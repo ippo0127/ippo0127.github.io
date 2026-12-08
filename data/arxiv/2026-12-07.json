@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-07",
+ "papers": [
+  {
+   "id": "2612.06409",
+   "title": "Algebraic Gapped Phases: from Modules to Coideals",
+   "authors": [
+    "Shadi Ali Ahmad",
+    "Marc S. Klinger"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.06416",
+   "title": "Monopole operators and criticality of $(2+1)d$ self-dual Chern-Simons-Higgs transitions",
+   "authors": [
+    "Matthew Blakeney",
+    "Chong Wang",
+    "Yunchao Zhang"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.06443",
+   "title": "Wormholes as detectors in the $\\mathcal{N}=2$ axiverse",
+   "authors": [
+    "Fabio Apruzzi",
+    "Luca Martucci"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.06671",
+   "title": "Family Seiberg-Witten invariant and Symplectic mapping class group on 4-manifolds with concave boundaries",
+   "authors": [
+    "Yi Du"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.06809",
+   "title": "Irregular Modules, Quantum Isomonodromy, and the Irregular KZ-BPZ Correspondence",
+   "authors": [
+    "Jie Sun"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.MP",
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.07029",
+   "title": "Elliptic Integrable Models from Fusion Categories",
+   "authors": [
+    "Yuan Miao",
+    "Yanming Su",
+    "Masahito Yamazaki",
+    "Xingyang Yu",
+    "Yi Zhang"
+   ],
+   "categories": [
+    "cond-mat.stat-mech",
+    "cond-mat.str-el",
+    "hep-th",
+    "math-ph",
+    "math.MP"
+   ]
+  },
+  {
+   "id": "2612.07099",
+   "title": "Triangular lattice critical points from categorical data",
+   "authors": [
+    "Rui Peng",
+    "Zhijun Yin",
+    "Ling-Yan Hung",
+    "Anran Jin",
+    "Kaixin Ji"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.stat-mech",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.07241",
+   "title": "Liouville Blocks from Spectral Networks Part II: Penner-type Matrix Models and CFT-abelianisation",
+   "authors": [
+    "Lotte Hollands",
+    "Subrabalan Murugesan"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.AG",
+    "math.MP"
+   ]
+  },
+  {
+   "id": "2612.07428",
+   "title": "Integrable formulation of three-point couplings in minimal models: the ${\\cal M}_{5,6}$ tetracritical Ising CFT",
+   "authors": [
+    "Arpad Hegedus",
+    "Apor Roth"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.07496",
+   "title": "Quasicentral approximation properties for actions of unitary tensor categories",
+   "authors": [
+    "Sergio Girǿn Pacheco",
+    "Kan Kitamura",
+    "Robert Neagu"
+   ],
+   "categories": [
+    "math.OA",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.07573",
+   "title": "Teichmüller TQFT version of the 3D-index",
+   "authors": [
+    "Davide Saccardo"
+   ],
+   "categories": [
+    "math.GT",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.07821",
+   "title": "R-current level of the induced gauge theory for the Higgs-branch $\\mathrm{CFT}_2$",
+   "authors": [
+    "Bogdan Stefański",
+    "Jr"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.07915",
+   "title": "Surface knots in S^4 with aspherical complements",
+   "authors": [
+    "R. İnanç Baykur"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  }
+ ]
+}
