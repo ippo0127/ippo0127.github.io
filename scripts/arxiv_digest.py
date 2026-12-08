@@ -10,6 +10,14 @@
       fetch で集めた候補のうち、指定した arXiv 番号の論文を
       data/arxiv/<発表日>.json に書き出す。タイトル・著者は arXiv のデータをそのまま使う。
       関連する論文がない日は、番号を付けずに write だけ実行する（空のリストを書く）。
+
+  python3 scripts/arxiv_digest.py fetch-week
+      arXiv の過去1週間の一覧（list/<分野>/pastweek）から、data/arxiv/ にまだない発表日の新着と
+      cross-list を集め、アブストラクトを arXiv API で取ってきて .cache/arxiv-week.json に保存し、日ごとに表示する。
+      定期実行が抜けた日もこれで埋められる（毎日の更新はこちらを使う）。
+
+  python3 scripts/arxiv_digest.py write --date 2026-12-04 2612.03001 ...
+      fetch-week で集めた候補のうち、その発表日の分から指定した論文を data/arxiv/<発表日>.json に書き出す。
 """
 import email.utils
 import json
@@ -21,6 +29,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache" / "arxiv-candidates.json"
+WEEK_CACHE = ROOT / ".cache" / "arxiv-week.json"
 DATA = ROOT / "data" / "arxiv"
 CATEGORIES = ["hep-th", "math-ph", "math.QA", "math.GT", "math.CT", "math.AT", "cond-mat.str-el"]
 NS = {"arxiv": "http://arxiv.org/schemas/atom", "dc": "http://purl.org/dc/elements/1.1/"}
@@ -99,8 +108,78 @@ def fetch():
         print(f"    {p['abstract'][:450]}{'…' if len(p['abstract']) > 450 else ''}\n")
 
 
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "ippo0127.github.io arXiv digest"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def fetch_week():
+    import datetime
+    import html as htmllib
+    import time
+    have = {f.stem for f in DATA.glob("*.json")}
+    seen = already_listed()
+    days = {}
+    for cat in CATEGORIES:
+        page = get(f"https://arxiv.org/list/{cat}/pastweek?show=2000")
+        for sec in re.split(r"<h3>", page)[1:]:
+            head = re.match(r"\s*([A-Za-z]{3}, \d{1,2} [A-Za-z]{3} \d{4})", sec)
+            if not head:
+                continue
+            date = datetime.datetime.strptime(head.group(1), "%a, %d %b %Y").date().isoformat()
+            if date in have:
+                continue
+            for dt, dd in re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", sec, re.S):
+                m = re.search(r'id="(\d{4}\.\d{4,5})"', dt)
+                if not m or m.group(1) in seen:
+                    continue
+                pid = m.group(1)
+                title = re.search(r"<div class=.list-title[^>]*>.*?</span>(.*?)</div>", dd, re.S)
+                authors = re.findall(r"<a href=[^>]*searchtype=author[^>]*>(.*?)</a>", dd)
+                subjects = re.search(r"<div class=.list-subjects.>(.*?)</div>", dd, re.S)
+                cats = re.findall(r"\(([a-z\-]+(?:\.[A-Za-z\-]+)?)\)", subjects.group(1)) if subjects else [cat]
+                days.setdefault(date, {})[pid] = {
+                    "id": pid,
+                    "title": detex(" ".join(htmllib.unescape(re.sub(r"<[^>]+>", "", title.group(1) if title else "")).split())),
+                    "authors": [detex(" ".join(htmllib.unescape(a).split())) for a in authors],
+                    "categories": cats or [cat],
+                    "abstract": "",
+                }
+        time.sleep(3)
+    ids = [pid for d in days.values() for pid in d]
+    for i in range(0, len(ids), 100):
+        feed = ET.fromstring(get("https://export.arxiv.org/api/query?max_results=100&id_list=" + ",".join(ids[i:i + 100])))
+        atom = {"a": "http://www.w3.org/2005/Atom"}
+        for entry in feed.findall("a:entry", atom):
+            pid = re.sub(r"v\d+$", "", entry.findtext("a:id", "", atom).rsplit("/", 1)[-1])
+            for d in days.values():
+                if pid in d:
+                    d[pid]["abstract"] = " ".join(entry.findtext("a:summary", "", atom).split())
+        time.sleep(3)
+    out = {date: list(ps.values()) for date, ps in sorted(days.items())}
+    WEEK_CACHE.parent.mkdir(exist_ok=True)
+    WEEK_CACHE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not out:
+        print("every announcement day of the past week already has a digest")
+    for date, ps in out.items():
+        print(f"===== announcement date: {date}   candidates: {len(ps)}\n")
+        for p in ps:
+            print(f"[{p['id']}] ({', '.join(p['categories'])}) {p['title']}")
+            print(f"    {', '.join(p['authors'][:6])}{' et al.' if len(p['authors']) > 6 else ''}")
+            print(f"    {p['abstract'][:300]}{'…' if len(p['abstract']) > 300 else ''}\n")
+
+
 def write(ids):
-    cache = json.loads(CACHE.read_text(encoding="utf-8"))
+    date = None
+    if ids[:1] == ["--date"]:
+        date, ids = ids[1], ids[2:]
+        week = json.loads(WEEK_CACHE.read_text(encoding="utf-8"))
+        if date not in week:
+            sys.exit(f"{date} is not among the days collected by fetch-week")
+        cache = {"date": date, "papers": week[date]}
+    else:
+        cache = json.loads(CACHE.read_text(encoding="utf-8"))
     by_id = {p["id"]: p for p in cache["papers"]}
     missing = [i for i in ids if i not in by_id]
     if missing:
@@ -115,6 +194,8 @@ def write(ids):
 if __name__ == "__main__":
     if len(sys.argv) >= 2 and sys.argv[1] == "fetch":
         fetch()
+    elif len(sys.argv) >= 2 and sys.argv[1] == "fetch-week":
+        fetch_week()
     elif len(sys.argv) >= 2 and sys.argv[1] == "write":
         write(sys.argv[2:])
     else:

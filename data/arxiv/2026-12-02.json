@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-02",
+ "papers": [
+  {
+   "id": "2612.00032",
+   "title": "BV-BFV Geometry and Donaldson-Thomas Theory",
+   "authors": [
+    "Nima Moshayedi"
+   ],
+   "categories": [
+    "math-ph",
+    "math.AG"
+   ]
+  },
+  {
+   "id": "2612.00046",
+   "title": "Towards an understanding of the Yang-Mills Existence and Mass Gap problem",
+   "authors": [
+    "Wojciech Dybalski",
+    "Yoh Tanimoto",
+    "Alexander Stottmeister"
+   ],
+   "categories": [
+    "math-ph",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.00066",
+   "title": "Exotic smooth structure detected by a four-dimensional state sum",
+   "authors": [
+    "Gerald Höhn"
+   ],
+   "categories": [
+    "math.GT",
+    "math.AT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.00104",
+   "title": "Twisting and reducing the superconformal bootstrap",
+   "authors": [
+    "Mitchell Woolley"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.00130",
+   "title": "Modave Lecture Notes: Operators, Index, Black Holes and Fortuity in $\\mathcal{N}=4$ Super-Yang-Mills",
+   "authors": [
+    "Siyul Lee"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.00162",
+   "title": "Irreversibility of Learning: Monotonicity Theorems for Universal Quantities under Measurement-Induced RG flow",
+   "authors": [
+    "Rushikesh A. Patil",
+    "Andreas W. W. Ludwig"
+   ],
+   "categories": [
+    "cond-mat.stat-mech",
+    "cond-mat.dis-nn",
+    "cond-mat.str-el",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.00271",
+   "title": "The single-trace BPS cohomology in 4d and 3d",
+   "authors": [
+    "Connor Behan",
+    "Davide Gaiotto"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.00361",
+   "title": "HOMFLY-PT homology, positivity and applications via spectral sequence",
+   "authors": [
+    "Maciej Borodzik",
+    "Naageswaran Manikandan"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.00795",
+   "title": "Phase Response of Surface Defects",
+   "authors": [
+    "Chen-Te Ma"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.00938",
+   "title": "A positive metric for two-dimensional boundaries and defects",
+   "authors": [
+    "Kristan Jensen"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.00964",
+   "title": "Generators and relations for $O_n^\\circ(V)$",
+   "authors": [
+    "Nathan Vander Werf"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.00971",
+   "title": "A Mixed-state Topological Invariant",
+   "authors": [
+    "Timothy H. Hsieh",
+    "Isaac H. Kim",
+    "Shengqi Sang",
+    "Zijian Song"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.00991",
+   "title": "Framed quivers from compact D6-branes and their mirrors",
+   "authors": [
+    "Ondrej Hulik"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.01059",
+   "title": "Haagerup symmetry in a rank-six lattice conformal field theory",
+   "authors": [
+    "Cédric Arhancet"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.01382",
+   "title": "Schur indices of Argyres Douglas theories from semisimple irregular punctures",
+   "authors": [
+    "Peihe Yang"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.01398",
+   "title": "Anomaly cancellation and the existence of gauge-invariant Weyl measures on the lattice",
+   "authors": [
+    "Xing-Bo Yuan"
+   ],
+   "categories": [
+    "hep-lat",
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.01447",
+   "title": "Riemann-Hilbert problems for flopping contractions",
+   "authors": [
+    "Naoki Koseki"
+   ],
+   "categories": [
+    "math.AG",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.01496",
+   "title": "Infrared TQFT and Boundary Phases of Confining $(SU(4)/\\mathbb{Z}_2)_0$ Yang-Mills Theory",
+   "authors": [
+    "Jin Chen",
+    "Zhihao Duan",
+    "Qiang Jia",
+    "Sungjay Lee"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.01663",
+   "title": "The 6d (2,0) index from M2-branes",
+   "authors": [
+    "Tadashi Okazaki"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.01718",
+   "title": "Mutual information and the global index for conformal nets",
+   "authors": [
+    "Feng Xu"
+   ],
+   "categories": [
+    "math-ph",
+    "math.OA"
+   ]
+  },
+  {
+   "id": "2612.01928",
+   "title": "Generalized Symmetries in Composite Higgs Models",
+   "authors": [
+    "Mohamed M. Anber",
+    "Ning Chen",
+    "Da Liu"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.01929",
+   "title": "Two-Group Constraints on Composite Higgs Models",
+   "authors": [
+    "Mohamed M. Anber",
+    "Ning Chen",
+    "Da Liu"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.01968",
+   "title": "Jordan blocks of quantum KdV from resonant BLZ polynomials at $c=-2$",
+   "authors": [
+    "Ye Zhou"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "nlin.SI"
+   ]
+  },
+  {
+   "id": "2612.01997",
+   "title": "On the kernels of mapping class group representations of dimension at most $g (g-1)$",
+   "authors": [
+    "Thiago Brevidelli"
+   ],
+   "categories": [
+    "math.GT",
+    "math.GR"
+   ]
+  },
+  {
+   "id": "2612.02044",
+   "title": "2D Gravity from Mellin Averaging",
+   "authors": [
+    "Jonah Kudler-Flam",
+    "Badis Labbedi"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.02204",
+   "title": "Spectral gap, stability, and $\\mathbb{Z}_2$ topological order for triangular-lattice Rokhsar-Kivelson and Moessner-Sondhi quantum dimer models",
+   "authors": [
+    "Yuanda Xu"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "math-ph",
+    "math.PR",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.02249",
+   "title": "$y$-ified Khovanov homology, Koszul duality, and knot concordance",
+   "authors": [
+    "Taketo Sano"
+   ],
+   "categories": [
+    "math.GT",
+    "math.AT"
+   ]
+  },
+  {
+   "id": "2612.02271",
+   "title": "Perturbative/non-perturbative relations from $β$-ensembles",
+   "authors": [
+    "Ilmar Gahramanov"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.02358",
+   "title": "Haagerup Symmetry in String Theory",
+   "authors": [
+    "Justin Kaidi"
+   ],
+   "categories": [
+    "hep-th",
+    "math.CT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.02398",
+   "title": "Integrable Halperin fractional quantum Hall edges beyond free theory",
+   "authors": [
+    "Zihan Zhou",
+    "Chen Bai",
+    "Yuqi Li",
+    "Biao Lian",
+    "Xiao Wang"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "math-ph"
+   ]
+  }
+ ]
+}

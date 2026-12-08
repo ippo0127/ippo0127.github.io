@@ -1,0 +1,416 @@
+{
+ "date": "2026-12-01",
+ "papers": [
+  {
+   "id": "2611.38145",
+   "title": "Why S exists: the Haag-Ruelle theory",
+   "authors": [
+    "Aditya Hebbar",
+    "Thomas Pochart",
+    "Balt C. van Rees"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2611.38233",
+   "title": "Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\\mathbb{CP}^3$ Code",
+   "authors": [
+    "Po-Shen Hsin",
+    "Ryohei Kobayashi",
+    "Zhenghan Wang"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2611.38377",
+   "title": "Knot Categorification from Mirror Symmetry, Part III: String Theory Origin",
+   "authors": [
+    "Mina Aganagic"
+   ],
+   "categories": [
+    "hep-th",
+    "math.GT",
+    "math.QA",
+    "math.RT",
+    "math.SG"
+   ]
+  },
+  {
+   "id": "2611.38603",
+   "title": "Quantized necklace Lie algebras, graded quotients of HOMFLYPT skein algebras, and formality for genus $0$ surfaces",
+   "authors": [
+    "Hiroaki Karuo",
+    "Shunsuke Tsuji"
+   ],
+   "categories": [
+    "math.QA",
+    "math.GT",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2611.38805",
+   "title": "Skein theory for $\\mathfrak{sl}_{2|1}$-webs",
+   "authors": [
+    "Stavros Garoufalidis",
+    "Tao Yu"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2611.39085",
+   "title": "Conformal Minimal Models from Functional Dimensional Regularization",
+   "authors": [
+    "A. Codello"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2611.39186",
+   "title": "Entanglement Across A Conformal Interface Is Bounded Below By Energy Transmission",
+   "authors": [
+    "Elisa Gramaglia",
+    "Andreas Karch",
+    "Hirosi Ooguri",
+    "Mianqi Wang"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2611.39230",
+   "title": "Non-Linear Schrödinger and Korteweg-de Vries from 4d Chern-Simons Theory",
+   "authors": [
+    "Roland Bittleston"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2611.39255",
+   "title": "Topological phases and extendible states",
+   "authors": [
+    "Isaac H. Kim",
+    "Alexei Kitaev",
+    "Daniel Ranard"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2611.39283",
+   "title": "Lecture Notes on OpenAI paper \"Scale and conformal symmetry in four-dimensional operational quantum field theory\"",
+   "authors": [
+    "Yu Nakayama"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2611.39558",
+   "title": "Exceptional Massive Quivers",
+   "authors": [
+    "Ting-Kai Chen",
+    "Jin Chen"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2611.39736",
+   "title": "A twisted analogue of Kitaev's quantum double model from strings in a higher-form magnetic field",
+   "authors": [
+    "T. Krajewski",
+    "M.-B. Ziane"
+   ],
+   "categories": [
+    "math-ph",
+    "hep-th",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2611.39815",
+   "title": "A Kazhdan--Lusztig correspondence at admissible levels in type $A$",
+   "authors": [
+    "Jianqi Liu",
+    "Xingting Wang"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2611.39985",
+   "title": "(2+1)-Dimensional Phases With a Unique Vacuum and Generalized Fiber 2-Functors",
+   "authors": [
+    "Jamie J. Pearson",
+    "Apoorv Tiwari",
+    "Hao Xu"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2611.39989",
+   "title": "The Volume Conjecture for One-Edge 3-Manifolds with Geodesic Boundary",
+   "authors": [
+    "Yunpeng Meng",
+    "Baojun Wu",
+    "Yuxuan Yang"
+   ],
+   "categories": [
+    "math.GT",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2611.40000",
+   "title": "Some stably exotic non-orientable four-manifolds with small Euler characteristic",
+   "authors": [
+    "Sebastián M. Camponovo"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2611.40154",
+   "title": "An explicit categorification of a Jones polynomial for tangles",
+   "authors": [
+    "Jing-Wen Gao",
+    "Jian Liu",
+    "Kefeng Liu",
+    "Li Shen"
+   ],
+   "categories": [
+    "math.AT",
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2611.40164",
+   "title": "4D Topological Quantum Field Theory, part II: TQFTs from (Fusion) 2-Categories, their Membrane-Net Interpretation, and Higher Kirby Colors",
+   "authors": [
+    "Lily Reisch"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.str-el",
+    "hep-th",
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2611.40304",
+   "title": "Towards Batyrev-Borisov mirrors from a graded Morrison-Plesser parent",
+   "authors": [
+    "Wei Gu"
+   ],
+   "categories": [
+    "hep-th",
+    "math.AG"
+   ]
+  },
+  {
+   "id": "2611.40320",
+   "title": "Equivariant fixed points on Tambara-Yamagami categories",
+   "authors": [
+    "Alexander Betz",
+    "David Green",
+    "Magnus Hanson"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2611.40393",
+   "title": "Dimension bounds on skein modules",
+   "authors": [
+    "Giulio Belletti"
+   ],
+   "categories": [
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2611.40415",
+   "title": "A Fusion Category Admitting No Hermitian Structure",
+   "authors": [
+    "Hanshi Yang"
+   ],
+   "categories": [
+    "math.QA",
+    "math-ph",
+    "math.CT"
+   ]
+  },
+  {
+   "id": "2611.40729",
+   "title": "On braided fusion categories of almost square-free dimension and pointed central de-equivariantizations",
+   "authors": [
+    "Sebastian Burciu",
+    "Jingcheng Dong"
+   ],
+   "categories": [
+    "math.QA",
+    "math-ph",
+    "math.GR"
+   ]
+  },
+  {
+   "id": "2611.40776",
+   "title": "Lagrangian Algebras and Brauer-Picard Groupoids of Finite Tensor Categories",
+   "authors": [
+    "Kenichi Shimizu",
+    "Harshit Yadav"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2611.40806",
+   "title": "Fusion rules for group-theoretical fusion 2-categories",
+   "authors": [
+    "Hanlin Lin",
+    "Qing-Rui Wang",
+    "Hao Zheng"
+   ],
+   "categories": [
+    "math.CT",
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2611.40854",
+   "title": "Blowup Wilson loop fusion in 5d $\\mathcal{N}=1$ SYM from Hirota hierarchy",
+   "authors": [
+    "Jie Gu",
+    "Ideal Majtara"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2611.41002",
+   "title": "Remark on perturbative/non-perturbative relations at higher genus",
+   "authors": [
+    "Ilmar Gahramanov"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2611.41173",
+   "title": "Quantum dilogarithm and associators",
+   "authors": [
+    "Hidekazu Furusho"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2611.41450",
+   "title": "Classification and VOA reconstruction of braided fusion categories of type $\\mathfrak{sl}_N$",
+   "authors": [
+    "Thomas Creuztig",
+    "Terry Gannon",
+    "Jinwei Yang"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2611.41734",
+   "title": "Higher Genera Perturbative/Non-Perturbative Relations",
+   "authors": [
+    "Emir Oğuz Kaya",
+    "Eray Konya",
+    "Can Kozçaz"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2611.41736",
+   "title": "Flux-Quantized Massive Type IIA Borcherds Hierarchy and D6-Cobordism",
+   "authors": [
+    "Nikita Golub",
+    "Hisham Sati",
+    "Urs Schreiber"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.AT",
+    "math.KT"
+   ]
+  },
+  {
+   "id": "2611.41773",
+   "title": "Constructive Resurgence in Higher Genus: Quantum Geometry and Moduli Spaces of WKB Curves",
+   "authors": [
+    "Atakan Çavuşoğlu",
+    "Kemal Tezgin"
+   ],
+   "categories": [
+    "hep-th",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2611.41892",
+   "title": "Correlation functions from integrability: 2D fishnets",
+   "authors": [
+    "Carlos Bercini",
+    "Simon Ekhammar",
+    "Nikolay Gromov",
+    "Paul Ryan"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  }
+ ]
+}

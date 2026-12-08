@@ -60,6 +60,17 @@
   note_ja: "KAIST で開かれる，弦理論・素粒子・宇宙論についてのアジアの大学院生向けの2週間の冬の学校．"
   checked: 2026-12-08
 
+- title: "Trends in Modern Geometry: Second Series, 2027"
+  kind: conference
+  start: 2027-01-11
+  end: 2027-01-15
+  place: "Tokyo, Japan"
+  place_ja: "東京（日本）"
+  url: "https://www.ms.u-tokyo.ac.jp/~konno/Conference/Trends27.html"
+  note: "Geometry conference at the Graduate School of Mathematical Sciences, University of Tokyo, with speakers including Simon Donaldson, Tomasz Mrowka, Gregory Moore, Hirosi Ooguri, and Kantaro Ohmori."
+  note_ja: "東大数理（駒場）で開かれる幾何学の研究会．Simon Donaldson，Tomasz Mrowka，Gregory Moore，大栗博司，大森寛太郎らが講演する．"
+  checked: 2026-12-08
+
 - title: "Iberian Strings 2027"
   kind: conference
   start: 2027-01-19

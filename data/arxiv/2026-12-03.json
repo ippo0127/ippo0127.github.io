@@ -1,0 +1,371 @@
+{
+ "date": "2026-12-03",
+ "papers": [
+  {
+   "id": "2611.37147",
+   "title": "Correspondence between Gravitational Virtual Structure Constants and Gravitational Gromov-Witten Invariants of Projective Calabi-Yau Hypersurfaces",
+   "authors": [
+    "Masao Jinzenji"
+   ],
+   "categories": [
+    "math.AG",
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.02570",
+   "title": "Asymptotic Generalized Symmetries",
+   "authors": [
+    "T. Daniel Brennan",
+    "Michele Del Zotto",
+    "Jaipratap Singh Grewal",
+    "Andrea Grigoletto",
+    "Giorgio Pizzolo"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "hep-ph"
+   ]
+  },
+  {
+   "id": "2612.02573",
+   "title": "Mixed-State and Gapless Topological Phases: a Unified Framework",
+   "authors": [
+    "Rui Wen",
+    "Alison Warman",
+    "Francisco Divi",
+    "Dominic V. Else",
+    "Sakura Schafer-Nameki"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "math-ph",
+    "math.QA",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.02586",
+   "title": "Fractionalized Excitations in Gapless Topological Phases",
+   "authors": [
+    "Francisco Divi",
+    "Dominic V. Else"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.02591",
+   "title": "Flux Quantization of the Complete Massive Type IIA Hierarchy from M-Theory",
+   "authors": [
+    "Nikita Golub",
+    "Hisham Sati",
+    "Urs Schreiber"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.KT"
+   ]
+  },
+  {
+   "id": "2612.02600",
+   "title": "Pushing the boundaries: new MSW invariants for compact Calabi-Yau threefolds",
+   "authors": [
+    "Sergei Alexandrov",
+    "Soheyla Feyzbakhsh",
+    "Albrecht Klemm",
+    "Boris Pioline",
+    "Thorsten Schimannek",
+    "CYCLOPS collaboration"
+   ],
+   "categories": [
+    "hep-th",
+    "math.AG"
+   ]
+  },
+  {
+   "id": "2612.02604",
+   "title": "Worldsheet TFTs Near Spacetime Singularities",
+   "authors": [
+    "Yaron Oz",
+    "Yoav Zigdon"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.02611",
+   "title": "Temperley-Lieb and Fusion",
+   "authors": [
+    "Marius de Leeuw",
+    "Tommaso Franzini",
+    "Adolfo Holguin",
+    "Vera Posch"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.02614",
+   "title": "Non-Invertible Symmetry in the Soft Limit",
+   "authors": [
+    "Jonah Berean-Dutcher",
+    "Nathan Castet",
+    "Julio Parra-Martinez"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.02647",
+   "title": "$\\mathcal{N}=2$ Instantons at Large $N$",
+   "authors": [
+    "M. Billo",
+    "L. De Lillo",
+    "M. Frau",
+    "F. Galvagno",
+    "A. Lerda",
+    "P. Vallarino"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.02707",
+   "title": "Torsion, quadratic refinements and covers in four-dimensional gauge theory I: The topological sector at every discrete theta angle",
+   "authors": [
+    "Louis Hugo Brewis"
+   ],
+   "categories": [
+    "math.AG",
+    "math-ph",
+    "math.DG",
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.02911",
+   "title": "Simple generators of fusion categories in arbitrary characteristic",
+   "authors": [
+    "Shlomo Gelaki"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.03121",
+   "title": "Asymptotics of Turaev--Viro invariants and PSL(2, C)$-representation volumes",
+   "authors": [
+    "Efstratia Kalfagianni",
+    "Shashini Marasinghe",
+    "Ka Ho Wong"
+   ],
+   "categories": [
+    "math.GT",
+    "math-ph",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.03296",
+   "title": "Non-invertible Symmetries and Emergent Maxwell Theories in $\\mathbb{Z}_N$ Lattice Gauge Theories",
+   "authors": [
+    "Satoshi Yamaguchi"
+   ],
+   "categories": [
+    "hep-lat",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.03617",
+   "title": "Approximate Haag duality is almost exact",
+   "authors": [
+    "Ruizhi Liu",
+    "Lauritz van Luijk",
+    "Pieter Naaijkens",
+    "Yoshiko Ogata",
+    "Alexander Stottmeister",
+    "Daniel Wallick",
+    "Henrik Wilming"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.str-el",
+    "math.OA",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.03690",
+   "title": "Liouville theory on arbitrary surfaces and Virasoro crossing kernels",
+   "authors": [
+    "Scott Collier",
+    "Lorenz Eberhardt",
+    "Victor A. Rodriguez"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.03720",
+   "title": "Extremal Geometry of Narain Lattices",
+   "authors": [
+    "Avi Mehra"
+   ],
+   "categories": [
+    "math.MG",
+    "hep-th",
+    "math-ph",
+    "math.NT"
+   ]
+  },
+  {
+   "id": "2612.03852",
+   "title": "Exact bosonized phases as a benchmark for the lattice $η$ invariant in two dimensions",
+   "authors": [
+    "Okuto Morikawa",
+    "Soma Onoda"
+   ],
+   "categories": [
+    "hep-lat",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.04015",
+   "title": "The amplituhedron is a ball",
+   "authors": [
+    "Thomas Lam"
+   ],
+   "categories": [
+    "math.CO",
+    "hep-th",
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.04022",
+   "title": "From Light-Ray Supersymmetry to $\\mathcal{L}_Λw_{1+\\infty}$ Algebras",
+   "authors": [
+    "Dhruva K.S"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.04211",
+   "title": "The Exact M5-brane Superconformal Index",
+   "authors": [
+    "Mathew Bullimore",
+    "Rishi Mouland"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.04212",
+   "title": "The Exact M5-brane Index I: Instanton Formula",
+   "authors": [
+    "Mathew Bullimore",
+    "Rishi Mouland"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.04237",
+   "title": "Classical integrability of the Koroteev--Shakirov system with elliptic dependence on momenta and trigonometric or rational dependence on coordinates",
+   "authors": [
+    "A. Zotov"
+   ],
+   "categories": [
+    "math-ph",
+    "hep-th",
+    "nlin.SI"
+   ]
+  },
+  {
+   "id": "2612.04265",
+   "title": "MSW invariants for a determinantal Calabi-Yau threefold",
+   "authors": [
+    "Joseph McGovern",
+    "Emanuel Scheidegger"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.04290",
+   "title": "Discrete Symmetry Resolved Spectral Universality at Large Spin",
+   "authors": [
+    "Indranil Dey"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.04305",
+   "title": "Monodromy defects, anomalies, and spontaneous symmetry breaking",
+   "authors": [
+    "Philip Boyle Smith",
+    "Marco Caramanti",
+    "Gabriel Cuomo",
+    "Michele Tortora",
+    "Yifan Wang"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.04320",
+   "title": "Branched covers of Riemann sphere and some identities for twisted intertwining operators in nonabelian orbifold CFT",
+   "authors": [
+    "Jishen Du"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.04345",
+   "title": "Flavor-incoherent Luttinger liquids from emergent paraparticles",
+   "authors": [
+    "Chinmay Giridhar",
+    "Vir B. Bulchandani"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.stat-mech",
+    "hep-th",
+    "quant-ph"
+   ]
+  }
+ ]
+}

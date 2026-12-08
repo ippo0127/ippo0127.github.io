@@ -15,6 +15,16 @@
    ]
   },
   {
+   "id": "2612.06412",
+   "title": "A microscopic account for the entropy of baryonically charged black holes",
+   "authors": [
+    "Ziruo Zhang"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
    "id": "2612.06416",
    "title": "Monopole operators and criticality of $(2+1)d$ self-dual Chern-Simons-Higgs transitions",
    "authors": [
@@ -25,6 +35,21 @@
    "categories": [
     "cond-mat.str-el",
     "hep-th"
+   ]
+  },
+  {
+   "id": "2612.06426",
+   "title": "Off-shell color-kinematics duality for self-dual Yang-Mills theory",
+   "authors": [
+    "Roberto Bonezzi",
+    "Christoph Chiaffrino",
+    "Olaf Hohm",
+    "Maria Foteini Kallimani"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.MP"
    ]
   },
   {
@@ -111,6 +136,22 @@
    ]
   },
   {
+   "id": "2612.07304",
+   "title": "Borel Summation, Exact WKB and the Direct Monodromy Problem for the Six Painlevé Equations",
+   "authors": [
+    "Mohamad Alameddine",
+    "Sergej Laub",
+    "Olivier Marchal"
+   ],
+   "categories": [
+    "math-ph",
+    "math.DG",
+    "math.FA",
+    "math.MP",
+    "nlin.SI"
+   ]
+  },
+  {
    "id": "2612.07428",
    "title": "Integrable formulation of three-point couplings in minimal models: the ${\\cal M}_{5,6}$ tetracritical Ising CFT",
    "authors": [
@@ -146,6 +187,23 @@
    ]
   },
   {
+   "id": "2612.07760",
+   "title": "Vertex operators for Schur and Schur's Q-functions via exactly solvable lattice models",
+   "authors": [
+    "Ben Brubaker",
+    "Andrew Hardt",
+    "Christian Korff",
+    "Simon Wood"
+   ],
+   "categories": [
+    "math.CO",
+    "math-ph",
+    "math.MP",
+    "math.RT",
+    "nlin.SI"
+   ]
+  },
+  {
    "id": "2612.07821",
    "title": "R-current level of the induced gauge theory for the Higgs-branch $\\mathrm{CFT}_2$",
    "authors": [
@@ -164,6 +222,31 @@
    ],
    "categories": [
     "math.GT"
+   ]
+  },
+  {
+   "id": "2612.07948",
+   "title": "The first-order $\\mathcal{E}$-model for auxiliary field sigma models",
+   "authors": [
+    "Nicola Baglioni",
+    "Ben Hoare",
+    "Parita Shah"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.07961",
+   "title": "Tensor diagrams and Ward identities in unitary matrix models",
+   "authors": [
+    "Alexei Morozov",
+    "Hasib Sifat"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.MP"
    ]
   }
  ]

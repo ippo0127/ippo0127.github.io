@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-04",
+ "papers": [
+  {
+   "id": "2612.04424",
+   "title": "Torsion, quadratic refinements and covers in four-dimensional gauge theory II: Crane--Yetter invariants of pointed categories and torsion backgrounds",
+   "authors": [
+    "Louis Hugo Brewis"
+   ],
+   "categories": [
+    "math.AG",
+    "math-ph",
+    "math.AT",
+    "math.CT",
+    "math.DG",
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.04497",
+   "title": "Integrable deformations of $\\mathcal{N} = 4$ sYM in twistor space and chiral holography",
+   "authors": [
+    "Eduardo Casali",
+    "Rafael Grossi",
+    "Eggon Viana"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.04519",
+   "title": "Nontriviality proof of the three-fermion QCA in 3d",
+   "authors": [
+    "Jeffrey Kwan",
+    "David M. Long",
+    "Jeongwan Haah"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.str-el",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.04526",
+   "title": "Orbifolds and Non-perturbative Symmetry Points",
+   "authors": [
+    "Alberto Castellano",
+    "Shi Chen",
+    "Cumrun Vafa"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.04624",
+   "title": "Classification and explicit construction of crossed modules",
+   "authors": [
+    "Petar Petrasinovic",
+    "Marko Vojinovic"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.04696",
+   "title": "Correlation functions of critical loop models",
+   "authors": [
+    "Paul Roux"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.04754",
+   "title": "Topological 5d $\\mathcal{N} = 2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\\infty$-n-categories of Knots and Branes",
+   "authors": [
+    "Arif Er",
+    "Meng-Chwan Tan"
+   ],
+   "categories": [
+    "hep-th",
+    "math.AG",
+    "math.DG",
+    "math.GT",
+    "math.SG"
+   ]
+  },
+  {
+   "id": "2612.04819",
+   "title": "Komaba Lectures on Chern-Simons Theory with Complex Gauge Groups",
+   "authors": [
+    "Masahito Yamazaki"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.04888",
+   "title": "Defect Partition Functions in Rotating Thermal Ensembles: Large Spin and the Surface Euler Anomaly",
+   "authors": [
+    "Yu Nakayama",
+    "Soichiro Shimamori"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech"
+   ]
+  },
+  {
+   "id": "2612.04962",
+   "title": "Quadratic elements and Witt classes of rank-one modular tensor categories",
+   "authors": [
+    "Harshit Yadav",
+    "Xingting Wang",
+    "Qing Zhang"
+   ],
+   "categories": [
+    "math.QA",
+    "math.CT"
+   ]
+  },
+  {
+   "id": "2612.04998",
+   "title": "Fermi Gas Formalism for 3D Super Chern-Simons Theories of Classical Affine Dynkin Quivers",
+   "authors": [
+    "Sanefumi Moriyama",
+    "Makoto Terashita"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.05626",
+   "title": "From Lie Superalgebra Root Lattices to Generalized Narain-Chern-Simons Theory",
+   "authors": [
+    "El Hassan Saidi"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.05779",
+   "title": "Pentagon identities on the lens space $L(r,-1)$",
+   "authors": [
+    "Şahin Çetin",
+    "Ilmar Gahramanov",
+    "Doğa Sağlam"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.05797",
+   "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model",
+   "authors": [
+    "Tokiro Numasawa",
+    "Keita Tsuji",
+    "Masataka Watanabe"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "hep-lat"
+   ]
+  },
+  {
+   "id": "2612.05987",
+   "title": "Cohomology and quantization of Lagrangian multiforms for the KdV hierarchy",
+   "authors": [
+    "Shintarou Yanagida"
+   ],
+   "categories": [
+    "math-ph",
+    "math.QA",
+    "nlin.SI"
+   ]
+  },
+  {
+   "id": "2612.06028",
+   "title": "Skein lasagna modules: notes from STOAT II",
+   "authors": [
+    "Soheil Azarpendar",
+    "Julia Bierent",
+    "Jennifer Brown",
+    "Tudor-Ioan Caba",
+    "Max Demirdilek",
+    "Alex Epelde",
+    "Livio Ferretti",
+    "Tyler Franke",
+    "Dominik Gdesz",
+    "Juan Ramón Gómez García",
+    "Alexis Guérin",
+    "Benjamin Haïoun",
+    "Sebastian Halbig",
+    "John Huerta",
+    "David Jordan",
+    "Amey Joshi",
+    "Patrick Kinnear",
+    "Mateusz Kujawski",
+    "Ayodeji Lindblad",
+    "Hanming Liu",
+    "Tomas Mejia Gomez",
+    "Karim Ritter von Merkl",
+    "Benjamin Morris",
+    "Ali Ramsey",
+    "Qiuyu Ren",
+    "Iordanis Romaidis",
+    "Max-Niklas Steffen",
+    "Luuk Stehouwer",
+    "Filippos Ilarion Sytilidis",
+    "Matthias Vancraeynest",
+    "Mira Wattal",
+    "Mike Willis",
+    "Maartje Wisse",
+    "Yicheng Yang"
+   ],
+   "categories": [
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.06085",
+   "title": "From 5d Coulomb branch to isolated singularities: rank two and three SCFTs",
+   "authors": [
+    "Yi-Nan Wang"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.AG"
+   ]
+  },
+  {
+   "id": "2612.06112",
+   "title": "Extended $O(n)$ symmetry and correlation functions of loop models",
+   "authors": [
+    "Paul Roux",
+    "Jesper Lykke Jacobsen",
+    "Hubert Saleur"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.06187",
+   "title": "An Enriques Orbifold of the GTVW K3 Model from odd $\\mathbb Z_4$ codes",
+   "authors": [
+    "Rajae Sammani",
+    "Abdellah Sebbar"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.06275",
+   "title": "Covariant and consistent anomalies from form-factor bootstrap",
+   "authors": [
+    "Hiren Kakkad",
+    "Rémy Larue",
+    "Alexander Ochirov"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.06313",
+   "title": "Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory",
+   "authors": [
+    "Gerald V. Dunne",
+    "Mustafa Türe",
+    "Mithat Ünsal"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  }
+ ]
+}
