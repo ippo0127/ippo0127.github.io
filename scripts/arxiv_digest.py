@@ -34,12 +34,16 @@ def detex(s):
     r"""TeX のアクセント記号（Jos\'e, Stefa\'nski, {\o} など）を Unicode の文字に直す。$...$ の数式の中は触らない。"""
     import unicodedata
 
+    def base(letter):
+        # \\i のように \\ の付いた文字だけ特殊文字（ı など）にする。ふつうの o は o のまま
+        return LETTERS.get(letter[1:], letter[1:]) if letter.startswith("\\") else letter
+
     def fix(text):
-        text = re.sub(r"\{?\\(aa|AA|ae|AE|oe|OE|ss|o|O|l|L|i|j)(?![A-Za-z])\}?", lambda m: LETTERS[m.group(1)], text)
         text = re.sub(r"\\([cvuHkr])\s*\{\s*(\\?[A-Za-z]{1,2})\s*\}|\\([cvuHkr])\s+([A-Za-z])",
-                      lambda m: (LETTERS.get((m.group(2) or m.group(4)).lstrip("\\"), (m.group(2) or m.group(4)).lstrip("\\"))) + ACCENTS[m.group(1) or m.group(3)], text)
+                      lambda m: base(m.group(2) or m.group(4)) + ACCENTS[m.group(1) or m.group(3)], text)
         text = re.sub(r"\{?\\(['`^\"~=.])\s*\{?\s*(\\?[A-Za-z])\}?\}?",
-                      lambda m: LETTERS.get(m.group(2).lstrip("\\"), m.group(2).lstrip("\\")) + ACCENTS[m.group(1)], text)
+                      lambda m: base(m.group(2)) + ACCENTS[m.group(1)], text)
+        text = re.sub(r"\{?\\(aa|AA|ae|AE|oe|OE|ss|o|O|l|L|i|j)(?![A-Za-z])\}?", lambda m: LETTERS[m.group(1)], text)
         return unicodedata.normalize("NFC", text)
 
     parts = s.split("$")

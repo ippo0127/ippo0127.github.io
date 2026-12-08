@@ -3,11 +3,12 @@
     {{< events meetings >}}  conference と workshop（終わったものは出さない。開始日の順）
     {{< events schools >}}   school（同上）
     {{< events seminars >}}  seminar = 定期的なセミナーシリーズ（日付なし。書いた順）
+    {{< events upcoming 6 >}} 研究会とスクールを合わせて、近い順に 6 件（Digest のページ）
   1行目にタイトル（公式ページへのリンク）、2行目に日程・場所・締切（過ぎた締切は出さない）、3行目に一言の説明。
 */ -}}
 {{- $lang := .Page.Language.Lang -}}
 {{- $group := .Get 0 -}}
-{{- $kinds := dict "meetings" (slice "conference" "workshop") "schools" (slice "school") "seminars" (slice "seminar") -}}
+{{- $kinds := dict "meetings" (slice "conference" "workshop") "schools" (slice "school") "seminars" (slice "seminar") "upcoming" (slice "conference" "workshop" "school") -}}
 {{- $sep := cond (eq $lang "ja") "，" ", " -}}
 {{- $deadlineLabel := dict "registration" (cond (eq $lang "ja") "参加登録" "registration") "application" (cond (eq $lang "ja") "応募" "application") "abstract" (cond (eq $lang "ja") "講演申込" "abstract submission") "support" (cond (eq $lang "ja") "旅費支援の申請" "travel support") -}}
 {{- $today := now.Format "2006-01-02" -}}
@@ -18,6 +19,7 @@
   {{- end }}
 {{- end -}}
 {{- if ne $group "seminars" }}{{ $items = sort $items "start" }}{{ end -}}
+{{- with .Get 1 }}{{ $items = first (int .) $items }}{{ end -}}
 {{- if $items }}
 <ul class="papers events">
 {{- range $items }}

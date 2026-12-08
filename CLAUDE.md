@@ -72,7 +72,7 @@
 
 ## 構成
 
-- サイトの柱は Research に加えて **arXiv digest**（`/arxiv/`）と **研究会情報**（`/events/`）。どちらも Claude のクラウドの定期実行（claude.ai/code/routines）が `docs/automation/` の手順書に従って data を更新し、`main` に push して公開する。手順や選ぶ基準を変えたいときは手順書を直す。
+- サイトの柱は Research に加えて **Digest**（日本語版は「新着情報」、`/digest/`）。Digest のページは直近の研究会と最新の arXiv の1日分をまとめて見せ、全体は **研究会情報**（`/events/`）と **arXiv digest**（`/arxiv/`）のページにある（メニューでは Digest の下に入れている）。どちらも Claude のクラウドの定期実行（claude.ai/code/routines）が `docs/automation/` の手順書に従って data を更新し、`main` に push して公開する。手順や選ぶ基準を変えたいときは手順書を直す。
 - arXiv のタイトルの数式は `layouts/_partials/math-text-safe.html` で変換する（KaTeX が読めないときはビルドを止めずに元の文字列を出す）。研究会の日程の表示は `layouts/_partials/date-range.html`。
 
 - Hugo v0.168。新しいテンプレート構成（`layouts/baseof.html`, `home.html`, `page.html`, `_partials/`, `_shortcodes/`）で、外部テーマは使っていない。

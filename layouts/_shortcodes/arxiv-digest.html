@@ -1,16 +1,21 @@
 {{- /*
-  arXiv digest: data/arxiv/<発表日>.json を新しい日から順に表示する（直近 10 日分）。
+  arXiv digest: data/arxiv/<発表日>.json を新しい日から順に表示する。
+    {{< arxiv-digest >}}                                       直近 10 日分（arXiv のページ）
+    {{< arxiv-digest days=1 label="New on arXiv" more="/arxiv/" >}}  最新の 1 日分に見出しの前置きと「過去の分」へのリンクを付ける（Digest のページ）
   データは scripts/arxiv_digest.py が作る。論文はタイトル（arXiv へのリンク）と著者。
   1 日分ごとに <h2> の見出しを出すと、layouts/page.html がポスターのブロックで囲む（ここでは囲まない）。
 */ -}}
 {{- $lang := .Page.Language.Lang -}}
 {{- $days := slice -}}
 {{- range $k, $v := hugo.Data.arxiv }}{{ $days = $days | append $k }}{{ end -}}
-{{- range first 10 (sort $days "value" "desc") }}
+{{- $label := .Get "label" -}}
+{{- $more := .Get "more" -}}
+{{- range first (int (.Get "days" | default 10)) (sort $days "value" "desc") }}
   {{- $d := index hugo.Data.arxiv . }}
   {{- $t := time.AsTime $d.date }}
   {{- $n := len $d.papers }}
 <h2>
+    {{- with $label }}{{ . }}{{ if eq $lang "ja" }}：{{ else }}: {{ end }}{{ end }}
     {{- if eq $lang "ja" }}{{ $t.Year }}年{{ $t.Month | int }}月{{ $t.Day }}日（{{ index (slice "日" "月" "火" "水" "木" "金" "土") ($t.Weekday | int) }}）<span class="digest-count">{{ $n }}本</span>
     {{- else }}{{ $t.Format "Monday, January 2, 2006" }}<span class="digest-count">{{ $n }} paper{{ if ne $n 1 }}s{{ end }}</span>{{ end -}}
   </h2>
@@ -28,5 +33,8 @@
     </ul>
   {{- else }}
     <p>{{ if eq $lang "ja" }}この日は該当する論文がありませんでした．{{ else }}No matching papers on this day.{{ end }}</p>
+  {{- end }}
+  {{- with $more }}
+<p class="more"><a href="{{ . }}">{{ if eq $lang "ja" }}過去の分も見る →{{ else }}Earlier days →{{ end }}</a></p>
   {{- end }}
 {{- end }}
