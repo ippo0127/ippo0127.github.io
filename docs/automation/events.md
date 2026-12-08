@@ -14,13 +14,13 @@ TQFT，CFT，一般化対称性（higher-form，non-invertible，categorical，S
 世界中が対象だが，日本の研究所（Kavli IPMU，京大基研・数理研，理研 iTHEMS，OIST，KEK など）の情報は特に拾う。
 弦理論・数理物理の大きな定例の研究会やスクールは，上のテーマが扱われうるので入れる（例：Strings，Eurostrings，String-Math，ICMP，Iberian Strings，場の理論と弦理論（基研），CERN Winter School on Supergravity, Strings and Gauge Theory，ICTP Spring School on Superstring Theory）。弦理論でも，現象論・宇宙論・重力の観測が主題の研究会は入れない。
 
-2026年12月8日の時点で公式ページがまだなかったもの（毎回探し，公式ページが出たら入れる）：Strings 2027，Eurostrings 2027，ICMP 2027，場の理論と弦理論 2027。
+公式ページがまだなくても，日程と場所が信頼できる一覧（String Theory Wiki https://stringwiki.github.io/conferences/ など）で分かる大きな研究会は入れてよい。そのときは url にその一覧のページを書き，note の最後に "No official website yet; dates from the String Theory Wiki."，note_ja の最後に「公式ページはまだなく，日程は String Theory Wiki による．」と書く。公式ページが出たら url と note を差し替える。日程が一覧にも書かれていないもの（2026年12月8日時点の ICMP 2027，場の理論と弦理論 2027 など）は載せない。
 
 ## 手順
 
 1. `data/events.yaml` を読み，今ある項目を把握する。
 2. WebSearch で新しい情報を探す（例：「workshop generalized symmetries 2027」「TQFT school 2027」「categorical symmetries conference」「YITP workshop 2027」「Simons Center workshop 2027 symmetries」など。毎回少しずつ言い回しを変える）。
-3. 候補ごとに **公式ページを WebFetch で開き**，タイトル・日程・場所をそこで確かめる。公式ページを開けないもの，日程が書かれていないものは載せない。日付を推測で書いてはいけない。
+3. 候補ごとに **公式ページを WebFetch で開き**，タイトル・日程・場所をそこで確かめる。公式ページがない大きな研究会は，上の「信頼できる一覧」で日程を確かめる。どこにも日程が書かれていないものは載せない。日付を推測で書いてはいけない。
 4. 既存の項目も，日程や締切が変わっていないか公式ページで確かめ，`checked` を今日の日付にする。中止になったものは消す。終わった研究会は表示から自動で消えるので，ファイルからは終了から 1 か月以上たったものだけ消す。
 5. `hugo --logLevel warn --destination /tmp/site-check` でビルドが通ることを確かめる（hugo が無ければ省略してよい）。
 6. `data/events.yaml` の変更だけを commit して `main` に push する。commit メッセージは `Update events (<追加数> added, <更新数> updated, <削除数> removed)`。変更がなければ何もしない。

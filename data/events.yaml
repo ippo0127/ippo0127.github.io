@@ -49,6 +49,17 @@
   note_ja: "超共形場理論と頂点作用素代数，局所化，ホログラフィー，弦理論・M 理論など，超対称な場の理論についての研究会．"
   checked: 2026-12-08
 
+- title: "21st Asian Winter School on Strings, Particles and Cosmology"
+  kind: school
+  start: 2027-01-11
+  end: 2027-01-22
+  place: "Daejeon, Korea"
+  place_ja: "大田（韓国）"
+  url: "https://symposia.kias.re.kr/aws2027"
+  note: "Two-week winter school at KAIST on string theory, particle physics, and cosmology for graduate students in Asia."
+  note_ja: "KAIST で開かれる，弦理論・素粒子・宇宙論についてのアジアの大学院生向けの2週間の冬の学校．"
+  checked: 2026-12-08
+
 - title: "Iberian Strings 2027"
   kind: conference
   start: 2027-01-19
@@ -108,6 +119,17 @@
   deadline_note: registration
   note: "Annual week-long winter school at CERN with lecture courses on string theory, supergravity, and gauge theory for PhD students and young researchers."
   note_ja: "CERN で毎年開かれる1週間の冬の学校．弦理論，超重力，ゲージ理論の講義があり，博士課程の学生と若手研究者が対象．"
+  checked: 2026-12-08
+
+- title: "Aspects of Supersymmetric Quantum Field Theories 2027"
+  kind: workshop
+  start: 2027-02-15
+  end: 2027-02-19
+  place: "Seoul, Korea"
+  place_ja: "ソウル（韓国）"
+  url: "https://sites.google.com/snu.ac.kr/susyqft2027/"
+  note: "Workshop at Seoul National University on supersymmetric quantum field theories."
+  note_ja: "超対称な場の量子論についての，ソウル大学のワークショップ．"
   checked: 2026-12-08
 
 - title: "Generalized Symmetries, Anomalies and Topological Families in Quantum Matter"
@@ -241,6 +263,17 @@
   note_ja: "場の量子論と素粒子物理を整理する原理としての一般化された大域的対称性についての，MITP の3週間のプログラム．アノマリーによる制約，選択則，相構造，格子での研究などを扱う．"
   checked: 2026-12-08
 
+- title: "Young Researchers School on Category Theory Demystified"
+  kind: school
+  start: 2027-07-05
+  end: 2027-07-09
+  place: "Brno, Czech Republic"
+  place_ja: "ブルノ（チェコ）"
+  url: "https://stringwiki.github.io/conferences/"
+  note: "School for young researchers on category theory at Masaryk University. No official website yet; dates from the String Theory Wiki."
+  note_ja: "マサリク大学で開かれる，若手研究者向けの圏論のスクール．公式ページはまだなく，日程は String Theory Wiki による．"
+  checked: 2026-12-08
+
 - title: "Classification of Fusion Categories"
   kind: school
   start: 2027-07-12
@@ -296,6 +329,28 @@
   url: "https://cmsa.fas.harvard.edu/event/cmsaqft_2027/"
   note: "Year-long Harvard CMSA program bringing analytic and geometric approaches to QFT together; the first semester covers axiomatic QFT and symmetry, anomalies, and topology, with hybrid lectures."
   note_ja: "場の量子論への解析的な手法と幾何的な手法を結びつける，ハーバード大学 CMSA の1年間のプログラム．前期は公理的場の量子論と，対称性・アノマリー・トポロジーを扱う．講義はオンラインでも聴ける．"
+  checked: 2026-12-08
+
+- title: "Eurostrings 2027"
+  kind: conference
+  start: 2027-08-31
+  end: 2027-09-03
+  place: "Birmingham, UK"
+  place_ja: "バーミンガム（イギリス）"
+  url: "https://stringwiki.github.io/conferences/"
+  note: "Annual European string theory conference. No official website yet; dates from the String Theory Wiki."
+  note_ja: "ヨーロッパの弦理論の年次研究会．公式ページはまだなく，日程は String Theory Wiki による．"
+  checked: 2026-12-08
+
+- title: "Strings 2027"
+  kind: conference
+  start: 2027-09-06
+  end: 2027-09-10
+  place: "Hamburg, Germany"
+  place_ja: "ハンブルク（ドイツ）"
+  url: "https://stringwiki.github.io/conferences/"
+  note: "The main annual international conference on string theory. No official website yet; dates from the String Theory Wiki."
+  note_ja: "弦理論のいちばん大きな国際年次研究会．公式ページはまだなく，日程は String Theory Wiki による．"
   checked: 2026-12-08
 
 - title: "Symmetry Seminar"
