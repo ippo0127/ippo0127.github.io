@@ -1,0 +1,17 @@
+{{- /*
+  arXiv digest の 1 日分の論文リスト（タイトルは arXiv へのリンク、2 行目に著者と arXiv 番号）。
+  Usage: partial "arxiv-day.html" (dict "papers" $d.papers "lang" $lang "page" $.Page)
+*/ -}}
+{{- $out := "" -}}
+{{- if .papers -}}
+  {{- $items := slice -}}
+  {{- range .papers -}}
+    {{- $authors := .authors -}}
+    {{- $names := cond (gt (len $authors) 10) (printf "%s et al." (delimit (first 10 $authors) ", ")) (delimit $authors ", ") -}}
+    {{- $items = $items | append (printf `<li><a class="paper-title" href="https://arxiv.org/abs/%s">%s</a><span class="paper-meta">%s, arXiv:%s [%s]</span></li>` .id (partial "math-text-safe.html" (dict "text" .title "page" $.page)) (htmlEscape $names) .id (index .categories 0)) -}}
+  {{- end -}}
+  {{- $out = printf `<ul class="papers digest">%s</ul>` (delimit $items "") -}}
+{{- else -}}
+  {{- $out = cond (eq .lang "ja") "<p>この日は該当する論文がありませんでした．</p>" "<p>No matching papers on this day.</p>" -}}
+{{- end -}}
+{{- return ($out | safeHTML) -}}

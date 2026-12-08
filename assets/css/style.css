@@ -359,11 +359,36 @@ a:hover { color: var(--emph); }
 
 /* ---------- arXiv digest / 研究会情報 ---------- */
 
-.digest-count {
-  margin-left: .6em;
-  font-size: .8em;
-  font-weight: 400;
+/* arXiv のページ: 1 日ずつ折りたたみ。見出しはブロックの黒い帯と同じ見た目で、押すと開閉する */
+.digest-day > summary {
+  padding: .3rem .85rem;
+  background: var(--ink);
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.35;
+  cursor: pointer;
+  list-style: none;
 }
+.digest-day > summary::-webkit-details-marker { display: none; }
+.digest-day > summary::after { content: "▸"; margin-left: .5em; font-size: .8em; }
+.digest-day[open] > summary::after { content: "▾"; }
 .digest a.paper-title { color: var(--text); text-decoration: none; }
 .digest a.paper-title:hover { color: var(--link); text-decoration: underline; }
 .event-note { display: block; font-size: .9em; }
+
+/* Digest のタブ（Events / arXiv）。メニューのボタンと同じ見た目で、選んでいるものは黒地に白 */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: -.6rem 0 1.4rem;
+}
+.tabs a {
+  padding: .2rem .9rem;
+  border: 1.5px solid var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+}
+.tabs a:hover { background: var(--shade); color: var(--ink); }
+.tabs a[aria-current="page"] { background: var(--ink); color: #fff; font-weight: 700; }

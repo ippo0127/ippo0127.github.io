@@ -1,8 +1,11 @@
 ---
 title: Events
+tabs: digest
+aliases: ["/digest/"]
 menus:
   main:
     parent: digest
+    name: Events
     weight: 1
 ---
 

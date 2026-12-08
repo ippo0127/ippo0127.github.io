@@ -1,40 +1,42 @@
 {{- /*
-  arXiv digest: data/arxiv/<発表日>.json を新しい日から順に表示する。
-    {{< arxiv-digest >}}                                       直近 10 日分（arXiv のページ）
-    {{< arxiv-digest days=1 label="New on arXiv" more="/arxiv/" >}}  最新の 1 日分に見出しの前置きと「過去の分」へのリンクを付ける（Digest のページ）
-  データは scripts/arxiv_digest.py が作る。論文はタイトル（arXiv へのリンク）と著者。
-  1 日分ごとに <h2> の見出しを出すと、layouts/page.html がポスターのブロックで囲む（ここでは囲まない）。
+  arXiv digest: data/arxiv/<発表日>.json を新しい日から順に表示する。データは scripts/arxiv_digest.py が作る。
+    {{< arxiv-digest >}}
+      arXiv のページ用。直近 4 週間の分を 1 日ずつ折りたたみ（<details>）で並べ、最新の日だけ開いておく。
+      見出しに <h2> を使わないので、layouts/page.html のブロックには囲まれず、ここで .block の見た目を付ける。
+    {{< arxiv-digest days=1 label="New on arXiv" more="/arxiv/" >}}
+      Digest のページ用。最新の 1 日分を <h2> の見出し付きで出し（page.html がブロックで囲む）、arXiv のページへのリンクを付ける。
+  論文はタイトル（arXiv へのリンク）と著者。見出しは日付だけ（"December 7, 2026" / 「2026年12月7日」）。
 */ -}}
 {{- $lang := .Page.Language.Lang -}}
-{{- $days := slice -}}
-{{- range $k, $v := hugo.Data.arxiv }}{{ $days = $days | append $k }}{{ end -}}
+{{- $keys := slice -}}
+{{- range $k, $v := hugo.Data.arxiv }}{{ $keys = $keys | append $k }}{{ end -}}
+{{- $keys = sort $keys "value" "desc" -}}
 {{- $label := .Get "label" -}}
 {{- $more := .Get "more" -}}
-{{- range first (int (.Get "days" | default 10)) (sort $days "value" "desc") }}
-  {{- $d := index hugo.Data.arxiv . }}
+{{- $collapsible := not (.Get "days") -}}
+{{- if $collapsible -}}
+  {{- $since := (now.AddDate 0 0 -28).Format "2006-01-02" -}}
+  {{- $recent := slice -}}
+  {{- range $keys }}{{ if ge . $since }}{{ $recent = $recent | append . }}{{ end }}{{ end -}}
+  {{- $keys = $recent -}}
+{{- else -}}
+  {{- $keys = first (int (.Get "days")) $keys -}}
+{{- end -}}
+{{- range $i, $key := $keys }}
+  {{- $d := index hugo.Data.arxiv $key }}
   {{- $t := time.AsTime $d.date }}
-  {{- $n := len $d.papers }}
-<h2>
-    {{- with $label }}{{ . }}{{ if eq $lang "ja" }}：{{ else }}: {{ end }}{{ end }}
-    {{- if eq $lang "ja" }}{{ $t.Year }}年{{ $t.Month | int }}月{{ $t.Day }}日（{{ index (slice "日" "月" "火" "水" "木" "金" "土") ($t.Weekday | int) }}）<span class="digest-count">{{ $n }}本</span>
-    {{- else }}{{ $t.Format "Monday, January 2, 2006" }}<span class="digest-count">{{ $n }} paper{{ if ne $n 1 }}s{{ end }}</span>{{ end -}}
-  </h2>
-  {{- if $d.papers }}
-    <ul class="papers digest">
-    {{- range $d.papers }}
-      {{- $authors := .authors }}
-      <li>
-        <a class="paper-title" href="https://arxiv.org/abs/{{ .id }}">{{ partial "math-text-safe.html" (dict "text" .title "page" $.Page) }}</a>
-        <span class="paper-meta">
-          {{- if gt (len $authors) 10 }}{{ delimit (first 10 $authors) ", " }} et al.{{ else }}{{ delimit $authors ", " }}{{ end -}}
-          , arXiv:{{ .id }} [{{ index .categories 0 }}]</span>
-      </li>
-    {{- end }}
-    </ul>
+  {{- $date := cond (eq $lang "ja") (printf "%d年%d月%d日" $t.Year ($t.Month | int) $t.Day) ($t.Format "January 2, 2006") }}
+  {{- $list := partial "arxiv-day.html" (dict "papers" $d.papers "lang" $lang "page" $.Page) }}
+  {{- if $collapsible }}
+<details class="block digest-day"{{ if eq $i 0 }} open{{ end }}>
+  <summary>{{ $date }}</summary>
+  <div class="block-body">{{ $list }}</div>
+</details>
   {{- else }}
-    <p>{{ if eq $lang "ja" }}この日は該当する論文がありませんでした．{{ else }}No matching papers on this day.{{ end }}</p>
-  {{- end }}
-  {{- with $more }}
+<h2>{{ with $label }}{{ . }}{{ if eq $lang "ja" }}：{{ else }}: {{ end }}{{ end }}{{ $date }}</h2>
+{{ $list }}
+    {{- with $more }}
 <p class="more"><a href="{{ . }}">{{ if eq $lang "ja" }}過去の分も見る →{{ else }}Earlier days →{{ end }}</a></p>
+    {{- end }}
   {{- end }}
 {{- end }}

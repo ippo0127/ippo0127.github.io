@@ -1,5 +1,17 @@
 {{ define "main" }}
+{{- /* tabs: digest のページ（Events, arXiv）は、見出しをメニューの Digest にして、その下にタブを出す */}}
+{{- $parent := false }}
+{{- with .Params.tabs }}{{ $id := . }}{{ range site.Menus.main }}{{ if eq .Identifier $id }}{{ $parent = . }}{{ end }}{{ end }}{{ end }}
+{{- with $parent }}
+<h1 class="frametitle">{{ .Name }}</h1>
+<nav class="tabs" aria-label="{{ .Name }}">
+  {{- range .Children }}
+  <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+  {{- end }}
+</nav>
+{{- else }}
 <h1 class="frametitle">{{ .Title }}</h1>
+{{- end }}
 <article class="content{{ with .File }} page-{{ .TranslationBaseName }}{{ end }}">
   {{- /* 本文の ## 見出しごとに、ポスターのブロック（.block）で囲む */}}
   {{- $parts := split (string .Content) "<h2" }}

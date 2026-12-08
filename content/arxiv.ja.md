@@ -1,8 +1,10 @@
 ---
 title: arXiv ダイジェスト
+tabs: digest
 menus:
   main:
     parent: digest
+    name: arXiv
     weight: 2
 ---
 

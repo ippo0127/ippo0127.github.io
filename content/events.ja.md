@@ -1,8 +1,11 @@
 ---
 title: 研究会情報
+tabs: digest
+aliases: ["/digest/"]
 menus:
   main:
     parent: digest
+    name: 研究会
     weight: 1
 ---
 
