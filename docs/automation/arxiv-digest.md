@@ -18,14 +18,22 @@
 
 ## 選ぶ基準
 
-持ち主の専門は、TQFT・CFT・一般化対称性・時間反転対称性・低次元トポロジー。次のどれかが論文の主題、またはその中心的な道具になっているものを選ぶ。
+持ち主の専門は，TQFT・CFT・一般化対称性・時間反転対称性・低次元トポロジー。下の「中心」に当てはまる論文を選び，「周辺」のものは専門にはっきり近いときだけ入れる。
 
-- TQFT（Chern–Simons，Reshetikhin–Turaev，Turaev–Viro，Dijkgraaf–Witten，cobordism 仮説，TQFT の構成や不変量）
-- CFT（特に 2 次元 CFT，頂点作用素代数，Verlinde 公式，境界・欠陥，modular bootstrap，minimal model，Liouville，KZ など。ブートストラップの数値計算や AdS/CFT が主題のものは，対称性やトポロジーとの関わりが薄ければ除く）
-- 一般化対称性（higher-form，non-invertible，categorical，SymTFT，anomaly，gauging，fusion category の作用）
-- 時間反転対称性・鏡映対称性・向き付け不可能多様体（pin 構造，crosscap，unoriented TQFT，反ユニタリ対称性）
-- トポロジカル相（エニオン，モジュラーテンソル圏，トポロジカル秩序，SPT/SET，anyon condensation，Levin–Wen，トーリックコード，格子模型の圏論的対称性）
-- 低次元トポロジー（3・4 次元多様体の不変量，結び目，量子トポロジー，写像類群）と，それに使われる量子代数・テンソル圏
-- hep-th の中で数理物理的に興味深いもの（頂点作用素代数・カイラル代数，超対称局所化などの厳密な計算，BPS 状態・wall-crossing，代数的な構造をもつ可積分系，弦の場の理論・ホモトピー代数・BV 形式，holomorphic/topological twist，ミラー対称性・幾何学的エンジニアリング，行列模型・topological recursion，resurgence，代数的場の量子論・作用素環，場の量子論の数学的に厳密な扱い，散乱振幅の代数・幾何的構造 など）
+基準はやや厳しめにして，平均すると1日 10 本程度になるようにする。ただし**本数で決めない**。曜日（週末をはさむ日は多い）や偶然で該当が多い日は多く，少ない日は少なくてよい。本数を合わせるために足したり削ったりはしない。
 
-迷うものは入れてよいが，宇宙論・重力波・ブラックホールの現象論・素粒子現象論・物性の材料計算・数値シミュレーションが主題のものは入れない。目安は 1 日 10〜30 本。
+中心（主題，または中心的な道具になっているもの）：
+
+- 一般化対称性（higher-form，non-invertible，categorical，SymTFT，2-group，gauging，fusion category の作用）と anomaly（格子上の anomaly，anomaly inflow，η 不変量を含む）
+- TQFT（Chern–Simons，Reshetikhin–Turaev，Turaev–Viro，Dijkgraaf–Witten，Crane–Yetter，高次圏からの構成，cobordism 仮説）
+- 時間反転・鏡映対称性と向き付け不可能多様体（pin 構造，crosscap，unoriented TQFT・CFT，反ユニタリ対称性）
+- トポロジカル相の理論（エニオン，トポロジカル秩序，SPT/SET，anyon condensation，gapped boundary，Levin–Wen・Walker–Wang，QCA，格子模型の圏論的対称性）
+- 2 次元 CFT の構造（頂点作用素代数とテンソル圏，境界・欠陥・インターフェース，orbifold・gauging・fermionization，modular な性質，loop model など）
+- 物理とつながる数学：モジュラーテンソル圏・fusion 圏・fusion 2-圏のうち対称性・TQFT・CFT と関わるもの（Lagrangian 代数，Drinfeld 中心，Witt 群，VOA との対応など），量子不変量と TQFT（体積予想，状態和）
+
+周辺（専門にはっきり近いときだけ）：
+
+- 物理との関わりが薄い低次元トポロジー（結び目ホモロジー，skein 加群，4 次元多様体）や，テンソル圏の純代数的な分類
+- hep-th の数理物理（超対称局所化・指数，BPS・wall-crossing，可積分系，BV・ホモトピー代数，holomorphic/topological twist，ミラー対称性，行列模型，resurgence，作用素環的場の理論，散乱振幅の構造など）
+
+入れないもの：宇宙論・重力波・ブラックホールの現象論・素粒子現象論（一般化対称性という言葉を使っていても主題が現象論のもの，composite Higgs など）・物性の材料計算・数値シミュレーション。

@@ -17,18 +17,6 @@
    ]
   },
   {
-   "id": "2612.04497",
-   "title": "Integrable deformations of $\\mathcal{N} = 4$ sYM in twistor space and chiral holography",
-   "authors": [
-    "Eduardo Casali",
-    "Rafael Grossi",
-    "Eggon Viana"
-   ],
-   "categories": [
-    "hep-th"
-   ]
-  },
-  {
    "id": "2612.04519",
    "title": "Nontriviality proof of the three-fermion QCA in 3d",
    "authors": [
@@ -43,31 +31,6 @@
    ]
   },
   {
-   "id": "2612.04526",
-   "title": "Orbifolds and Non-perturbative Symmetry Points",
-   "authors": [
-    "Alberto Castellano",
-    "Shi Chen",
-    "Cumrun Vafa"
-   ],
-   "categories": [
-    "hep-th"
-   ]
-  },
-  {
-   "id": "2612.04624",
-   "title": "Classification and explicit construction of crossed modules",
-   "authors": [
-    "Petar Petrasinovic",
-    "Marko Vojinovic"
-   ],
-   "categories": [
-    "hep-th",
-    "gr-qc",
-    "math-ph"
-   ]
-  },
-  {
    "id": "2612.04696",
    "title": "Correlation functions of critical loop models",
    "authors": [
@@ -76,21 +39,6 @@
    "categories": [
     "hep-th",
     "math-ph"
-   ]
-  },
-  {
-   "id": "2612.04754",
-   "title": "Topological 5d $\\mathcal{N} = 2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\\infty$-n-categories of Knots and Branes",
-   "authors": [
-    "Arif Er",
-    "Meng-Chwan Tan"
-   ],
-   "categories": [
-    "hep-th",
-    "math.AG",
-    "math.DG",
-    "math.GT",
-    "math.SG"
    ]
   },
   {
@@ -103,18 +51,6 @@
     "hep-th",
     "math-ph",
     "math.GT"
-   ]
-  },
-  {
-   "id": "2612.04888",
-   "title": "Defect Partition Functions in Rotating Thermal Ensembles: Large Spin and the Surface Euler Anomaly",
-   "authors": [
-    "Yu Nakayama",
-    "Soichiro Shimamori"
-   ],
-   "categories": [
-    "hep-th",
-    "cond-mat.stat-mech"
    ]
   },
   {
@@ -131,42 +67,6 @@
    ]
   },
   {
-   "id": "2612.04998",
-   "title": "Fermi Gas Formalism for 3D Super Chern-Simons Theories of Classical Affine Dynkin Quivers",
-   "authors": [
-    "Sanefumi Moriyama",
-    "Makoto Terashita"
-   ],
-   "categories": [
-    "hep-th",
-    "math-ph"
-   ]
-  },
-  {
-   "id": "2612.05626",
-   "title": "From Lie Superalgebra Root Lattices to Generalized Narain-Chern-Simons Theory",
-   "authors": [
-    "El Hassan Saidi"
-   ],
-   "categories": [
-    "hep-th"
-   ]
-  },
-  {
-   "id": "2612.05779",
-   "title": "Pentagon identities on the lens space $L(r,-1)$",
-   "authors": [
-    "Şahin Çetin",
-    "Ilmar Gahramanov",
-    "Doğa Sağlam"
-   ],
-   "categories": [
-    "hep-th",
-    "math-ph",
-    "math.QA"
-   ]
-  },
-  {
    "id": "2612.05797",
    "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model",
    "authors": [
@@ -178,18 +78,6 @@
     "hep-th",
     "cond-mat.str-el",
     "hep-lat"
-   ]
-  },
-  {
-   "id": "2612.05987",
-   "title": "Cohomology and quantization of Lagrangian multiforms for the KdV hierarchy",
-   "authors": [
-    "Shintarou Yanagida"
-   ],
-   "categories": [
-    "math-ph",
-    "math.QA",
-    "nlin.SI"
    ]
   },
   {
@@ -237,18 +125,6 @@
    ]
   },
   {
-   "id": "2612.06085",
-   "title": "From 5d Coulomb branch to isolated singularities: rank two and three SCFTs",
-   "authors": [
-    "Yi-Nan Wang"
-   ],
-   "categories": [
-    "hep-th",
-    "math-ph",
-    "math.AG"
-   ]
-  },
-  {
    "id": "2612.06112",
    "title": "Extended $O(n)$ symmetry and correlation functions of loop models",
    "authors": [
@@ -267,30 +143,6 @@
    "authors": [
     "Rajae Sammani",
     "Abdellah Sebbar"
-   ],
-   "categories": [
-    "hep-th"
-   ]
-  },
-  {
-   "id": "2612.06275",
-   "title": "Covariant and consistent anomalies from form-factor bootstrap",
-   "authors": [
-    "Hiren Kakkad",
-    "Rémy Larue",
-    "Alexander Ochirov"
-   ],
-   "categories": [
-    "hep-th"
-   ]
-  },
-  {
-   "id": "2612.06313",
-   "title": "Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory",
-   "authors": [
-    "Gerald V. Dunne",
-    "Mustafa Türe",
-    "Mithat Ünsal"
    ],
    "categories": [
     "hep-th"
