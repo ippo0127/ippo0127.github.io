@@ -12,7 +12,9 @@ TQFT，CFT，一般化対称性（higher-form，non-invertible，categorical，S
 - 部外者も参加できる定期的なセミナーシリーズ（kind: seminar。個々の講演ではなくシリーズ自体）
 
 世界中が対象だが，日本の研究所（Kavli IPMU，京大基研・数理研，理研 iTHEMS，OIST，KEK など）の情報は特に拾う。
-弦理論の一般的な研究会は，上のテーマが大きな割合を占めるときだけ入れる。
+弦理論・数理物理の大きな定例の研究会やスクールは，上のテーマが扱われうるので入れる（例：Strings，Eurostrings，String-Math，ICMP，Iberian Strings，場の理論と弦理論（基研），CERN Winter School on Supergravity, Strings and Gauge Theory，ICTP Spring School on Superstring Theory）。弦理論でも，現象論・宇宙論・重力の観測が主題の研究会は入れない。
+
+2026年12月8日の時点で公式ページがまだなかったもの（毎回探し，公式ページが出たら入れる）：Strings 2027，Eurostrings 2027，ICMP 2027，場の理論と弦理論 2027。
 
 ## 手順
 

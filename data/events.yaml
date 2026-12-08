@@ -49,6 +49,17 @@
   note_ja: "超共形場理論と頂点作用素代数，局所化，ホログラフィー，弦理論・M 理論など，超対称な場の理論についての研究会．"
   checked: 2026-12-08
 
+- title: "Iberian Strings 2027"
+  kind: conference
+  start: 2027-01-19
+  end: 2027-01-21
+  place: "Lisbon, Portugal"
+  place_ja: "リスボン（ポルトガル）"
+  url: "https://sites.google.com/view/iberianstrings2027/home"
+  note: "Annual string theory meeting of the Iberian community, held at Instituto Superior Técnico; registration is closed."
+  note_ja: "スペイン・ポルトガルの弦理論コミュニティの年次研究会（リスボン工科大学）．参加登録は締め切られている．"
+  checked: 2026-12-08
+
 - title: "Recent advances in low-dimensional topology"
   kind: workshop
   start: 2027-02-01
@@ -84,6 +95,19 @@
   url: "https://indico.yukawa.kyoto-u.ac.jp/event/104/"
   note: "Five-week YITP long-term workshop on novel quantum states in condensed matter, including topological phases and field-theoretic and mathematical methods."
   note_ja: "物性の新しい量子状態についての基研の5週間の長期研究会．トポロジカル相や，場の理論的・数学的な手法も扱う．"
+  checked: 2026-12-08
+
+- title: "CERN Winter School on Supergravity, Strings and Gauge Theory 2027"
+  kind: school
+  start: 2027-02-08
+  end: 2027-02-12
+  place: "Geneva, Switzerland"
+  place_ja: "ジュネーブ（スイス）"
+  url: "https://indico.cern.ch/event/1723862/overview"
+  deadline: 2027-01-31
+  deadline_note: registration
+  note: "Annual week-long winter school at CERN with lecture courses on string theory, supergravity, and gauge theory for PhD students and young researchers."
+  note_ja: "CERN で毎年開かれる1週間の冬の学校．弦理論，超重力，ゲージ理論の講義があり，博士課程の学生と若手研究者が対象．"
   checked: 2026-12-08
 
 - title: "Generalized Symmetries, Anomalies and Topological Families in Quantum Matter"
@@ -130,6 +154,19 @@
   url: "https://cmsa.fas.harvard.edu/event/bootstrap27/"
   note: "Harvard CMSA workshop on connections between the conformal bootstrap and mathematics, such as the spectral theory of automorphic forms, sphere packing, geometry, and number theory."
   note_ja: "共形ブートストラップと数学（保型形式のスペクトル理論，球充填問題，幾何学，数論）とのつながりについての，ハーバード大学 CMSA のワークショップ．"
+  checked: 2026-12-08
+
+- title: "Spring School on Superstring Theory and Related Topics"
+  kind: school
+  start: 2027-04-05
+  end: 2027-04-09
+  place: "Trieste, Italy"
+  place_ja: "トリエステ（イタリア）"
+  url: "https://indico.ictp.it/event/11419"
+  deadline: 2027-02-15
+  deadline_note: application
+  note: "Annual ICTP spring school on superstring theory and related topics; the deadline for applicants requesting financial or visa support is December 15, 2026."
+  note_ja: "ICTP で毎年開かれる超弦理論と関連分野の春の学校．旅費やビザの支援を希望する人の応募締切は2026年12月15日．"
   checked: 2026-12-08
 
 - title: "New Directions in Quantum Topology"
@@ -224,6 +261,17 @@
   url: "https://indico.phys.vt.edu/event/83/"
   note: "Annual conference at the interface of string theory, quantum field theory, and mathematics, hosted by Virginia Tech; registration opens in early spring 2027."
   note_ja: "弦理論・場の量子論と数学の境界領域についての年次研究会（バージニア工科大学）．参加登録は2027年の春の初めに始まる．"
+  checked: 2026-12-08
+
+- title: "Bridging Strings, Fields, and Gravity"
+  kind: conference
+  start: 2027-08-15
+  end: 2027-08-20
+  place: "Ascona, Switzerland"
+  place_ja: "アスコナ（スイス）"
+  url: "https://indico.global/event/18714/"
+  note: "Conference at Monte Verità on the connections between string theory, quantum field theory, and gravity."
+  note_ja: "モンテ・ヴェリタで開かれる，弦理論，場の量子論，重力のつながりについての研究会．"
   checked: 2026-12-08
 
 - title: "Categories and Symmetries"
