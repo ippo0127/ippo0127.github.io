@@ -1,6 +1,6 @@
 # 論文リスト。上から順に表示されるので、新しい論文は先頭に追加する。
-# Research ページでは arXiv の新着一覧の形で出る（番号は古い論文から [1], [2], ...）：
-#   [6] arXiv:2611.29234 [pdf]
+# Research ページでは arXiv の新着一覧の形で出る（先頭に "Total of 6 entries (5 published, 1 preprint)"、番号は上から [1], [2], ...）：
+#   [1] arXiv:2611.29234 [pdf]
 #       タイトル
 #       著者
 #       Journal-ref: ...      Animations: ...
