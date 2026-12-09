@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-08",
+ "papers": [
+  {
+   "id": "2612.08043",
+   "title": "Crossed simplicial groups and combinatorial formulas for characteristic classes",
+   "authors": [
+    "Philipp Polyakov"
+   ],
+   "categories": [
+    "math.AT"
+   ]
+  },
+  {
+   "id": "2612.08404",
+   "title": "A new family and islands of 9d non-supersymmetric heterotic strings",
+   "authors": [
+    "Yuta Hamada"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.08440",
+   "title": "Knizhnik--Zamolodchikov connection and a Kazhdan--Lusztig correspondence at admissible levels",
+   "authors": [
+    "Jianqi Liu",
+    "Xingting Wang"
+   ],
+   "categories": [
+    "math.QA",
+    "math-ph",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.08655",
+   "title": "Homotopy four-spheres and connected sums of complex projective planes",
+   "authors": [
+    "Anar Akhmedov",
+    "B. Doug Park"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.09797",
+   "title": "Sequential circuits for topological defect line junctions",
+   "authors": [
+    "Kane Fanning",
+    "Fei Yan",
+    "Aditi Mitra"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.10180",
+   "title": "Onsager ladders, taste-splitting mass and domain wall in Hamiltonian staggered fermions",
+   "authors": [
+    "Tatsuhiro Misumi",
+    "Tetsuya Onogi",
+    "Tatsuya Yamaoka"
+   ],
+   "categories": [
+    "hep-lat",
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.10362",
+   "title": "Coherent and incoherent deformations of non-Abelian quantum doubles and fracton codes: spectral gaps, off-RK stability, and $n=1$ mixed-state transitions",
+   "authors": [
+    "Yuanda Xu"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.10374",
+   "title": "Wu classes, signatures and Dirac indices on spin$^c$ manifolds",
+   "authors": [
+    "Fei Han",
+    "Ruizhi Huang",
+    "Weiping Zhang"
+   ],
+   "categories": [
+    "math.AT",
+    "math.DG"
+   ]
+  },
+  {
+   "id": "2612.10740",
+   "title": "Fractional Hall conductance in quantum spin systems",
+   "authors": [
+    "Alexis Drouot"
+   ],
+   "categories": [
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.11352",
+   "title": "On charged sectors and entropy in QFT",
+   "authors": [
+    "Roberto Longo",
+    "Paolo Palumbo"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "math-ph",
+    "math.OA"
+   ]
+  },
+  {
+   "id": "2612.11524",
+   "title": "Building the Maldacena-Ludwig Wall by Condensing Twist Fields",
+   "authors": [
+    "Boris De Vos",
+    "Tokiro Numasawa",
+    "Masataka Watanabe",
+    "Atsushi Ueda"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  }
+ ]
+}
