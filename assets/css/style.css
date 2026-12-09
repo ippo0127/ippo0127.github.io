@@ -387,7 +387,6 @@ a:hover { color: var(--emph); }
 .arxiv-list dt a { font-weight: 700; text-decoration: none; }
 .arxiv-list dd { margin: .15rem 0 0 1.8rem; line-height: 1.35; }
 .arxiv-list .list-title { font-size: 1.08em; font-weight: 700; line-height: 1.25; }
-.arxiv-list .list-title a { color: var(--text); text-decoration: none; }
 .arxiv-list a:hover { color: var(--link); text-decoration: underline; }
 .arxiv-list .list-authors { margin-top: .2rem; }
 .arxiv-list .list-authors a { text-decoration: none; }
