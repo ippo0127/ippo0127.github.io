@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-09",
+ "papers": [
+  {
+   "id": "2612.11887",
+   "title": "Linear interpolation of many-body quantum states needs a long-range quantum channel",
+   "authors": [
+    "Ryohei Kobayashi",
+    "Zhi Li",
+    "Beni Yoshida"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.stat-mech",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.11998",
+   "title": "Critical States with Chiral Entanglement Spectra from Local Constraints",
+   "authors": [
+    "Hyun-Yong Lee",
+    "Naoki Kawashima"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.stat-mech",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.13106",
+   "title": "Invertible phases of 1D parafermions via equivariant graded central simple algebras and their Brauer group",
+   "authors": [
+    "Thomas Quella",
+    "Brae Vaughan-Hankinson"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.13145",
+   "title": "Full conformal field theory of two-dimensional critical loop models",
+   "authors": [
+    "Gefei Cai",
+    "Jesper Lykke Jacobsen",
+    "Shengzhi Jin",
+    "Paul Roux",
+    "Hubert Saleur",
+    "Xin Sun",
+    "Baojun Wu",
+    "Zijie Zhuang"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.stat-mech",
+    "hep-th",
+    "math.PR"
+   ]
+  },
+  {
+   "id": "2612.13164",
+   "title": "Modular Spread Complexity in Intrinsic Topological Order: Extinction Rules and Level-Rank Duality",
+   "authors": [
+    "Sogen Ikegami",
+    "Yukitoshi Motome"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.13370",
+   "title": "Higher Connections from Higher Symmetries",
+   "authors": [
+    "Leron Borsten",
+    "Mehran Jalali Farahani",
+    "Branislav Jurco",
+    "Hyungrok Kim",
+    "Jiri Narozny",
+    "Christian Saemann",
+    "Martin Wolf"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.DG"
+   ]
+  }
+ ]
+}
