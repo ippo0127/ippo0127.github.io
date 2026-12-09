@@ -2,7 +2,7 @@
   論文一覧（data/papers.yaml）。arXiv digest と同じく arXiv の新着一覧の形で出す：
     [6] arXiv:2611.29234 [pdf]                       番号は古い論文から [1], [2], ...（新しい論文を足しても番号が変わらない）
         タイトル（太字。arXiv の論文ページへのリンク）
-        著者（digest と同じく arXiv の著者検索へのリンク。hugo.toml の params.author と同じ名前はリンクなしの太字）
+        著者（digest と同じく arXiv の著者検索へのリンク。hugo.toml の params.author と同じ名前は太字）
         Journal-ref: JHEP 08 (2026) 204               ← journal / journal_url
         Animations: Prop. 4.23, Prop. 5.6             ← animations
         [▸ Afterword] [▶ 10-min summary] Slides       ← comment、summary
@@ -24,7 +24,7 @@
   {{- $authors := slice }}
   {{- range $p.authors }}
     {{- $a := printf `<a href="https://arxiv.org/search/?searchtype=author&amp;query=%s">%s</a>` (urlquery .) (htmlEscape .) }}
-    {{- if eq . site.Params.author }}{{ $a = printf `<strong>%s</strong>` (htmlEscape .) }}{{ end }}
+    {{- if eq . site.Params.author }}{{ $a = printf `<strong>%s</strong>` $a }}{{ end }}
     {{- $authors = $authors | append $a }}
   {{- end }}
   <dt{{ with $p.arxiv }} id="arxiv-{{ . }}"{{ end }}>
