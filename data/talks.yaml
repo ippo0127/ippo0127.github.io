@@ -9,7 +9,7 @@
 #   place:       開催地。国内は都道府県名（Kyoto, Miyagi など）、海外は都市名（Oxford など）だけ。オンラインは Online。日本語ページでは data/places.yaml の日本語名で表示する
 #   date:        年月 YYYY-MM（表示は英語ページ "July 2026"、日本語ページ「2026年7月」）
 #   title:       講演タイトル。数式は $...$ で書ける（そのときはタイトル全体を '...' で囲む）
-#   slides / draft / video: 資料・録画のリンク。PDF は static/files/ に置いて /files/<ファイル名> と書く
+#   slides / draft / video: 資料・動画のリンク。PDF は static/files/ に置いて /files/<ファイル名> と書く
 #   in_japanese: true にすると英語ページに "(Japanese)" と表示する
 #   upcoming:    true にするとタイトルの後ろに "(Upcoming)"（日本語ページ:「(予定)」）と表示する。講演が終わったら消す
 
