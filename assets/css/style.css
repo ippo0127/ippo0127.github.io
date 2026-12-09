@@ -379,18 +379,27 @@ a:hover { color: var(--emph); }
 .fold[open] > summary::after { content: "▾"; }
 
 /* arXiv digest と Research の論文一覧。arXiv の新着一覧（/list/<分野>/new）の形に寄せている：
-   1行目に番号・arXiv 番号・[pdf]（太字のリンク）、その下を字下げしてタイトル（太字）・著者・Subjects（小さめ） */
+   1行目に番号・arXiv 番号・[pdf]（太字のリンク）、その下を字下げしてタイトル（太字）・著者・Subjects（小さめ）。
+   書体も arXiv の一覧と同じ Lucida Grande（無い環境では Helvetica / Arial）。Latin Modern より大きく見えるので
+   文字は小さめにしている。Afterword とボタンはサイトの書体のまま */
 .arxiv-list { margin: 0; }
-.list-count { margin: 0 0 .8rem; font-weight: 700; line-height: 1.35; }   /* 論文一覧の先頭の "Total of 6 entries (...)"（arXiv の一覧の見出しと同じく太字） */
-.arxiv-list dt { margin-top: 1.1rem; font-size: .9em; }
+.arxiv-list dt,
+.arxiv-list .list-title,
+.arxiv-list .list-authors,
+.arxiv-list .list-subjects,
+.list-count {
+  font-family: "Lucida Grande", Helvetica, Arial, Verdana, sans-serif;
+}
+.list-count { margin: 0 0 .8rem; font-size: .8em; font-weight: 700; line-height: 1.35; }   /* 論文一覧の先頭の "Total of 6 entries (...)" */
+.arxiv-list dt { margin-top: 1.1rem; font-size: .75em; }
 .arxiv-list dt:first-child { margin-top: 0; }
 .arxiv-list dt a { font-weight: 700; text-decoration: none; }
 .arxiv-list dd { margin: .15rem 0 0 1.8rem; line-height: 1.35; }
-.arxiv-list .list-title { font-size: 1.08em; font-weight: 700; line-height: 1.25; }
+.arxiv-list .list-title { font-size: .92em; font-weight: 700; line-height: 1.25; }
 .arxiv-list a:hover { color: var(--link); text-decoration: underline; }
-.arxiv-list .list-authors { margin-top: .2rem; }
+.arxiv-list .list-authors { margin-top: .2rem; font-size: .8em; }
 .arxiv-list .list-authors a { text-decoration: none; }
-.arxiv-list .list-subjects { margin-top: .15rem; font-size: .8em; }
+.arxiv-list .list-subjects { margin-top: .15rem; font-size: .68em; }
 .arxiv-list .list-subjects a, .paper-button-sub { text-decoration: none; }
 .arxiv-list .primary-subject { font-weight: 700; }
 @media (max-width: 700px) {
