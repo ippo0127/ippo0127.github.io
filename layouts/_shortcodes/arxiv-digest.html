@@ -5,7 +5,7 @@
       見出しに <h2> を使わないので、layouts/page.html のブロックには囲まれず、ここで .block の見た目を付ける。
     {{< arxiv-digest days=1 label="New on arXiv" more="/arxiv/" >}}
       Digest のページ用。最新の 1 日分を <h2> の見出し付きで出し（page.html がブロックで囲む）、arXiv のページへのリンクを付ける。
-  論文はタイトル（arXiv へのリンク）と著者。見出しは日付だけ（"December 7, 2026" / 「2026年12月7日」）。
+  論文の並びは arXiv の新着一覧の形（layouts/_partials/arxiv-day.html）。見出しは arXiv と同じく曜日付きの日付（"Monday, 7 December 2026" / 「2026年12月7日（月）」）。
 */ -}}
 {{- $lang := .Page.Language.Lang -}}
 {{- $keys := slice -}}
@@ -25,7 +25,8 @@
 {{- range $i, $key := $keys }}
   {{- $d := index hugo.Data.arxiv $key }}
   {{- $t := time.AsTime $d.date }}
-  {{- $date := cond (eq $lang "ja") (printf "%d年%d月%d日" $t.Year ($t.Month | int) $t.Day) ($t.Format "January 2, 2006") }}
+  {{- $wd := index (slice "日" "月" "火" "水" "木" "金" "土") ($t.Weekday | int) }}
+  {{- $date := cond (eq $lang "ja") (printf "%d年%d月%d日（%s）" $t.Year ($t.Month | int) $t.Day $wd) ($t.Format "Monday, 2 January 2006") }}
   {{- $list := partial "arxiv-day.html" (dict "papers" $d.papers "lang" $lang "page" $.Page) }}
   {{- if $collapsible }}
 <details class="block fold"{{ if eq $i 0 }} open{{ end }}>
