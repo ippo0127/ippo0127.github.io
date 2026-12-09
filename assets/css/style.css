@@ -247,8 +247,8 @@ a:hover { color: var(--emph); }
 .katex { font-size: 1.1em; }
 
 /* Research の論文一覧（arXiv の形は下の .arxiv-list）。Afterword と解説動画は、Digest のタブと同じ枠のボタンで並べる。
-   Afterword は押すと開き、開いているあいだはボタンが黒地に白になる。
-   JavaScript が使えない環境では、Afterword のボタンを出さずに開いたまま表示する */
+   どちらも押すと下に灰色の箱が開き、開いているあいだはボタンが黒地に白になる。
+   JavaScript が使えない環境では、ボタンを出さずに箱を開いたまま表示する */
 .paper-buttons {
   display: flex;
   flex-wrap: wrap;
@@ -271,18 +271,18 @@ a:hover { color: var(--emph); }
 .comment-toggle { display: none; }
 .js .comment-toggle { display: inline-block; }
 .comment-toggle::before { content: "▸"; margin-right: .35em; }
-.paper-button .play { font-size: .75em; margin-right: .4em; }
 .comment-toggle[aria-expanded="true"],
 .arxiv-list .comment-toggle[aria-expanded="true"]:hover { background: var(--ink); color: #fff; }
 .comment-toggle[aria-expanded="true"]::before { content: "▾"; }
 
-.paper-comment {   /* スライドの「Fact」の箱と同じ薄いグレー */
+.paper-panel {   /* スライドの「Fact」の箱と同じ薄いグレー */
   margin: .5rem 0 .3rem;
   padding: .5rem .9rem;
   background: var(--shade);
 }
-.paper-comment p { margin: .35rem 0; }
-.js .paper-comment:not(.is-open) { display: none; }
+.paper-panel p { margin: .35rem 0; }
+.paper-panel ul { margin: .2rem 0; }
+.js .paper-panel:not(.is-open) { display: none; }
 
 /* ---------- About（home） ---------- */
 
@@ -396,7 +396,7 @@ a:hover { color: var(--emph); }
 .arxiv-list .list-authors { margin-top: .2rem; }
 .arxiv-list .list-authors a { text-decoration: none; }
 .arxiv-list .list-subjects { margin-top: .15rem; font-size: .8em; }
-.arxiv-list .list-subjects a, .paper-button-sub { text-decoration: none; }
+.arxiv-list .list-subjects a { text-decoration: none; }
 .arxiv-list .primary-subject { font-weight: 700; }
 @media (max-width: 700px) {
   .arxiv-list dd { margin-left: .9rem; }

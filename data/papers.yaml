@@ -6,7 +6,7 @@
 #       Animations: ...
 #       Journal-ref: ...
 #       Subjects: ...
-#       [▸ Afterword] [▶ 10-min summary] Slides
+#       [▸ Afterword] [▸ 10-min summary]   （どちらも押すと下に開く）
 #   title:       論文タイトル（arXiv の表記どおり）。数式は $...$ で書ける（そのときはタイトル全体を '...' で囲む）
 #   authors:     著者のリスト（arXiv の並び順、自分も含める）。著者は arXiv の著者検索へのリンクになり、hugo.toml の params.author と同じ名前は太字で出る
 #   arxiv:       arXiv 番号。必ず引用符で囲む（囲まないと数値扱いで末尾の 0 が消えるため、ビルドがエラーで止まる）
@@ -17,8 +17,8 @@
 #   journal_url: 掲載誌の論文ページ（DOI のリンクなど）
 #   animations:  証明のアニメーションなど。各項目に label（例: Prop. 4.23）と url。"Animations: Prop. 4.23, Prop. 5.6" と出る
 #                ファイルは static/movies/ に置いて /movies/<ファイル名> と書く
-#   summary:     短い解説動画。label / label_ja（ボタンの文字）、video / video_ja（日本語ページ用の動画。無ければ video）、
-#                slides（任意）。Afterword のボタンと並べて出す
+#   summary:     短い解説動画。label / label_ja（ボタンの文字）と links（label / label_ja / url のリスト）。
+#                Afterword のボタンと並べて出し、押すと links が1行ずつ並んだ箱が下に開く
 #   comment:     Afterword（論文の経緯や内容を自分の言葉で書いたもの。Markdown、数式 $...$ も可）。
 #                ▸ Afterword のボタンを押すと開く。書くときは comment: | の次の行から4字下げで書く。段落は空行で区切る
 #   comment_ja:  日本語ページ用の Afterword（無ければ英語のものが出る）
@@ -35,9 +35,16 @@
   summary:
     label: 10-min summary
     label_ja: 10分解説
-    video: https://youtu.be/YnEijzkIq38
-    video_ja: https://youtu.be/ntPDaIm68FE
-    slides: /files/2026-11-mobius-summary-slides.pdf
+    links:
+      - label: Video (English)
+        label_ja: 動画（英語）
+        url: https://youtu.be/YnEijzkIq38
+      - label: Video (Japanese)
+        label_ja: 動画（日本語）
+        url: https://youtu.be/ntPDaIm68FE
+      - label: Slides
+        label_ja: スライド
+        url: /files/2026-11-mobius-summary-slides.pdf
   comment: |
     In [my first paper](https://arxiv.org/abs/2502.13532), I studied an integrality problem: proving the non-orientable Verlinde formula. At the time, I managed to prove it in the abelian case, but the non-abelian case was so difficult that it was left untouched for a long time. Then, around October of my second year of the master's program, just as I was about to start writing my master's thesis, Yuji Tachikawa excitedly told me that he had come up with a strategy for the proof. There is a manifold called the solid Klein bottle, whose boundary is the Klein bottle. His idea was to construct a new algebra formed by the anyons that can be inserted into it (the analogue of the fusion algebra for the solid torus); if this could be done, the numbers we wanted would appear as the dimensions of irreducible representations of this algebra, and their integrality would follow. It truly felt like a revelation from above (no wonder he was so excited). I finished my thesis quickly and started working on it, and it took about a year to complete. Since that same autumn, I had also been working in parallel with Sakie Suzuki, a low-dimensional topologist, on constructing a non-orientable version of the Reshetikhin–Turaev invariant, and I realized that this algebra could be used directly there as well. I was very happy that the two big problems I had been wrestling with were solved at once.
   comment_ja: |

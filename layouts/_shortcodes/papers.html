@@ -7,9 +7,10 @@
         Animations: Prop. 4.23, Prop. 5.6             ← animations（arXiv の Comments の位置）
         Journal-ref: JHEP 08 (2026) 204               ← journal / journal_url
         Subjects: Quantum Algebra (math.QA); ...      ← categories（digest と同じ。layouts/_partials/arxiv-subjects.html）
-        [▸ Afterword] [▶ 10-min summary] Slides       ← comment、summary
+        [▸ Afterword] [▸ 10-min summary]               ← comment、summary（どちらも押すと下に開く）
   Journal-ref などの arXiv の欄は、digest と同じく日本語ページでも英語で出す。Afterword と解説動画のボタンは言語ごと。
-  Afterword は ▸ のボタンで開閉する（assets/js/comments.js）。JavaScript が使えないときはボタンを出さずに開いたまま出す。
+  Afterword と解説動画（summary）は ▸ のボタンで下の灰色の箱を開閉する（assets/js/comments.js）。解説動画の箱には summary.links を1行ずつ並べる。
+  JavaScript が使えないときはボタンを出さずに開いたまま出す。
 */ -}}
 {{- $lang := .Page.Language.Lang -}}
 {{- $papers := hugo.Data.papers -}}
@@ -61,24 +62,32 @@
     {{- with $p.categories }}
     <div class="list-subjects"><span class="descriptor">Subjects:</span> {{ partial "arxiv-subjects.html" . }}</div>
     {{- end }}
-    {{- $id := printf "comment-%s" (or $p.arxiv (urlize $p.title)) }}
+    {{- $key := or $p.arxiv (urlize $p.title) }}
+    {{- $id := printf "comment-%s" $key }}
+    {{- $sid := printf "summary-%s" $key }}
     {{- if or $comment $p.summary }}
+      {{- $.Page.Store.Set "hasComments" true }}
     <div class="paper-buttons">
       {{- if $comment }}
-        {{- $.Page.Store.Set "hasComments" true }}
       <button type="button" class="paper-button comment-toggle" aria-expanded="false" aria-controls="{{ $id }}">{{ T "afterword" }}</button>
       {{- end }}
       {{- with $p.summary }}
-      <a class="paper-button" href="{{ partial "field.html" (dict "item" . "key" "video" "lang" $lang) }}"><span class="play">▶</span>{{ partial "field.html" (dict "item" . "key" "label" "lang" $lang) }}</a>
-        {{- with .slides }}
-      <a class="paper-button-sub" href="{{ . }}">{{ T "slides" }}</a>
-        {{- end }}
+      <button type="button" class="paper-button comment-toggle" aria-expanded="false" aria-controls="{{ $sid }}">{{ partial "field.html" (dict "item" . "key" "label" "lang" $lang) }}</button>
       {{- end }}
     </div>
     {{- end }}
     {{- with $comment }}
-    <div class="paper-comment" id="{{ $id }}">
+    <div class="paper-panel" id="{{ $id }}">
       {{ $.Page.RenderString (dict "display" "block") . }}
+    </div>
+    {{- end }}
+    {{- with $p.summary }}
+    <div class="paper-panel" id="{{ $sid }}">
+      <ul>
+        {{- range .links }}
+        <li><a href="{{ .url }}">{{ partial "field.html" (dict "item" . "key" "label" "lang" $lang) }}</a></li>
+        {{- end }}
+      </ul>
     </div>
     {{- end }}
   </dd>

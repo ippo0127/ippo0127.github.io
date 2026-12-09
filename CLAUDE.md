@@ -7,7 +7,7 @@
 
 | 更新内容 | 編集するファイル |
 |---|---|
-| 論文・Afterword（論文コメント） | `data/papers.yaml`（Afterword は各論文の `comment` / `comment_ja`。Research の論文一覧で「▸ Afterword」（日本語版は「▸ 後記」）を押すと開く。解説動画は `summary`） |
+| 論文・Afterword（論文コメント） | `data/papers.yaml`（Afterword は各論文の `comment` / `comment_ja`。Research の論文一覧で「▸ Afterword」（日本語版は「▸ 後記」）を押すと開く。解説動画は `summary`。押すと動画・スライドのリンクが下に開く） |
 | 講演 | `data/talks.yaml`（`selected:` = Selected talks / 主な講演、`other:` = Other talks / その他の口頭発表） |
 | ポスター発表 | `data/posters.yaml` |
 | 受賞 | `data/awards.yaml` |
@@ -81,5 +81,5 @@
 - デザインは本人の Beamer スライドと LaTeX ポスターに合わせたモノクロ基調（`assets/css/style.css` の先頭に説明あり）。ページの見出しはスライドのフレームタイトル風のグレーの帯。本文の `##` 見出しごとに、`layouts/page.html` がポスターのブロック（黒い見出し帯＋黒枠）で囲む。トップページは、ポスターの見出し部分のように名前と所属をヘッダーの太い罫線の間に置く（`layouts/_partials/header.html`）。
 - 文字の大きさは画面の幅で3段階（スマホ 15px／タブレット 16px／PC 20px）。`assets/css/style.css` の先頭近くの `@media` で `html` の `font-size` を変えると全体が一緒に変わる。スマホでは余白（`--gutter`, `--pad`）も詰めている。
 - フォントは arXiv の一覧と同じ Lucida Grande（Mac に入っている。無い環境では Helvetica / Arial）。日本語はゴシック体（ヒラギノ角ゴなど）。どれも端末にある書体で、外部のフォントサービスは使っていない。数式は KaTeX（Computer Modern）。以前は論文と同じ Latin Modern Roman（`static/fonts/` に同梱したまま）で、`assets/css/style.css` の `--font` / `--display` をコメントにある値に戻し、`body` の `font-size` を 1.125rem、スマホの `html` の `font-size` を 87.5%、`.katex` を 1em に戻せば元に戻る。
-- Research の論文一覧は arXiv digest と同じ arXiv の新着一覧の形（`layouts/_shortcodes/papers.html`。番号は上から [1], [2], ...。先頭に arXiv の "Total of … entries" のように本数と内訳（published・preprint・in preparation。日本語版でも英語）を出す）。Animations・Journal-ref・Subjects（`categories`、digest と共通の `layouts/_partials/arxiv-subjects.html`）などの arXiv の欄は日本語版でも英語で出し、Afterword（日本語版は「後記」）と解説動画は枠のボタンで並べる。Afterword は Markdown として描画する（`.RenderString`）。開閉は `assets/js/comments.js` で、Research ページにだけ読み込む。JavaScript が使えない環境では、Afterword は開いたまま表示される。特定の論文の Afterword を開いた状態で見せるリンクは `/research/#arxiv-<arXiv番号>`（日本語版は `/ja/research/#arxiv-<arXiv番号>`）。
+- Research の論文一覧は arXiv digest と同じ arXiv の新着一覧の形（`layouts/_shortcodes/papers.html`。番号は上から [1], [2], ...。先頭に arXiv の "Total of … entries" のように本数と内訳（published・preprint・in preparation。日本語版でも英語）を出す）。Animations・Journal-ref・Subjects（`categories`、digest と共通の `layouts/_partials/arxiv-subjects.html`）などの arXiv の欄は日本語版でも英語で出し、Afterword（日本語版は「後記」）と解説動画は枠のボタンで並べ、どちらも押すと下に灰色の箱が開く。Afterword は Markdown として描画する（`.RenderString`）。開閉は `assets/js/comments.js` で、Research ページにだけ読み込む。JavaScript が使えない環境では、Afterword は開いたまま表示される。特定の論文の Afterword を開いた状態で見せるリンクは `/research/#arxiv-<arXiv番号>`（日本語版は `/ja/research/#arxiv-<arXiv番号>`）。
 - 数式の変換は、Markdown（Afterword を含む）が `layouts/_markup/render-passthrough.html`、`data/` のタイトルが `layouts/_partials/math-text.html`（どちらも Hugo の `transform.ToMath`）。
