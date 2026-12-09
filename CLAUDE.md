@@ -7,7 +7,7 @@
 
 | 更新内容 | 編集するファイル |
 |---|---|
-| 論文・論文コメント | `data/papers.yaml`（コメントは各論文の `comment` / `comment_ja`。Research の論文一覧で (Comment) を押すと開く） |
+| 論文・Afterword（論文コメント） | `data/papers.yaml`（Afterword は各論文の `comment` / `comment_ja`。Research の論文一覧で「▸ Afterword」（日本語版は「▸ 後記」）を押すと開く。解説動画は `summary`） |
 | 講演 | `data/talks.yaml`（`selected:` = Selected talks / 主な講演、`other:` = Other talks / その他の口頭発表） |
 | ポスター発表 | `data/posters.yaml` |
 | 受賞 | `data/awards.yaml` |
@@ -16,7 +16,7 @@
 | 学位論文・Research ページの見出し | `content/research.en.md`, `content/research.ja.md` |
 | 経歴（CV） | `content/cv.en.md`, `content/cv.ja.md` |
 | スライドなどの PDF | `static/files/`（`static/files/a.pdf` → `/files/a.pdf` で公開される） |
-| 論文の証明動画（HTML） | `static/movies/`（論文の `movies:` に載せる。元のファイルは `~/Documents/論文/<論文>/movies/site/`） |
+| 論文の証明動画（HTML） | `static/movies/`（論文の `animations:` に載せる。元のファイルは `~/Documents/論文/<論文>/movies/site/`） |
 | arXiv digest（平日に毎日、この Mac の定期実行が自動で追加） | `data/arxiv/<発表日>.json`（`scripts/arxiv_digest.py` が作る。選ぶ基準は `docs/automation/arxiv-digest.md`） |
 | 研究会情報・セミナー講演（毎週、この Mac の定期実行が自動で更新） | `data/events.yaml`（書き方と基準は `docs/automation/events.md`） |
 | 写真 | `static/images/profile.jpg` |
@@ -43,7 +43,7 @@
 - 場所は国内なら都道府県名（`Kyoto`, `Miyagi`）、海外なら都市名（`Oxford`）だけ。オンラインは `Online`。日本語版では `data/places.yaml` の日本語名（京都，宮城，オンラインなど）で表示するので、新しい場所を使ったらそこにも足す（足し忘れるとビルド時に警告が出て、日本語版にも英語のまま表示される）。
 - タイトルは sentence case（文頭と固有名詞だけ大文字）。論文タイトルは arXiv の表記どおりにする。
 - 次元は `(2+1)D`。2人の名前が並ぶ用語は en dash でつなぐ（`Chern–Simons`, `Reshetikhin–Turaev`）。日本語の題の副題は `〜` で囲む。
-- 共著者はテンプレートが「with A and B」（3人以上なら「with A, B, and C」）の形にする。`arXiv:` の表記もテンプレートが付ける。
+- 論文の著者は `authors` に arXiv の並び順で全員（自分も）書く。自分の名前（`hugo.toml` の `params.author`）は太字で出る。番号・`arXiv:` の表記・`Journal-ref:` などはテンプレートが付ける。掲載情報 `journal` は INSPIRE の書き方（`JHEP 08 (2026) 204`、`PTEP 2025, 123B02`）。
 - 経歴（CV）は新しいものを上に書く。期間は英語版が `April 2024–March 2026`（en dash）、日本語版が `2024年4月〜2026年3月`。
 - 日本語の文章は「，」「．」で区切る（論文コメントに合わせる）。ラベルの後ろは全角の「：」。
 - 自己紹介は「**ラベル**: 内容」の形で1行ずつ書く（日本語版は「**ラベル**：内容」）。
@@ -52,10 +52,10 @@
 
 ## 数式
 
-- LaTeX と同じく `$...$`（文中）と `$$...$$`（別行）で書くと、ビルド時に KaTeX で論文と同じ見た目に変換される。`content/*.md` の本文、`data/*.yaml` の `title`、論文コメント（`comment` / `comment_ja`）で使える。
+- LaTeX と同じく `$...$`（文中）と `$$...$$`（別行）で書くと、ビルド時に KaTeX で論文と同じ見た目に変換される。`content/*.md` の本文、`data/*.yaml` の `title`、Afterword（`comment` / `comment_ja`）で使える。
   - 例: `$H^3$`, `$\mathbb{Z}_2$`, `$8\times 10^{53}$`, `$S^1$`, `$\mathbb{RP}^2$`, `pin$^-$`
 - `data/*.yaml` で数式を含むタイトルは `'...'`（シングルクォート）で囲む（`\` をそのまま書ける）。
-- `\[...\]` や `\(...\)` は数式として扱わない（論文コメント中の `\[1805.02738\]` は角括弧を表示するための書き方）。
+- `\[...\]` や `\(...\)` は数式として扱わない（Afterword 中の `\[1805.02738\]` は角括弧を表示するための書き方）。
 - `$` は数式以外に使わない。数式の書き間違い（未対応のコマンドや `$` の閉じ忘れ）があるとビルドがエラーで止まる。
 - KaTeX の CSS とフォント（woff2）は `static/katex/` に同梱していて、数式のあるページだけ読み込む（`layouts/_partials/head.html`）。外部サービスには頼っていない。
 - KaTeX のバージョン（今は 0.18.4）は Hugo 内蔵の KaTeX に揃える。Hugo を更新したら、Hugo の `internal/warpc/js/package.json` で KaTeX のバージョンを確認し、違っていれば `static/katex/` の CSS・フォントと `head.html` の `?v=` を同じバージョンに入れ替える。
@@ -81,5 +81,5 @@
 - デザインは本人の Beamer スライドと LaTeX ポスターに合わせたモノクロ基調（`assets/css/style.css` の先頭に説明あり）。ページの見出しはスライドのフレームタイトル風のグレーの帯。本文の `##` 見出しごとに、`layouts/page.html` がポスターのブロック（黒い見出し帯＋黒枠）で囲む。トップページは、ポスターの見出し部分のように名前と所属をヘッダーの太い罫線の間に置く（`layouts/_partials/header.html`）。
 - 文字の大きさは画面の幅で3段階（スマホ 約16px／タブレット 18px／PC 約22px）。`assets/css/style.css` の先頭近くの `@media` で `html` の `font-size` を変えると全体が一緒に変わる。スマホでは余白（`--gutter`, `--pad`）も詰めている。
 - フォントは論文と同じ Latin Modern Roman（LaTeX の `lmodern`。大きい見出しは 17pt 用の `lmroman17`）。MacTeX から `static/fonts/` に同梱していて、外部のフォントサービスは使っていない。日本語の文字は OS の明朝体で表示される。数式は KaTeX（Computer Modern）。
-- 論文コメントは `layouts/_shortcodes/papers.html` が Markdown として描画する（`.RenderString`）。開閉は `assets/js/comments.js` で、Research ページにだけ読み込む。JavaScript が使えない環境では、コメントは開いたまま表示される。特定の論文のコメントを開いた状態で見せるリンクは `/research/#arxiv-<arXiv番号>`（日本語版は `/ja/research/#arxiv-<arXiv番号>`）。
-- 数式の変換は、Markdown（論文コメントを含む）が `layouts/_markup/render-passthrough.html`、`data/` のタイトルが `layouts/_partials/math-text.html`（どちらも Hugo の `transform.ToMath`）。
+- Research の論文一覧は arXiv digest と同じ arXiv の新着一覧の形（`layouts/_shortcodes/papers.html`。番号は古い論文から [1], [2], ...）。Journal-ref・Animations などの arXiv の欄は日本語版でも英語で出し、Afterword（日本語版は「後記」）と解説動画は枠のボタンで並べる。Afterword は Markdown として描画する（`.RenderString`）。開閉は `assets/js/comments.js` で、Research ページにだけ読み込む。JavaScript が使えない環境では、Afterword は開いたまま表示される。特定の論文の Afterword を開いた状態で見せるリンクは `/research/#arxiv-<arXiv番号>`（日本語版は `/ja/research/#arxiv-<arXiv番号>`）。
+- 数式の変換は、Markdown（Afterword を含む）が `layouts/_markup/render-passthrough.html`、`data/` のタイトルが `layouts/_partials/math-text.html`（どちらも Hugo の `transform.ToMath`）。

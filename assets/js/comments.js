@@ -1,6 +1,6 @@
-// Research ページの論文コメントを (Comment) ボタンで開閉する。
+// Research ページの論文の Afterword（data/papers.yaml の comment）を ▸ Afterword のボタンで開閉する。
 // URL が #arxiv-<arXiv番号>（例: /research/#arxiv-2601.09067）のときは、
-// ブラウザがその論文の行までスクロールし、ここでコメントを開く。
+// ブラウザがその論文の行までスクロールし、ここで Afterword を開く。
 (function () {
   var buttons = document.querySelectorAll(".comment-toggle");
 

@@ -10,6 +10,8 @@ enableRobotsTXT = true
   email = "ippo.orii[at]ipmu.jp"
   # About ページの写真（static/ からのパス）。ファイルが無いあいだは写真なしで表示される
   photo = "images/profile.jpg"
+  # Research の論文一覧で、著者の中から太字にする自分の名前
+  author = "Ippo Orii"
 
 # 数式: Markdown 中の $...$（文中）と $$...$$（別行）をそのまま残し、
 # layouts/_markup/render-passthrough.html で KaTeX に変換する。

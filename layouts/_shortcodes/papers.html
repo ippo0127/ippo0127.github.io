@@ -1,62 +1,71 @@
 {{- /*
-  Paper list from data/papers.yaml. Each paper is two lines:
-    Title
-    with A and B, arXiv:XXXX.XXXXX, Journal (in preparation) (movies) (Comment)
-  A paper with a comment gets a (Comment) button that opens it.
+  論文一覧（data/papers.yaml）。arXiv digest と同じく arXiv の新着一覧の形で出す：
+    [6] arXiv:2611.29234 [pdf]                       番号は古い論文から [1], [2], ...（新しい論文を足しても番号が変わらない）
+        タイトル（太字。arXiv の論文ページへのリンク）
+        著者（hugo.toml の params.author と同じ名前は太字）
+        Journal-ref: JHEP 08 (2026) 204               ← journal / journal_url
+        Animations: Prop. 4.23, Prop. 5.6             ← animations
+        [▸ Afterword] [▶ 10-min summary] Slides       ← comment、summary
+  Journal-ref などの arXiv の欄は、digest と同じく日本語ページでも英語で出す。Afterword と解説動画のボタンは言語ごと。
+  Afterword は ▸ のボタンで開閉する（assets/js/comments.js）。JavaScript が使えないときはボタンを出さずに開いたまま出す。
 */ -}}
 {{- $lang := .Page.Language.Lang -}}
-<ul class="papers">
-{{- range hugo.Data.papers }}
-  {{- $p := . }}
+{{- $papers := hugo.Data.papers -}}
+{{- $total := len $papers -}}
+<dl class="arxiv-list papers-list">
+{{- range $i, $p := $papers }}
   {{- with $p.arxiv }}
     {{- if ne (printf "%T" .) "string" }}
       {{- errorf "data/papers.yaml: arXiv ID %v must be quoted, e.g. arxiv: \"2601.09067\"" . }}
     {{- end }}
   {{- end }}
   {{- $comment := partial "field.html" (dict "item" $p "key" "comment" "lang" $lang) }}
-  {{- /* "with A and B", arXiv, journal: joined with ", " */}}
-  {{- $parts := slice }}
-  {{- with $p.coauthors }}
-    {{- $names := . }}
-    {{- if reflect.IsSlice . }}
-      {{- if eq (len .) 2 }}{{ $names = delimit . " and " }}{{ else }}{{ $names = delimit . ", " ", and " }}{{ end }}
+  {{- $title := partial "math-text.html" (dict "text" $p.title "page" $.Page) }}
+  {{- $authors := slice }}
+  {{- range $p.authors }}
+    {{- $a := htmlEscape . }}
+    {{- if eq . site.Params.author }}{{ $a = printf `<strong>%s</strong>` $a }}{{ end }}
+    {{- $authors = $authors | append $a }}
+  {{- end }}
+  <dt{{ with $p.arxiv }} id="arxiv-{{ . }}"{{ end }}>
+    <span class="list-num">[{{ sub $total $i }}]</span>
+    {{- with $p.arxiv }} <a href="https://arxiv.org/abs/{{ . }}">arXiv:{{ . }}</a> [<a href="https://arxiv.org/pdf/{{ . }}">pdf</a>]
+    {{- else }} {{ T "in_preparation" }}
     {{- end }}
-    {{- $parts = $parts | append (printf "with %s" (htmlEscape $names)) }}
-  {{- end }}
-  {{- with $p.arxiv }}{{ $parts = $parts | append (printf `<a href="https://arxiv.org/abs/%s">arXiv:%s</a>` . .) }}{{ end }}
-  {{- with $p.journal }}
-    {{- $j := htmlEscape . }}
-    {{- with $p.journal_url }}{{ $j = printf `<a href="%s">%s</a>` . $j }}{{ end }}
-    {{- $parts = $parts | append $j }}
-  {{- end }}
-  <li{{ with $p.arxiv }} id="arxiv-{{ . }}"{{ end }}>
-    <span class="paper-title">{{ partial "math-text.html" (dict "text" $p.title "page" $.Page) }}</span>
-    <span class="paper-meta">
-      {{- delimit $parts ", " | safeHTML -}}
-      {{- if not (or $p.arxiv $p.journal) }}{{ if $parts }} {{ end }}{{ T "in_preparation" }}{{ end -}}
-      {{- range $p.movies }}
-        {{- if or (not .lang) (eq .lang $lang) }}
-          {{- $label := partial "field.html" (dict "item" . "key" "label" "lang" $lang) }}
-          {{- with .links }}
-            {{- /* "(10-min summary: Video, Slides)" / "(10分解説：動画，スライド)" */}}
-            {{- $links := slice }}
-            {{- range . }}{{ $links = $links | append (printf `<a href="%s">%s</a>` .url (partial "field.html" (dict "item" . "key" "label" "lang" $lang) | htmlEscape)) }}{{ end }}
-            {{- if eq $lang "ja" }} ({{ $label }}：{{ delimit $links "，" | safeHTML }}){{ else }} ({{ $label }}: {{ delimit $links ", " | safeHTML }}){{ end }}
-          {{- else }} <span class="nowrap">(<a href="{{ .url }}">{{ $label }}</a>)</span>
-          {{- end }}
+  </dt>
+  <dd>
+    <div class="list-title">{{ with $p.arxiv }}<a href="https://arxiv.org/abs/{{ . }}">{{ $title }}</a>{{ else }}{{ $title }}{{ end }}</div>
+    {{- with $authors }}
+    <div class="list-authors">{{ delimit . ", " | safeHTML }}</div>
+    {{- end }}
+    {{- with $p.journal }}
+    <div class="list-subjects"><span class="descriptor">Journal-ref:</span> {{ with $p.journal_url }}<a href="{{ . }}">{{ $p.journal }}</a>{{ else }}{{ $p.journal }}{{ end }}</div>
+    {{- end }}
+    {{- with $p.animations }}
+      {{- $links := slice }}
+      {{- range . }}{{ $links = $links | append (printf `<a href="%s">%s</a>` .url (htmlEscape .label)) }}{{ end }}
+    <div class="list-subjects"><span class="descriptor">Animations:</span> {{ delimit $links ", " | safeHTML }}</div>
+    {{- end }}
+    {{- $id := printf "comment-%s" (or $p.arxiv (urlize $p.title)) }}
+    {{- if or $comment $p.summary }}
+    <div class="paper-buttons">
+      {{- if $comment }}
+        {{- $.Page.Store.Set "hasComments" true }}
+      <button type="button" class="paper-button comment-toggle" aria-expanded="false" aria-controls="{{ $id }}">{{ T "afterword" }}</button>
+      {{- end }}
+      {{- with $p.summary }}
+      <a class="paper-button" href="{{ partial "field.html" (dict "item" . "key" "video" "lang" $lang) }}"><span class="play">▶</span>{{ partial "field.html" (dict "item" . "key" "label" "lang" $lang) }}</a>
+        {{- with .slides }}
+      <a class="paper-button-sub" href="{{ . }}">{{ T "slides" }}</a>
         {{- end }}
-      {{- end -}}
-      {{- with $comment }}
-        {{- $id := printf "comment-%s" (or $p.arxiv (urlize $p.title)) }}
-        {{- $.Page.Store.Set "hasComments" true }} <span class="comment-toggle-wrap">(<button type="button" class="comment-toggle" aria-expanded="false" aria-controls="{{ $id }}">{{ T "comment" }}</button>)</span>
-      {{- end -}}
-    </span>
+      {{- end }}
+    </div>
+    {{- end }}
     {{- with $comment }}
-      {{- $id := printf "comment-%s" (or $p.arxiv (urlize $p.title)) }}
     <div class="paper-comment" id="{{ $id }}">
       {{ $.Page.RenderString (dict "display" "block") . }}
     </div>
     {{- end }}
-  </li>
+  </dd>
 {{- end }}
-</ul>
+</dl>
