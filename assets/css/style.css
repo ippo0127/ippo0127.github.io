@@ -58,7 +58,7 @@
   --link: #1f3fbf;        /* リンク（LaTeX の blue に近い色） */
   --emph: #d42222;        /* 強調（ポスターの赤） */
   /* 書体は arXiv と同じ Lucida Grande（Mac に入っている）。無い環境では Helvetica / Arial。日本語はゴシック体。
-     Latin Modern（論文の書体）に戻すときは、それぞれ下のコメントの値にする（文字の大きさも body の font-size を 1.125rem に戻す）
+     Latin Modern（論文の書体）に戻すときは、それぞれ下のコメントの値にする（文字の大きさも body の font-size を 1.125rem、スマホの html の font-size を 87.5%、.katex を 1em に戻す）
        --font: "Latin Modern Roman", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
        --display: "Latin Modern Roman Display", "Latin Modern Roman", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif; */
   --font: "Lucida Grande", Helvetica, Arial, Verdana, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "YuGothic", "Noto Sans JP", sans-serif;
