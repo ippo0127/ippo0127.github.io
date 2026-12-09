@@ -4,8 +4,9 @@
     [1] arXiv:2611.29234 [pdf]                       番号は上から [1], [2], ...
         タイトル（太字。arXiv と同じくリンクにはしない）
         著者（digest と同じく arXiv の著者検索へのリンク。hugo.toml の params.author と同じ名前は太字）
+        Animations: Prop. 4.23, Prop. 5.6             ← animations（arXiv の Comments の位置）
         Journal-ref: JHEP 08 (2026) 204               ← journal / journal_url
-        Animations: Prop. 4.23, Prop. 5.6             ← animations
+        Subjects: Quantum Algebra (math.QA); ...      ← categories（digest と同じ。layouts/_partials/arxiv-subjects.html）
         [▸ Afterword] [▶ 10-min summary] Slides       ← comment、summary
   Journal-ref などの arXiv の欄は、digest と同じく日本語ページでも英語で出す。Afterword と解説動画のボタンは言語ごと。
   Afterword は ▸ のボタンで開閉する（assets/js/comments.js）。JavaScript が使えないときはボタンを出さずに開いたまま出す。
@@ -49,13 +50,16 @@
     {{- with $authors }}
     <div class="list-authors">{{ delimit . ", " | safeHTML }}</div>
     {{- end }}
-    {{- with $p.journal }}
-    <div class="list-subjects"><span class="descriptor">Journal-ref:</span> {{ with $p.journal_url }}<a href="{{ . }}">{{ $p.journal }}</a>{{ else }}{{ $p.journal }}{{ end }}</div>
-    {{- end }}
     {{- with $p.animations }}
       {{- $links := slice }}
       {{- range . }}{{ $links = $links | append (printf `<a href="%s">%s</a>` .url (htmlEscape .label)) }}{{ end }}
     <div class="list-subjects"><span class="descriptor">Animations:</span> {{ delimit $links ", " | safeHTML }}</div>
+    {{- end }}
+    {{- with $p.journal }}
+    <div class="list-subjects"><span class="descriptor">Journal-ref:</span> {{ with $p.journal_url }}<a href="{{ . }}">{{ $p.journal }}</a>{{ else }}{{ $p.journal }}{{ end }}</div>
+    {{- end }}
+    {{- with $p.categories }}
+    <div class="list-subjects"><span class="descriptor">Subjects:</span> {{ partial "arxiv-subjects.html" . }}</div>
     {{- end }}
     {{- $id := printf "comment-%s" (or $p.arxiv (urlize $p.title)) }}
     {{- if or $comment $p.summary }}

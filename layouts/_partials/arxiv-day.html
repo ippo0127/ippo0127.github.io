@@ -4,28 +4,19 @@
         タイトル（太字。arXiv と同じくリンクにはしない。論文へは上の行の arXiv 番号から）
         著者（それぞれ arXiv の著者検索へのリンク）
         Subjects: 主分野（太字）; ほかの分野
-  分野の正式名は data/arxiv_categories.yaml（無い分野は略号だけ出す）。math.MP は math-ph と同じものなので、両方あれば math-ph だけ出す。
+  Subjects の中身は layouts/_partials/arxiv-subjects.html（Research の論文一覧と共通）。
   Usage: partial "arxiv-day.html" (dict "papers" $d.papers "lang" $lang "page" $.Page)
 */ -}}
 {{- $out := "" -}}
 {{- if .papers -}}
-  {{- $names := hugo.Data.arxiv_categories -}}
   {{- $items := slice -}}
   {{- range $i, $p := .papers -}}
     {{- $authors := slice -}}
     {{- range $p.authors -}}
       {{- $authors = $authors | append (printf `<a href="https://arxiv.org/search/?searchtype=author&amp;query=%s">%s</a>` (urlquery .) (htmlEscape .)) -}}
     {{- end -}}
-    {{- $subjects := slice -}}
-    {{- range $j, $c := $p.categories -}}
-      {{- if not (and (eq $c "math.MP") (in $p.categories "math-ph")) -}}
-        {{- $s := htmlEscape (cond (isset $names $c) (printf "%s (%s)" (index $names $c) $c) $c) -}}
-        {{- if eq $j 0 }}{{ $s = printf `<span class="primary-subject">%s</span>` $s }}{{ end -}}
-        {{- $subjects = $subjects | append $s -}}
-      {{- end -}}
-    {{- end -}}
     {{- $title := partial "math-text-safe.html" (dict "text" $p.title "page" $.page) -}}
-    {{- $items = $items | append (printf `<dt><span class="list-num">[%d]</span> <a href="https://arxiv.org/abs/%s">arXiv:%s</a> [<a href="https://arxiv.org/pdf/%s">pdf</a>]</dt><dd><div class="list-title">%s</div><div class="list-authors">%s</div><div class="list-subjects"><span class="descriptor">Subjects:</span> %s</div></dd>` (add $i 1) $p.id $p.id $p.id $title (delimit $authors ", ") (delimit $subjects "; ")) -}}
+    {{- $items = $items | append (printf `<dt><span class="list-num">[%d]</span> <a href="https://arxiv.org/abs/%s">arXiv:%s</a> [<a href="https://arxiv.org/pdf/%s">pdf</a>]</dt><dd><div class="list-title">%s</div><div class="list-authors">%s</div><div class="list-subjects"><span class="descriptor">Subjects:</span> %s</div></dd>` (add $i 1) $p.id $p.id $p.id $title (delimit $authors ", ") (partial "arxiv-subjects.html" $p.categories)) -}}
   {{- end -}}
   {{- $out = printf `<dl class="arxiv-list">%s</dl>` (delimit $items "") -}}
 {{- else -}}

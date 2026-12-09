@@ -1,0 +1,17 @@
+{{- /*
+  arXiv の "Subjects:" の中身。分野を「正式名 (略号)」（略号の途中では改行しない）で "; " 区切りに並べ、最初（主分野）を太字にする。
+  分野の正式名は data/arxiv_categories.yaml（無い分野は略号だけ出す）。math.MP は math-ph と同じものなので、両方あれば math-ph だけ出す。
+  arXiv digest（arxiv-day.html）と Research の論文一覧（_shortcodes/papers.html）で使う。
+  Usage: partial "arxiv-subjects.html" $categories
+*/ -}}
+{{- $names := hugo.Data.arxiv_categories -}}
+{{- $subjects := slice -}}
+{{- range $j, $c := . -}}
+  {{- if not (and (eq $c "math.MP") (in $ "math-ph")) -}}
+    {{- $code := printf `<span class="nowrap">(%s)</span>` (htmlEscape $c) -}}
+    {{- $s := cond (isset $names $c) (printf "%s %s" (htmlEscape (index $names $c)) $code) (htmlEscape $c) -}}
+    {{- if eq $j 0 }}{{ $s = printf `<span class="primary-subject">%s</span>` $s }}{{ end -}}
+    {{- $subjects = $subjects | append $s -}}
+  {{- end -}}
+{{- end -}}
+{{- return (delimit $subjects "; " | safeHTML) -}}
