@@ -1,6 +1,6 @@
 {{- /*
   論文一覧（data/papers.yaml）。arXiv digest と同じく arXiv の新着一覧の形で出す：
-    Total of 6 entries (5 published, 1 preprint)     arXiv の "Total of 135 entries" のように、先頭に本数と内訳
+    Total of 6 entries (5 published, 1 preprint)     arXiv の "Total of 135 entries" のように、先頭に本数と内訳（日本語ページでも英語）
     [1] arXiv:2611.29234 [pdf]                       番号は上から [1], [2], ...
         タイトル（太字。arXiv の論文ページへのリンク）
         著者（digest と同じく arXiv の著者検索へのリンク。hugo.toml の params.author と同じ名前は太字）
@@ -19,17 +19,10 @@
 {{- end -}}
 {{- $total := len $papers -}}
 {{- $parts := slice -}}
-{{- if eq $lang "ja" }}
-  {{- with $published }}{{ $parts = $parts | append (printf "掲載済み%d本" .) }}{{ end }}
-  {{- with $preprints }}{{ $parts = $parts | append (printf "プレプリント%d本" .) }}{{ end }}
-  {{- with $inprep }}{{ $parts = $parts | append (printf "準備中%d本" .) }}{{ end }}
-<p class="list-count">全{{ $total }}本（{{ delimit $parts "，" }}）</p>
-{{- else }}
-  {{- with $published }}{{ $parts = $parts | append (printf "%d published" .) }}{{ end }}
-  {{- with $preprints }}{{ $parts = $parts | append (printf "%d %s" . (cond (eq . 1) "preprint" "preprints")) }}{{ end }}
-  {{- with $inprep }}{{ $parts = $parts | append (printf "%d in preparation" .) }}{{ end }}
+{{- with $published }}{{ $parts = $parts | append (printf "%d published" .) }}{{ end }}
+{{- with $preprints }}{{ $parts = $parts | append (printf "%d %s" . (cond (eq . 1) "preprint" "preprints")) }}{{ end }}
+{{- with $inprep }}{{ $parts = $parts | append (printf "%d in preparation" .) }}{{ end }}
 <p class="list-count">Total of {{ $total }} {{ cond (eq $total 1) "entry" "entries" }} ({{ delimit $parts ", " }})</p>
-{{- end }}
 <dl class="arxiv-list papers-list">
 {{- range $i, $p := $papers }}
   {{- with $p.arxiv }}
