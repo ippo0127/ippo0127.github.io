@@ -2,16 +2,6 @@
  "date": "2026-12-10",
  "papers": [
   {
-   "id": "2612.13936",
-   "title": "Khovanov homology obstructs smooth sliceness of the Conway knot",
-   "authors": [
-    "Jernej Grlj"
-   ],
-   "categories": [
-    "math.GT"
-   ]
-  },
-  {
    "id": "2612.13937",
    "title": "(Non-)Invertible Surfaces Under Gauging and Across Proliferation Transitions",
    "authors": [
@@ -25,14 +15,14 @@
    ]
   },
   {
-   "id": "2612.14051",
-   "title": "A simplified version of OpenAI's proof of the Deligne--Drinfeld conjecture",
+   "id": "2612.14456",
+   "title": "Non-Invertible CP Symmetries in the Two-Higgs-Doublet Model",
    "authors": [
-    "Benjamin Enriquez",
-    "Leila Schneps"
+    "Hajime Otsuka"
    ],
    "categories": [
-    "math.QA"
+    "hep-ph",
+    "hep-th"
    ]
   },
   {
@@ -44,18 +34,6 @@
    ],
    "categories": [
     "math.QA",
-    "math-ph"
-   ]
-  },
-  {
-   "id": "2612.14801",
-   "title": "A note on conformal bootstrap for SLE and beyond",
-   "authors": [
-    "Yifei He"
-   ],
-   "categories": [
-    "hep-th",
-    "cond-mat.stat-mech",
     "math-ph"
    ]
   }
