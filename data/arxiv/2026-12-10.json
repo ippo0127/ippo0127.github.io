@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-10",
+ "papers": [
+  {
+   "id": "2612.13936",
+   "title": "Khovanov homology obstructs smooth sliceness of the Conway knot",
+   "authors": [
+    "Jernej Grlj"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.13937",
+   "title": "(Non-)Invertible Surfaces Under Gauging and Across Proliferation Transitions",
+   "authors": [
+    "Matthew Buican",
+    "Okasha Uddin"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.14051",
+   "title": "A simplified version of OpenAI's proof of the Deligne--Drinfeld conjecture",
+   "authors": [
+    "Benjamin Enriquez",
+    "Leila Schneps"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.14770",
+   "title": "Integrable VOAs",
+   "authors": [
+    "André G. Henriques",
+    "James E. Tener"
+   ],
+   "categories": [
+    "math.QA",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.14801",
+   "title": "A note on conformal bootstrap for SLE and beyond",
+   "authors": [
+    "Yifei He"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "math-ph"
+   ]
+  }
+ ]
+}
