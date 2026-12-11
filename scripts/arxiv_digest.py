@@ -10,6 +10,7 @@
       fetch で集めた候補のうち、指定した arXiv 番号の論文を
       data/arxiv/<発表日>.json に書き出す。タイトル・著者は arXiv のデータをそのまま使う。
       関連する論文がない日は、番号を付けずに write だけ実行する（空のリストを書く）。
+      その日のファイルがもうあるときは書かずに止まる（定期実行との重なりで上書きしないため）。置き換えるときは --force を付ける。
 
   python3 scripts/arxiv_digest.py fetch-week
       arXiv の過去1週間の一覧（list/<分野>/pastweek）から、data/arxiv/ にまだない発表日の新着と
@@ -172,6 +173,8 @@ def fetch_week():
 
 def write(ids):
     date = None
+    force = "--force" in ids
+    ids = [i for i in ids if i != "--force"]
     if ids[:1] == ["--date"]:
         date, ids = ids[1], ids[2:]
         week = json.loads(WEEK_CACHE.read_text(encoding="utf-8"))
@@ -187,6 +190,10 @@ def write(ids):
     chosen = [{k: by_id[i][k] for k in ("id", "title", "authors", "categories")} for i in sorted(set(ids))]
     DATA.mkdir(parents=True, exist_ok=True)
     out = DATA / f"{cache['date']}.json"
+    if out.exists() and not force:
+        # 定期実行と手動の更新が同時に走ると、後から書いた方が先の選択を黙って上書きしてしまうので止める
+        sys.exit(f"{out.relative_to(ROOT)} already exists (another run may have just written it); "
+                 "check `git log` and rerun with --force to replace it")
     out.write_text(json.dumps({"date": cache["date"], "papers": chosen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"wrote {out.relative_to(ROOT)} ({len(chosen)} papers)")
 
