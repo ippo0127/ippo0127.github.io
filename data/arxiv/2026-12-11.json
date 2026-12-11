@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-11",
+ "papers": [
+  {
+   "id": "2612.15601",
+   "title": "Logarithmic Minimal W-Algebras of Type D",
+   "authors": [
+    "T. Arakawa",
+    "T. Creutzig",
+    "A. Kontrec",
+    "A. Linshaw",
+    "V. Sopin"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.16197",
+   "title": "Regularity of vertex operator algebras and their fixed-point subalgebras",
+   "authors": [
+    "Jiancai Sun",
+    "Ruochen Yang"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.16867",
+   "title": "$p$-adic pentagon identity and state integrals on ideal triangulations",
+   "authors": [
+    "Ilmar Gahramanov",
+    "Firdevs Karakus"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.17002",
+   "title": "VOA realization of modular subcategories and a ribbon obstruction",
+   "authors": [
+    "Binghui Li",
+    "Jianqi Liu"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.17064",
+   "title": "Robust thermal topological order in sound quantum codes",
+   "authors": [
+    "Wojciech De Roeck",
+    "Andrew Lucas",
+    "Nathan Vandenbosch"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.stat-mech",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.17264",
+   "title": "Relaxing axial charge in two dimensions: $(-1)$-form symmetry and holography",
+   "authors": [
+    "Arpit Das",
+    "Samim Ul Islam"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "gr-qc"
+   ]
+  },
+  {
+   "id": "2612.17294",
+   "title": "Provably stable quantum thermal phases of matter",
+   "authors": [
+    "Chao Yin",
+    "Yaodong Li",
+    "Vedika Khemani",
+    "Tibor Rakovszky"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.stat-mech",
+    "math-ph"
+   ]
+  }
+ ]
+}
