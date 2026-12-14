@@ -110,9 +110,19 @@ def fetch():
 
 
 def get(url):
+    import time
+    import urllib.error
     req = urllib.request.Request(url, headers={"User-Agent": "ippo0127.github.io arXiv digest"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return r.read().decode("utf-8", "replace")
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            # arXiv の API は混んでいると 429 / 503 を返すので、少し待ってやり直す
+            if e.code not in (429, 503) or attempt == 4:
+                raise
+            wait = e.headers.get("Retry-After", "")
+            time.sleep(int(wait) if wait.isdigit() else 30 * (attempt + 1))
 
 
 def fetch_week():
