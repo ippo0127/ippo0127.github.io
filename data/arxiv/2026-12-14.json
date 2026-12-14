@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-14",
+ "papers": [
+  {
+   "id": "2612.17674",
+   "title": "Phase diagram of the SU(4) bilinear-biquadratic Hida spin chain",
+   "authors": [
+    "Sylvain Capponi",
+    "Philippe Lecheminant",
+    "Keisuke Totsuka"
+   ],
+   "categories": [
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.17818",
+   "title": "Strong-to-Weak Spontaneous Symmetry Breaking in Monitored Clifford Matchgate Circuits",
+   "authors": [
+    "Alessio Paviglianiti"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.18063",
+   "title": "Quantum many-body cat maps and the Second Law of Thermodynamics",
+   "authors": [
+    "Ania Freymond",
+    "Anton Kapustin"
+   ],
+   "categories": [
+    "cond-mat.stat-mech",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.18346",
+   "title": "The Impact of Admissibility Conditions in Non-semisimple Skein Theory",
+   "authors": [
+    "Jennifer Brown",
+    "Benjamin Haïoun"
+   ],
+   "categories": [
+    "math.QA",
+    "math.CT"
+   ]
+  },
+  {
+   "id": "2612.18673",
+   "title": "Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids",
+   "authors": [
+    "Mao Koike",
+    "T. Senthil",
+    "L. Shackleton"
+   ],
+   "categories": [
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.18706",
+   "title": "Disjoint-Interval Entanglement in the Compact Boson",
+   "authors": [
+    "Clay Cordova",
+    "Taeyeon Kim",
+    "Badis Labbedi"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.18718",
+   "title": "Exact Entanglement Negativity in the Dirac CFT",
+   "authors": [
+    "Clay Cordova",
+    "Taeyeon Kim",
+    "Badis Labbedi"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.19013",
+   "title": "Symmetry Breaking in QED$_3$ from Anti-de Sitter Space",
+   "authors": [
+    "Lorenzo Di Pietro",
+    "Stefano C. Lanza",
+    "Pierluigi Niro"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  }
+ ]
+}
