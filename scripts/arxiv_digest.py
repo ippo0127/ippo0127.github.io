@@ -16,6 +16,8 @@
       arXiv の過去1週間の一覧（list/<分野>/pastweek）から、data/arxiv/ にまだない発表日の新着と
       cross-list を集め、アブストラクトを arXiv API で取ってきて .cache/arxiv-week.json に保存し、日ごとに表示する。
       定期実行が抜けた日もこれで埋められる（毎日の更新はこちらを使う）。
+      pastweek は新着の一覧（list/<分野>/new）より更新が遅れることがあるので、新着の一覧も見て、
+      そこに出ている発表日の分も足す（replace は除く）。
 
   python3 scripts/arxiv_digest.py write --date 2026-12-04 2612.03001 ...
       fetch-week で集めた候補のうち、その発表日の分から指定した論文を data/arxiv/<発表日>.json に書き出す。
@@ -125,9 +127,43 @@ def get(url):
             time.sleep(int(wait) if wait.isdigit() else 30 * (attempt + 1))
 
 
+def list_entries(sec, cat):
+    """arXiv の一覧ページ（pastweek / new）の1つの節から、論文ごとの id・タイトル・著者・分野を取り出す。"""
+    import html as htmllib
+    for dt, dd in re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", sec, re.S):
+        m = re.search(r'id="(\d{4}\.\d{4,5})"', dt)
+        if not m:
+            continue
+        title = re.search(r"<div class=.list-title[^>]*>.*?</span>(.*?)</div>", dd, re.S)
+        authors = re.findall(r"<a href=[^>]*searchtype=author[^>]*>(.*?)</a>", dd)
+        subjects = re.search(r"<div class=.list-subjects.>(.*?)</div>", dd, re.S)
+        cats = re.findall(r"\(([a-z\-]+(?:\.[A-Za-z\-]+)?)\)", subjects.group(1)) if subjects else [cat]
+        yield {
+            "id": m.group(1),
+            "title": detex(" ".join(htmllib.unescape(re.sub(r"<[^>]+>", "", title.group(1) if title else "")).split())),
+            "authors": [detex(" ".join(htmllib.unescape(a).split())) for a in authors],
+            "categories": cats or [cat],
+            "abstract": "",
+        }
+
+
+def new_listing(cat):
+    """新着の一覧（list/<分野>/new）の発表日と、新着・cross-list の論文（replace は除く）を返す。"""
+    import datetime
+    page = get(f"https://arxiv.org/list/{cat}/new?skip=0&show=2000")
+    head = re.search(r"Showing new listings for [A-Za-z]+, (\d{1,2} [A-Za-z]+ \d{4})", page)
+    if not head:
+        return None, []
+    date = datetime.datetime.strptime(head.group(1), "%d %B %Y").date().isoformat()
+    entries = []
+    for sec in re.split(r"<h3>", page)[1:]:
+        if sec.lstrip().startswith(("New submissions", "Cross submissions")):
+            entries += list(list_entries(sec, cat))
+    return date, entries
+
+
 def fetch_week():
     import datetime
-    import html as htmllib
     import time
     have = {f.stem for f in DATA.glob("*.json")}
     seen = already_listed()
@@ -141,22 +177,17 @@ def fetch_week():
             date = datetime.datetime.strptime(head.group(1), "%a, %d %b %Y").date().isoformat()
             if date in have:
                 continue
-            for dt, dd in re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", sec, re.S):
-                m = re.search(r'id="(\d{4}\.\d{4,5})"', dt)
-                if not m or m.group(1) in seen:
-                    continue
-                pid = m.group(1)
-                title = re.search(r"<div class=.list-title[^>]*>.*?</span>(.*?)</div>", dd, re.S)
-                authors = re.findall(r"<a href=[^>]*searchtype=author[^>]*>(.*?)</a>", dd)
-                subjects = re.search(r"<div class=.list-subjects.>(.*?)</div>", dd, re.S)
-                cats = re.findall(r"\(([a-z\-]+(?:\.[A-Za-z\-]+)?)\)", subjects.group(1)) if subjects else [cat]
-                days.setdefault(date, {})[pid] = {
-                    "id": pid,
-                    "title": detex(" ".join(htmllib.unescape(re.sub(r"<[^>]+>", "", title.group(1) if title else "")).split())),
-                    "authors": [detex(" ".join(htmllib.unescape(a).split())) for a in authors],
-                    "categories": cats or [cat],
-                    "abstract": "",
-                }
+            for p in list_entries(sec, cat):
+                if p["id"] not in seen:
+                    days.setdefault(date, {})[p["id"]] = p
+        time.sleep(3)
+        # pastweek は新着の一覧より更新が遅れることがある（2026-12-15 は定期実行が3回とも新しい発表日を見つけられなかった）ので、
+        # 新着の一覧の発表日がまだなければ、そちらからも足す
+        date, entries = new_listing(cat)
+        if date and date not in have:
+            for p in entries:
+                if p["id"] not in seen:
+                    days.setdefault(date, {}).setdefault(p["id"], p)
         time.sleep(3)
     ids = [pid for d in days.values() for pid in d]
     for i in range(0, len(ids), 100):
