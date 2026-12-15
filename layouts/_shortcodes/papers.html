@@ -36,7 +36,7 @@
   {{- $title := partial "math-text.html" (dict "text" $p.title "page" $.Page) }}
   {{- $authors := slice }}
   {{- range $p.authors }}
-    {{- $a := printf `<a href="https://arxiv.org/search/?searchtype=author&amp;query=%s">%s</a>` (urlquery .) (htmlEscape .) }}
+    {{- $a := partial "arxiv-author.html" . }}
     {{- if eq . site.Params.author }}{{ $a = printf `<strong>%s</strong>` $a }}{{ end }}
     {{- $authors = $authors | append $a }}
   {{- end }}

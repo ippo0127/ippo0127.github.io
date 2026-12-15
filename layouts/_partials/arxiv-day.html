@@ -13,7 +13,7 @@
   {{- range $i, $p := .papers -}}
     {{- $authors := slice -}}
     {{- range $p.authors -}}
-      {{- $authors = $authors | append (printf `<a href="https://arxiv.org/search/?searchtype=author&amp;query=%s">%s</a>` (urlquery .) (htmlEscape .)) -}}
+      {{- $authors = $authors | append (partial "arxiv-author.html" .) -}}
     {{- end -}}
     {{- $title := partial "math-text-safe.html" (dict "text" $p.title "page" $.page) -}}
     {{- $items = $items | append (printf `<dt><span class="list-num">[%d]</span> <a href="https://arxiv.org/abs/%s">arXiv:%s</a> [<a href="https://arxiv.org/pdf/%s">pdf</a>]</dt><dd><div class="list-title">%s</div><div class="list-authors">%s</div><div class="list-subjects"><span class="descriptor">Subjects:</span> %s</div></dd>` (add $i 1) $p.id $p.id $p.id $title (delimit $authors ", ") (partial "arxiv-subjects.html" $p.categories)) -}}
