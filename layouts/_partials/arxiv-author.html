@@ -1,6 +1,9 @@
 {{- /*
-  著者名を arXiv の著者検索へのリンクにする（digest と Research の論文一覧で共通）。
-  名前を "..." で囲んで完全一致で探す。囲まないと、名と姓が別々の著者に出てくる論文
-  （"Yuji Tachikawa" なら Yuji Kawai と Kazuki Tachikawa の共著など）まで出てしまう。
+  著者名を arXiv の著者検索へのリンクにする（digest と Research の論文一覧で共通。About のリンクも同じ形）。
+  - 名前を "..." で囲んで完全一致で探す。囲まないと、名と姓が別々の著者に出てくる論文
+    （"Yuji Tachikawa" なら Yuji Kawai と Kazuki Tachikawa の共著など）まで出てしまう。
+  - 物理と数学の分野（cross-list を含む）に絞る。同姓同名の多い名前で、ほかの分野の人が混ざるのを減らす
+    （"Wei Li" は 1,710 本 → 780 本、2026-12-15 時点）。
 */ -}}
-{{- return (printf `<a href="https://arxiv.org/search/?searchtype=author&amp;query=%s">%s</a>` (urlquery (printf `"%s"` .)) (htmlEscape .)) -}}
+{{- $url := printf "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%s&terms-0-field=author&classification-physics=y&classification-physics_archives=all&classification-mathematics=y&classification-include_cross_list=include&abstracts=show&size=50&order=-announced_date_first" (urlquery (printf `"%s"` .)) -}}
+{{- return (printf `<a href="%s">%s</a>` (htmlEscape $url) (htmlEscape .)) -}}
