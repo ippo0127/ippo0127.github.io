@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-15",
+ "papers": [
+  {
+   "id": "2612.19159",
+   "title": "A direct construction of the Kazhdan--Lusztig--Finkelberg equivalence",
+   "authors": [
+    "Sergio Ciamprone",
+    "Marco Valerio Giannone",
+    "Claudia Pinzari"
+   ],
+   "categories": [
+    "math.QA",
+    "math-ph",
+    "math.OA"
+   ]
+  },
+  {
+   "id": "2612.19257",
+   "title": "Modular invariance and Dai-Freed anomalies of Type II asymmetric orbifolds",
+   "authors": [
+    "Michelangelo Tartaglia"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.19269",
+   "title": "Chiral Twist Defects in Quantum Electrodynamics",
+   "authors": [
+    "Siwei Zhong"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "hep-ph"
+   ]
+  },
+  {
+   "id": "2612.19382",
+   "title": "Complete characterization of translation-invariant CSS codes by their fusion theories",
+   "authors": [
+    "Evan Wickenden",
+    "Noah Welikson",
+    "Wilbur Shirley",
+    "Agnès Beaudry",
+    "Michael Hermele"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.20629",
+   "title": "Fusion categories without pivotal structures",
+   "authors": [
+    "Lin Hanlin",
+    "Zheng Hao"
+   ],
+   "categories": [
+    "math.QA",
+    "math.CT"
+   ]
+  },
+  {
+   "id": "2612.20813",
+   "title": "Pivotal and spherical structures on fusion categories",
+   "authors": [
+    "Hanlin Lin",
+    "Yilong Wang",
+    "Hao Zheng"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.20822",
+   "title": "Holographic Construction of Pure and Mixed Non-Invertible Cluster States",
+   "authors": [
+    "Jian-Hao Zhang",
+    "Zhen Bi",
+    "Yizhi You"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.20827",
+   "title": "A graph-relative state-sum TQFT from nonintersecting surfaces",
+   "authors": [
+    "Zixuan Feng",
+    "Zhengwei Liu"
+   ],
+   "categories": [
+    "math.QA",
+    "math-ph",
+    "math.CT",
+    "math.GT",
+    "math.OA"
+   ]
+  },
+  {
+   "id": "2612.20849",
+   "title": "2-group equivariant Alterfold TQFT",
+   "authors": [
+    "Zixuan Feng",
+    "Zhengwei Liu"
+   ],
+   "categories": [
+    "math.QA",
+    "math-ph",
+    "math.CT",
+    "math.GT",
+    "math.OA"
+   ]
+  },
+  {
+   "id": "2612.20911",
+   "title": "Recent advances on integrable models, 2-D CFTs, and non-invertible symmetries",
+   "authors": [
+    "Lea E. Bottini",
+    "Sascha Gehrmann",
+    "Enrico Marchetto",
+    "Alessio Miscioscia",
+    "Davide Polvara",
+    "Alessandro Sfondrini"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.20977",
+   "title": "Robust emergent symmetry at finite energy density in quantum LDPC codes with linear confinement",
+   "authors": [
+    "Andrew Lucas"
+   ],
+   "categories": [
+    "quant-ph",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.21018",
+   "title": "A quasi local preparation circuit of the three fermion Walker Wang state",
+   "authors": [
+    "Peilun Han"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.21074",
+   "title": "Can a Quantum Impurity Lose an Infinite Amount of Entropy upon Cooling?",
+   "authors": [
+    "Yuya Kusuki"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.21266",
+   "title": "Fusion Rules for $\\hat{Z}$-TQFT: Quantum 3j/6j Symbols for Knot Complements and Montesino Knots",
+   "authors": [
+    "Pedro Guicardi",
+    "Weibing Guo",
+    "Minghao Ji"
+   ],
+   "categories": [
+    "math.GT",
+    "hep-th",
+    "math-ph",
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.22400",
+   "title": "Lattice realization of the fermion-rotor model",
+   "authors": [
+    "Lento Nagano",
+    "Atsushi Ueda",
+    "Fumika Suzuki",
+    "Koji Terashi",
+    "Aaron Chou"
+   ],
+   "categories": [
+    "hep-lat",
+    "cond-mat.str-el",
+    "hep-ph",
+    "hep-th",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.22731",
+   "title": "Searching for non-rational Virasoro CFTs with the modular bootstrap",
+   "authors": [
+    "Maddalena Ferragatta",
+    "Francesco Russo",
+    "Balt C. van Rees"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech"
+   ]
+  },
+  {
+   "id": "2612.22757",
+   "title": "Two-interval von Neumann mutual information in the XX chain via Pfaffian resummation",
+   "authors": [
+    "Kenya Tasuki"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "math-ph",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.22796",
+   "title": "On Refined BPS Invariants of 3-Manifolds",
+   "authors": [
+    "Du Pei"
+   ],
+   "categories": [
+    "hep-th",
+    "math.AG",
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.22956",
+   "title": "Spontaneous Symmetry Breaking on Quantum Impurities in Critical Heisenberg Magnets",
+   "authors": [
+    "Meng Cheng",
+    "Jiechao Feng",
+    "Wei Li",
+    "Ian Moult",
+    "Gordon Rogelberg",
+    "Bo Wang",
+    "Taige Wang"
+   ],
+   "categories": [
+    "cond-mat.str-el"
+   ]
+  }
+ ]
+}
