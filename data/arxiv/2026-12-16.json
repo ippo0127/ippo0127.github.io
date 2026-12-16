@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-16",
+ "papers": [
+  {
+   "id": "2612.23125",
+   "title": "Examples of AdS duals to decomposition",
+   "authors": [
+    "E. Sharpe"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.23126",
+   "title": "Carroll anomalies in two dimensions",
+   "authors": [
+    "Daniel Grumiller",
+    "Lucas de Souza",
+    "Dmitri Vassilevich"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.23130",
+   "title": "Lattice Anomalies: Magical and Nonfactorizable",
+   "authors": [
+    "Shunta Takahashi",
+    "Zhi Li",
+    "Beni Yoshida"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.23157",
+   "title": "Cyclotomic integrable boundaries from four-dimensional Chern-Simons theory",
+   "authors": [
+    "Dong Sheng",
+    "Junya Yagi"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "nlin.SI"
+   ]
+  },
+  {
+   "id": "2612.23322",
+   "title": "Anyonic Non-Invertible Subsystem Symmetries and Their Anomalies",
+   "authors": [
+    "Pranay Gorantla",
+    "Po-Shen Hsin"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.23789",
+   "title": "Gaussian Knot States, Cusp Shapes and the Turaev-Viro Volume Conjecture for Twist Knots",
+   "authors": [
+    "Honghuai Fang"
+   ],
+   "categories": [
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.23960",
+   "title": "Foliations, Pinches, and Pencils: The Geometry of Necessary and Unnecessary Critical Points",
+   "authors": [
+    "Basudeb Mondal",
+    "Vijay B. Shenoy"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.mes-hall"
+   ]
+  },
+  {
+   "id": "2612.23968",
+   "title": "The Aganagic-Frenkel-Okounkov Conjecture at Irrational Levels",
+   "authors": [
+    "Tomoyuki Arakawa",
+    "Hao Li"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.24305",
+   "title": "Wakimoto realization and screening operators for affine vertex superalgebras",
+   "authors": [
+    "Naoki Genra",
+    "Takumi Iwane",
+    "Shigenori Nakatsuka"
+   ],
+   "categories": [
+    "math.RT",
+    "hep-th",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.24326",
+   "title": "Scattering off Conformal Wilson Lines in Chern-Simons-Matter Theory",
+   "authors": [
+    "Maya Assa",
+    "Amit Sever"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.24394",
+   "title": "Entanglement entropies for the massless compact scalar field at finite temperature in the presence of boundaries",
+   "authors": [
+    "Benoit Estienne",
+    "Yacine Ikhlef",
+    "Ayla Rossboth"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.stat-mech",
+    "hep-th",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.24615",
+   "title": "Loop model on random planar stuffed quadrangulations",
+   "authors": [
+    "Bertrand Duplantier",
+    "Emmanuel Guitter"
+   ],
+   "categories": [
+    "math-ph",
+    "math.CO",
+    "math.PR"
+   ]
+  },
+  {
+   "id": "2612.25021",
+   "title": "Generalized parafermion and modularity of Nahm sums",
+   "authors": [
+    "Kaiwen Sun",
+    "Haowu Wang"
+   ],
+   "categories": [
+    "math.QA",
+    "hep-th",
+    "math-ph",
+    "math.NT"
+   ]
+  },
+  {
+   "id": "2612.25085",
+   "title": "Let's Twist Again: Arbitrary Cyclic Shifts and Irrational Decay Rates",
+   "authors": [
+    "Olalla A. Castro-Alvaredo"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.25121",
+   "title": "Four-manifolds and 2d CFTs, part I: towards a functorial AGT correspondence",
+   "authors": [
+    "Cyril Closset",
+    "Fabrizio del Monte",
+    "Lorenzo Ruggeri"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  }
+ ]
+}
