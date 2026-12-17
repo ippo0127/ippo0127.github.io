@@ -10,6 +10,7 @@
 #   date:        年月 YYYY-MM（表示は英語ページ "July 2026"、日本語ページ「2026年7月」）
 #   title:       講演タイトル。数式は $...$ で書ける（そのときはタイトル全体を '...' で囲む）
 #   slides / draft / video: 資料・動画のリンク。PDF は static/files/ に置いて /files/<ファイル名> と書く
+#   animated:    アニメーション付きのスライドを1枚ずつ見せるページ（static/slides/<名前>/）。/slides/<名前>/ と書く
 #   in_japanese: true にすると英語ページに "(Japanese)" と表示する
 #   upcoming:    true にするとタイトルの後ろに "(Upcoming)"（日本語ページ:「(予定)」）と表示する。講演が終わったら消す
 
@@ -21,6 +22,8 @@ selected:
     date: 2026-12
     title: "Anyons in the Mirror: Foundations of Topological Quantum Field Theory on Non-orientable Spacetime"
     upcoming: true
+    slides: /files/2026-12-tohoku-slides.pdf
+    animated: /slides/2026-12-tohoku/
 
   - event: Seminar at Shinshu University
     event_ja: 信州大学物質基礎セミナー

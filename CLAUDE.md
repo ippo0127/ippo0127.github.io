@@ -16,6 +16,7 @@
 | 学位論文・Research ページの見出し | `content/research.en.md`, `content/research.ja.md` |
 | 経歴（CV） | `content/cv.en.md`, `content/cv.ja.md` |
 | スライドなどの PDF | `static/files/`（`static/files/a.pdf` → `/files/a.pdf` で公開される） |
+| アニメーション付きスライドのページ | `static/slides/<YYYY-MM-会の短い名前>/`（`index.html`・`deck.pdf`・`deck.json`・動画。表示は共通の `static/slides/viewer.js` と同梱の PDF.js。講演の `animated:` に載せる。作り方は `~/Documents/論文/Möbius fusion algebra/slides/web_viewer/README.md`） |
 | 論文の証明動画（HTML） | `static/movies/`（論文の `animations:` に載せる。元のファイルは `~/Documents/論文/<論文>/movies/site/`） |
 | arXiv digest（平日に毎日、この Mac の定期実行が自動で追加） | `data/arxiv/<発表日>.json`（`scripts/arxiv_digest.py` が作る。選ぶ基準は `docs/automation/arxiv-digest.md`） |
 | 研究会情報・セミナー講演（毎週、この Mac の定期実行が自動で更新） | `data/events.yaml`（書き方と基準は `docs/automation/events.md`） |
@@ -33,7 +34,7 @@
 - 日付は `YYYY-MM`（例: `2026-07`）。表示は英語版が "July 2026"、日本語版が「2026年7月」。
 - arXiv 番号は必ず引用符で囲む（`arxiv: "2601.09067"`）。囲まないと数値として読まれ、ビルドがエラーで止まる。
 - arXiv に出る前の論文は `arxiv` と `journal` を省略して載せる（"(in preparation)" / "(準備中)" と表示される）。番号が付いたら `arxiv` を足す。
-- 資料のリンクは `slides` / `draft` / `poster` / `video`。日本語でした講演は `in_japanese: true`（英語ページにだけ "(Japanese)" と出る）。
+- 資料のリンクは `slides` / `animated` / `draft` / `poster` / `video`（`animated` はスライドにアニメーションがある講演だけ。`slides` の PDF も必ず付ける）。日本語でした講演は `in_japanese: true`（英語ページにだけ "(Japanese)" と出る）。
 - これからする講演は `upcoming: true` を付けて先に載せる（"(Upcoming)" / 「(予定)」と出る）。講演が終わったら `upcoming` を消し、スライドを足す。
 - 使えるキーの一覧は各ファイルの先頭のコメントにある。
 
