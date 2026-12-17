@@ -1,11 +1,10 @@
-// Shows deck.pdf (Beamer, one PDF page per overlay step) one step at a time, with PDF.js.
-// deck.json: frames = [first page, last page] of each slide; anim[page] = videos placed over the still frame (rect in % of the page).
+// Shows deck.pdf one page at a time, with PDF.js: each slide complete, and one page per step where something moves.
+// deck.json: anim[page] = videos placed over the still frame (rect in % of the page).
 const $ = id => document.getElementById(id), stage = $('stage'), msg = $('msg');
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let pdfjs, pdf, deck, cur = 0, jumps = 0, canvases = new Map(), turn = 0;
 
 const clamp = p => Math.min(Math.max(p, 1), deck.pages);
-const frameOf = p => deck.frames.findIndex(f => p <= f[1]);
 const fromHash = () => clamp(parseInt((location.hash.match(/^#p=(\d+)$/) || [])[1] || '1', 10));
 
 async function canvasOf(p) {
@@ -57,13 +56,13 @@ async function linksOf(p) {
 async function show(p) {
   cur = p; const t = ++turn;
   $('count').textContent = `${p} / ${deck.pages}`;
-  $('prev').disabled = $('first').disabled = p === 1; $('next').disabled = p === deck.pages; $('skip').disabled = frameOf(p) === deck.frames.length - 1;
+  $('prev').disabled = p === 1; $('next').disabled = p === deck.pages;
   try {
     const [c, links] = await Promise.all([canvasOf(p), linksOf(p)]);
     if (t !== turn) return;
     stage.replaceChildren(c, ...videosOf(p), ...links);
     if (!calm) for (const v of stage.querySelectorAll('video')) v.play().catch(e => { if (e.name === 'NotAllowedError') v.controls = true; });  // e.g. low power mode
-    stage.setAttribute('aria-label', `Slide page ${p} of ${deck.pages}`);
+    stage.setAttribute('aria-label', `Slide ${p} of ${deck.pages}`);
     if (p < deck.pages) { canvasOf(p + 1); for (const a of deck.anim[p + 1] || []) fetch(a.src).catch(() => {}); }
   } catch (e) { if (t === turn) fail(e); }
 }
@@ -72,10 +71,6 @@ function jump(p) { p = clamp(p); if (p === cur) return; jumps++; history.pushSta
 function back() { if (jumps > 0) history.back(); }
 addEventListener('popstate', e => { jumps = e.state?.jumps || 0; if (deck) show(fromHash()); });
 const next = () => step(cur + 1), prev = () => step(cur - 1);
-const skip = d => {                                             // next slide / start of this slide, then the previous slide
-  const i = frameOf(cur), f = deck.frames;
-  step(d > 0 ? (f[i + 1] || [cur])[0] : cur > f[i][0] ? f[i][0] : (f[i - 1] || f[0])[0]);
-};
 function full() {
   const v = $('view'), on = document.fullscreenElement || document.webkitFullscreenElement;
   if (on) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
@@ -86,12 +81,12 @@ function fail(e) {
   msg.innerHTML = 'The slides could not be loaded.<br><a href="' + document.body.dataset.pdf + '">Open the PDF</a>';
   stage.replaceChildren(msg);
 }
-$('next').onclick = next; $('prev').onclick = prev; $('skip').onclick = () => skip(1); $('first').onclick = () => skip(-1); $('full').onclick = full;
+$('next').onclick = next; $('prev').onclick = prev; $('full').onclick = full;
 if (!($('view').requestFullscreen || $('view').webkitRequestFullscreen)) $('full').hidden = true;
 addEventListener('keydown', e => {
   if (!deck || e.metaKey || e.ctrlKey || e.altKey) return;
   if (e.key === ' ' && e.target.closest('button, a, video')) return;
-  const k = { ArrowRight: next, PageDown: next, ' ': e.shiftKey ? prev : next, ArrowLeft: prev, PageUp: prev, ArrowDown: () => skip(1), ArrowUp: () => skip(-1),
+  const k = { ArrowRight: next, PageDown: next, ' ': e.shiftKey ? prev : next, ArrowLeft: prev, PageUp: prev, ArrowDown: next, ArrowUp: prev,
     Home: () => jump(1), End: () => jump(deck.pages), f: full, Backspace: back }[e.key];
   if (k) { e.preventDefault(); k(); }
 });
@@ -102,7 +97,7 @@ stage.addEventListener('touchend', e => {
   const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
   if (Math.abs(dx) > 40 && Math.abs(dx) > 1.5 * Math.abs(dy)) { swiped = true; dx < 0 ? next() : prev(); }
 });
-stage.addEventListener('click', e => {                          // left quarter: back one step; elsewhere: forward
+stage.addEventListener('click', e => {                          // left quarter: back; elsewhere: forward
   if (swiped) { swiped = false; return; }
   if (!deck || e.target.closest('video[controls]')) return;
   const r = stage.getBoundingClientRect(); (e.clientX - r.left) < r.width / 4 ? prev() : next();
