@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-17",
+ "papers": [
+  {
+   "id": "2612.25289",
+   "title": "Intrinsic fractional Josephson effect",
+   "authors": [
+    "Taige Wang",
+    "Da-Chuan Lu",
+    "Ashvin Vishwanath"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.mes-hall"
+   ]
+  },
+  {
+   "id": "2612.25290",
+   "title": "Refined Vafa-Witten invariants from the $U$-plane",
+   "authors": [
+    "Elias Furrer",
+    "Osama Khlaif"
+   ],
+   "categories": [
+    "hep-th",
+    "math.AG"
+   ]
+  },
+  {
+   "id": "2612.25292",
+   "title": "Gauge Theory in The Space of Theories",
+   "authors": [
+    "Andrea Antinucci",
+    "Devon Stockall",
+    "Matthew Yu"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.25672",
+   "title": "On the GPPV Invariants for Seifert Manifolds Associated with the Arnold 14 Unimodal Singularities",
+   "authors": [
+    "Yue Di",
+    "Shanzhong Sun"
+   ],
+   "categories": [
+    "math-ph",
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.25915",
+   "title": "Twisted Verlinde Formulae for $C_p\\times C_p$ Orbifolds of Vertex Operator Algebras",
+   "authors": [
+    "Wenbin Jiang",
+    "Jiancai Sun"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.25998",
+   "title": "Quantum Symmetries Associated to Two Intermediate Subfactors",
+   "authors": [
+    "Dietmar Bisch",
+    "Junhwi Lim"
+   ],
+   "categories": [
+    "math.OA",
+    "math.CT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.26109",
+   "title": "A Hierarchy of Fusion Categories by Pivotal Height",
+   "authors": [
+    "Ce Shen"
+   ],
+   "categories": [
+    "hep-th",
+    "math.CT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.26716",
+   "title": "Metrological Characterization of Strong-to-Weak Spontaneous Symmetry Breaking",
+   "authors": [
+    "Chang Liu",
+    "Wen Wei Ho"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.26911",
+   "title": "Notes on the BV-pushforward of qeGR",
+   "authors": [
+    "Alberto S. Cattaneo",
+    "Leon Menger"
+   ],
+   "categories": [
+    "math-ph",
+    "gr-qc",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.27018",
+   "title": "Maulik--Okounkov $R$-Matrices from M5-M5 Scattering",
+   "authors": [
+    "Jiakang Bao",
+    "Dongao Zhou"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.27069",
+   "title": "Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology",
+   "authors": [
+    "Daan W. Janssen",
+    "Filippo Nava",
+    "Kasia Rejzner"
+   ],
+   "categories": [
+    "math-ph",
+    "hep-th"
+   ]
+  }
+ ]
+}
