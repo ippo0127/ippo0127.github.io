@@ -110,11 +110,15 @@ stage.addEventListener('click', e => {                          // left quarter:
 let rt; new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(async () => {   // redraw sharply; the videos keep playing
   if (!cur) return; const t = turn, c = await canvasOf(cur); if (t === turn) stage.querySelector('canvas')?.replaceWith(c); }, 150); }).observe(stage);
 
+const get = async (u, as) => { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r[as](); };
 try {
+  const worker = new URL('./pdfjs/pdf.worker.mjs', import.meta.url).href;
+  const files = [get('deck.json', 'json'), get('deck.pdf', 'arrayBuffer')];   // everything in parallel
+  files.forEach(f => f.catch(() => {})); fetch(worker).catch(() => {});       // (the worker: into the browser cache)
   pdfjs = await import('./pdfjs/pdf.mjs');
-  pdfjs.GlobalWorkerOptions.workerSrc = new URL('./pdfjs/pdf.worker.mjs', import.meta.url).href;
-  [deck, pdf] = await Promise.all([fetch('deck.json').then(r => { if (!r.ok) throw new Error('deck.json ' + r.status); return r.json(); }),
-    pdfjs.getDocument({ url: 'deck.pdf' }).promise]);
+  pdfjs.GlobalWorkerOptions.workerSrc = worker;
+  deck = await files[0];
+  pdf = await pdfjs.getDocument({ data: await files[1] }).promise;
   jumps = history.state?.jumps || 0;
   await show(fromHash());
 } catch (e) { fail(e); }
