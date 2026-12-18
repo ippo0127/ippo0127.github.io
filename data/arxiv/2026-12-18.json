@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-18",
+ "papers": [
+  {
+   "id": "2612.27259",
+   "title": "Elliptic loci and global variants of Seiberg-Witten theories at higher-ranks",
+   "authors": [
+    "Baptiste Filoche",
+    "Kimyeong Lee",
+    "Marwan Najjar",
+    "Xiaoyue Sun"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.27344",
+   "title": "Three faces of symmetry",
+   "authors": [
+    "Javier M. magan"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.27382",
+   "title": "Absence of Fermionic Strong-to-Weak Symmetry Breaking under Finite Dephasing",
+   "authors": [
+    "Zhou-Quan Wan",
+    "Shao-Kai Jian"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.27615",
+   "title": "Invariants of flat 2-bundles over 4-manifolds from Involutory Hopf crossed-module (co)algebras",
+   "authors": [
+    "Nicolas Bridges"
+   ],
+   "categories": [
+    "math.AT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.27814",
+   "title": "Uniqueness of the Moonshine Vertex Operator Algebra",
+   "authors": [
+    "Chongying Dong",
+    "Ziyang Jiang",
+    "Naihuan Jing",
+    "Li Ren"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.27921",
+   "title": "Chiral three-state Potts topological order in a honeycomb qutrit model",
+   "authors": [
+    "Kazem Bitaghsir Fadafan",
+    "Wei Cui",
+    "Babak Haghighat",
+    "Shailesh Lal"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.28058",
+   "title": "4D Topological Quantum Field Theory, part IV: (Twice) Extended Theories",
+   "authors": [
+    "Lily Reisch"
+   ],
+   "categories": [
+    "math-ph",
+    "hep-th",
+    "math.CT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.28263",
+   "title": "Global Structures in Spontaneously Broken Gauge Theories",
+   "authors": [
+    "Youngho Go",
+    "Sungwoo Hong",
+    "Sung Mook Lee",
+    "Lian-Tao Wang"
+   ],
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ]
+  },
+  {
+   "id": "2612.29119",
+   "title": "Screening Integrals and the Irregular BPZ-KZ Correspondence in Type $A_{n-1}$",
+   "authors": [
+    "George Y. Liu"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.29136",
+   "title": "Chern--Simons origin of Sen's action and its non-Abelian generalisation",
+   "authors": [
+    "Klaus Bering",
+    "Subhroneel Chakrabarti",
+    "Ondřej Hulík"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.29331",
+   "title": "Classification of quantum codes from symmetry and duality",
+   "authors": [
+    "Alexander Essery",
+    "Nikolas P. Breuckmann"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "math-ph",
+    "math.AT"
+   ]
+  },
+  {
+   "id": "2612.29417",
+   "title": "Continuous non-invertible symmetries in the Potts model",
+   "authors": [
+    "Arkya Chatterjee",
+    "Nathanan Tantivasadakarn"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.stat-mech",
+    "hep-th",
+    "math.QA",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.29440",
+   "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
+   "authors": [
+    "Da-Chuan Lu"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  }
+ ]
+}
