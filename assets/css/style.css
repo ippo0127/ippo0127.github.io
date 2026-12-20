@@ -4,7 +4,8 @@
      （以前は論文と同じ Latin Modern Roman。下の --font / --display を戻せば元に戻る）
    - トップページの名前: ポスターの見出し部分のように、太い黒罫線の間に中央揃え
    - ページの見出し: スライドのフレームタイトル風のグレーの帯
-   - セクション: ポスターのブロック風（黒い見出し帯＋黒枠）
+   - セクション: ポスターのブロックの黒い見出し帯。本文は枠で囲まず、帯と同じ幅いっぱいに置く
+     （以前は黒枠でも囲んでいた。.block に border: 1.5px solid var(--ink) を、.block-body の左右の余白に var(--pad) を戻せば元に戻る）
    - 強調・コメント: スライドのブロック風の薄いグレーの箱
    - 箇条書き: Beamer の丸い点
    ========================================================================== */
@@ -174,10 +175,9 @@ a:hover { color: var(--emph); }
   line-height: 1.25;
 }
 
-/* セクション: ポスターのブロック（page.html が h2 ごとに .block で囲む） */
+/* セクション: ポスターのブロックの黒い見出し帯（page.html が h2 ごとに .block で囲む）。枠は付けず、本文は帯と同じ幅いっぱい */
 .block {
   margin: 0 0 1.6rem;
-  border: 1.5px solid var(--ink);
 }
 .block > h2 {
   margin: 0;
@@ -188,14 +188,14 @@ a:hover { color: var(--emph); }
   font-weight: 700;
   line-height: 1.35;
 }
-.block-body { padding: .6rem var(--pad) .8rem; }
+.block-body { padding: .6rem 0 .8rem; }
 .block-body > :first-child { margin-top: .2rem; }
 .block-body > :last-child { margin-bottom: .1rem; }
 
-/* ブロックの中の小見出し: スライドのブロックタイトル風のグレーの帯（ブロックの幅いっぱい） */
+/* ブロックの中の小見出し: スライドのブロックタイトル風のグレーの帯（黒い帯と同じ幅いっぱい） */
 .block h3 {
-  margin: 1.2rem calc(-1 * var(--pad)) .5rem;
-  padding: .2rem var(--pad);
+  margin: 1.2rem 0 .5rem;
+  padding: .2rem .85rem;
   background: var(--shade);
   color: var(--ink);
   font-size: 1.15rem;
