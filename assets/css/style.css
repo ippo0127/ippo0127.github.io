@@ -277,11 +277,10 @@ a:hover { color: var(--emph); }
 .comment-toggle[aria-expanded="true"]::before { content: "▾"; }
 
 .paper-panel {   /* スライドの「Fact」の箱と同じ薄いグレー */
-  max-width: 42em;    /* 長い文章なので、1行を日本語で40字前後・英語で80字前後に収める（論文の一覧は横に広いまま） */
   margin: .5rem 0 .3rem;
   padding: .5rem .9rem;
   background: var(--shade);
-  line-height: 1.65;  /* 一覧の詰めた行間（1.35）を受け継がず、本文と同じ行間にする */
+  line-height: 1.65;  /* 一覧の詰めた行間（1.35）を受け継がず、本文と同じ行間にする。幅は一覧と同じく横いっぱい（1行を短く絞るのは試してやめた） */
 }
 :lang(ja) .paper-panel { line-height: 1.75; }   /* 日本語は字が詰まって見えるので少し広げる */
 .paper-panel p { margin: .35rem 0; }
