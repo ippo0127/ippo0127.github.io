@@ -1,7 +1,8 @@
 {{- /*
   arXiv digest: data/arxiv/<発表日>.json を新しい日から順に表示する。データは scripts/arxiv_digest.py が作る。
     {{< arxiv-digest >}}
-      arXiv のページ用。直近 4 週間の分を 1 日ずつ折りたたみ（<details>）で並べ、最新の日だけ開いておく。
+      arXiv のページ用。直近 1 週間（ビルドした日とその前の 6 日。ふつうは平日 5 日分）を 1 日ずつ折りたたみ（<details>）で並べ、最新の日だけ開いておく。
+      期間はビルドした時点で決まる。その間に 1 日もなければ（長く更新が止まったときなど）、ページが空にならないよう最新の 1 日分を出す。
       見出しに <h2> を使わないので、layouts/page.html のブロックには囲まれず、ここで .block の見た目を付ける。
     {{< arxiv-digest days=1 label="New on arXiv" more="/arxiv/" >}}
       Digest のページ用。最新の 1 日分を <h2> の見出し付きで出し（page.html がブロックで囲む）、arXiv のページへのリンクを付ける。
@@ -15,10 +16,10 @@
 {{- $more := .Get "more" -}}
 {{- $collapsible := not (.Get "days") -}}
 {{- if $collapsible -}}
-  {{- $since := (now.AddDate 0 0 -28).Format "2006-01-02" -}}
+  {{- $since := (now.AddDate 0 0 -6).Format "2006-01-02" -}}
   {{- $recent := slice -}}
   {{- range $keys }}{{ if ge . $since }}{{ $recent = $recent | append . }}{{ end }}{{ end -}}
-  {{- $keys = $recent -}}
+  {{- $keys = cond (gt (len $recent) 0) $recent (first 1 $keys) -}}
 {{- else -}}
   {{- $keys = first (int (.Get "days")) $keys -}}
 {{- end -}}
