@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-21",
+ "papers": [
+  {
+   "id": "2612.29500",
+   "title": "Mixed-state quantum topological order without topological entanglement",
+   "authors": [
+    "Mircea Bejan",
+    "Curt von Keyserlingk"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.29506",
+   "title": "Codimension-one defects from Abelian condensation in 3+1D $\\mathbb Z_2$ gauge theory",
+   "authors": [
+    "Dan Sehayek",
+    "Yabo Li",
+    "Nathanan Tantivasadakarn"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.29534",
+   "title": "Exact Constraints on Frustrated Quantum Magnets from Reflection Positivity",
+   "authors": [
+    "Yunchao Zhang",
+    "Nisarga Paul"
+   ],
+   "categories": [
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.29688",
+   "title": "Double scaling limit of Liouville CFT to Virasoro orbital measure",
+   "authors": [
+    "Yang Xiao"
+   ],
+   "categories": [
+    "math.PR",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.30294",
+   "title": "Restriction functors and abelian envelopes for cobordism categories",
+   "authors": [
+    "Johannes Flake",
+    "Robert Laugwitz",
+    "Sebastian Posur"
+   ],
+   "categories": [
+    "math.CT",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.30309",
+   "title": "Rationality and higher Zhu algebras of $L(\\frac{1}{2},0)$ in characteristic $7$",
+   "authors": [
+    "Haihua Huang"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.30590",
+   "title": "Lattice flux attachment as a framing problem",
+   "authors": [
+    "Jian Wang"
+   ],
+   "categories": [
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.31217",
+   "title": "Higher-form dualities for 2+1-dimensional stochastic fluids",
+   "authors": [
+    "Avik Banerjee",
+    "Emanuele Falchi",
+    "Francisco Peña-Benítez",
+    "Piotr Surówka"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.31353",
+   "title": "The generalized Landau paradigm for quasi-local algebras",
+   "authors": [
+    "Corey Jones"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.str-el",
+    "hep-th",
+    "math.OA",
+    "math.QA"
+   ]
+  }
+ ]
+}
