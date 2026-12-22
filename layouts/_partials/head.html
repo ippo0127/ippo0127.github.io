@@ -25,6 +25,7 @@
 {{- /* 数式のあるページだけ KaTeX の CSS を読み込む（static/katex/ に同梱）。
        バージョンは Hugo 内蔵の KaTeX に揃える（Hugo v0.168 → KaTeX 0.18.4） */}}
 {{- $noop := .WordCount }}
+{{- if .IsHome }}{{ $noop = partial "recent.html" . }}{{ end }}  {{- /* トップページの Recent のタイトルに数式があるかも、ここで先に調べる */}}
 {{- if .Store.Get "hasMath" }}
 <link rel="stylesheet" href="{{ "katex/katex.min.css" | relURL }}?v=0.18.4">
 {{- end }}

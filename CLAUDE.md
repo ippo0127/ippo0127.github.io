@@ -40,7 +40,7 @@
 
 ## 書式のルール（サイト全体で揃える）
 
-- 講演・ポスター・受賞の1行は、英語版は「会の名前, 場所, 年月, “タイトル” (資料)」、日本語版は「会の名前，場所，年月，“タイトル” (資料)」の形にテンプレートが組み立てる。data には各項目の中身だけを書く。
+- 講演・ポスターの1件は2行で，1行目が太字のタイトル，2行目が英語版は「会の名前, 場所, 年月 (資料)」、日本語版は「会の名前，場所，年月 (資料)」。受賞は1行目が賞の名前で，タイトルは2行目の年月の後ろに “…” で付く。どれもテンプレート（`layouts/_partials/event-item.html`）が組み立てるので、data には各項目の中身だけを書く。
 - 場所は国内なら都道府県名（`Kyoto`, `Miyagi`）、海外なら都市名（`Oxford`）だけ。オンラインは `Online`。日本語版では `data/places.yaml` の日本語名（京都，宮城，オンラインなど）で表示するので、新しい場所を使ったらそこにも足す（足し忘れるとビルド時に警告が出て、日本語版にも英語のまま表示される）。
 - タイトルは sentence case（文頭と固有名詞だけ大文字）。論文タイトルは arXiv の表記どおりにする。
 - 次元は `(2+1)D`。2人の名前が並ぶ用語は en dash でつなぐ（`Chern–Simons`, `Reshetikhin–Turaev`）。日本語の題の副題は `〜` で囲む。
@@ -77,9 +77,9 @@
 - arXiv のタイトルの数式は `layouts/_partials/math-text-safe.html` で変換する（KaTeX が読めないときはビルドを止めずに元の文字列を出す）。研究会の日程の表示は `layouts/_partials/date-range.html`。
 
 - Hugo v0.168。新しいテンプレート構成（`layouts/baseof.html`, `home.html`, `page.html`, `_partials/`, `_shortcodes/`）で、外部テーマは使っていない。
-- Research ページのリストは shortcode（`{{< papers >}}`, `{{< talks selected >}}`, `{{< posters >}}`, `{{< awards >}}`）が `data/` から作る。1行の表示形式は `layouts/_partials/event-item.html` と `layouts/_shortcodes/papers.html` で決まる。
+- Research ページのリストは shortcode（`{{< papers >}}`, `{{< talks selected >}}`, `{{< posters >}}`, `{{< awards >}}`）が `data/` から作る。1件の表示形式は `layouts/_partials/event-item.html` と `layouts/_shortcodes/papers.html` で決まる。ページ先頭の目次（Papers / Thesis / Talks / Posters / Awards）は `content/research.*.md` の front matter の `jump:`（見出しの名前を変えたら `id` も直す。無い見出しを書くとビルド時に警告が出る）。
 - ラベルの訳（Slides / スライド など）は `i18n/en.yaml`, `i18n/ja.yaml`。
-- デザインは本人の Beamer スライドと LaTeX ポスターに合わせたモノクロ基調（`assets/css/style.css` の先頭に説明あり）。ページの見出しはスライドのフレームタイトル風のグレーの帯。本文の `##` 見出しごとに、`layouts/page.html` がポスターのブロックの黒い見出し帯を付ける（本文は枠で囲まず、帯と同じ幅いっぱいに置く。2026-12 に黒枠をやめた）。トップページは、ポスターの見出し部分のように名前と所属をヘッダーの太い罫線の間に置く（`layouts/_partials/header.html`）。
+- デザインは本人の Beamer スライドと LaTeX ポスターに合わせたモノクロ基調（`assets/css/style.css` の先頭に説明あり）。ページの見出しはスライドのフレームタイトル風のグレーの帯。本文の `##` 見出しごとに、`layouts/page.html` がポスターのブロックの黒い見出し帯を付ける（本文は枠で囲まず、帯と同じ幅いっぱいに置く。2026-12 に黒枠をやめた）。トップページは、ポスターの見出し部分のように名前と所属をヘッダーの太い罫線の間に置く（`layouts/_partials/header.html`）。その下の「Recent」（日本語版は「最近の研究」）は，`data/papers.yaml` の先頭の2本と `data/talks.yaml` の `selected` の先頭の1件を自動で出す（`layouts/_partials/recent.html`）。
 - 文字の大きさは画面の幅で3段階（スマホ 15px／タブレット 16px／PC 20px）。`assets/css/style.css` の先頭近くの `@media` で `html` の `font-size` を変えると全体が一緒に変わる。スマホでは余白（`--gutter`, `--pad`）も詰めている。
 - フォントは arXiv の一覧と同じ Lucida Grande（Mac に入っている。無い環境では Helvetica / Arial）。日本語はゴシック体（ヒラギノ角ゴなど）。どれも端末にある書体で、外部のフォントサービスは使っていない。数式は KaTeX（Computer Modern）。以前は論文と同じ Latin Modern Roman（`static/fonts/` に同梱したまま）で、`assets/css/style.css` の `--font` / `--display` をコメントにある値に戻し、`body` の `font-size` を 1.125rem、スマホの `html` の `font-size` を 87.5%、`.katex` を 1em に戻せば元に戻る。
 - Research の論文一覧は arXiv digest と同じ arXiv の新着一覧の形（`layouts/_shortcodes/papers.html`。番号は上から [1], [2], ...。先頭に arXiv の "Total of … entries" のように本数と内訳（published・preprint・in preparation。日本語版でも英語）を出す）。Animations・Journal-ref・Subjects（`categories`、digest と共通の `layouts/_partials/arxiv-subjects.html`）などの arXiv の欄は日本語版でも英語で出し、Afterword（日本語版は「後記」）と解説動画は枠のボタンで並べ、どちらも押すと下に灰色の箱が開く。Afterword は Markdown として描画する（`.RenderString`）。開閉は `assets/js/comments.js` で、Research ページにだけ読み込む。JavaScript が使えない環境では、Afterword は開いたまま表示される。特定の論文の Afterword を開いた状態で見せるリンクは `/research/#arxiv-<arXiv番号>`（日本語版は `/ja/research/#arxiv-<arXiv番号>`）。

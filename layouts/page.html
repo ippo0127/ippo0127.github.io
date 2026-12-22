@@ -12,6 +12,15 @@
 {{- else }}
 <h1 class="frametitle">{{ .Title }}</h1>
 {{- end }}
+{{- /* jump: ページ内の見出しへのリンク（Research） */}}
+{{- with .Params.jump }}
+<nav class="jump" aria-label="{{ $.Title }}">
+  {{- range . }}
+  {{- if not ($.Fragments.Identifiers.Contains .id) }}{{ warnf "%s: jump: there is no heading with id %q" $.File.Path .id }}{{ end }}
+  <a href="#{{ .id }}">{{ .label }}</a>
+  {{- end }}
+</nav>
+{{- end }}
 <article class="content{{ with .File }} page-{{ .TranslationBaseName }}{{ end }}">
   {{- /* 本文の ## 見出しごとに、ポスターのブロック（.block）で囲む */}}
   {{- $parts := split (string .Content) "<h2" }}

@@ -155,6 +155,12 @@ a:hover { color: var(--emph); }
   margin-left: .5rem;
   border-color: var(--ink);
 }
+/* 幅の狭いスマホ: 言語のボタンだけが次の行に落ちないよう、間隔を詰めてメニューを1段に収める（ボタンは右端） */
+@media (max-width: 480px) {
+  .site-nav { width: 100%; gap: 0; }
+  .site-nav a { padding: .15rem .45rem; }
+  .site-nav a.lang { margin-left: auto; }
+}
 
 /* ---------- Main ---------- */
 
@@ -241,6 +247,20 @@ a:hover { color: var(--emph); }
   font-size: .9em;
 }
 
+/* 講演・ポスター・受賞とトップページの Recent: 論文一覧と同じく、1行目に太字のタイトル、2行目に会の名前などを少し小さく */
+.items > li { margin: .75rem 0; line-height: 1.4; }   /* 点の高さをタイトルの1行目に合わせる */
+.item-title { display: block; font-weight: 700; line-height: 1.4; }
+.item-meta { display: block; margin-top: .1rem; font-size: .9em; line-height: 1.5; }
+
+/* ページ内の見出しへのリンク（Research の先頭） */
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem 1.2rem;
+  margin: -.6rem 0 1.2rem;
+}
+.jump a { padding: .15rem 0; }
+
 /* 年月や「(スライド)」などを途中で改行しない */
 .nowrap { white-space: nowrap; }
 
@@ -319,6 +339,7 @@ a:hover { color: var(--emph); }
   grid-template-columns: minmax(0, 1fr) 14rem;
   align-items: stretch;
 }
+.profile { margin-bottom: 1.6rem; }
 .profile .block { margin: 0; }
 .profile .block-body p { margin: .4rem 0; }
 .profile-photo {
