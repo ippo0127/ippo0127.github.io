@@ -1,0 +1,16 @@
+{{- /* 学位論文の一覧（data/theses.yaml）。講演と同じく、1行目に題名、2行目に種類・大学・掲載先・資料 */ -}}
+{{- $lang := .Page.Language.Lang -}}
+{{- $sep := cond (eq $lang "ja") "，" ", " -}}
+<ul class="items theses">
+{{- range hugo.Data.theses }}
+  {{- $t := . }}
+  {{- $journal := partial "field.html" (dict "item" $t "key" "journal" "lang" $lang) }}
+  <li><span class="item-title">{{ partial "math-text.html" (dict "text" (partial "field.html" (dict "item" $t "key" "title" "lang" $lang)) "page" $.Page) }}</span>
+    <span class="item-meta">
+    {{- partial "field.html" (dict "item" $t "key" "kind" "lang" $lang) }}{{ $sep }}{{ partial "field.html" (dict "item" $t "key" "university" "lang" $lang) }}
+    {{- with $journal }}{{ $sep }}{{ with $t.url }}<a href="{{ . }}">{{ $journal }}</a>{{ else }}{{ $journal }}{{ end }}{{ end }}
+    {{- with $t.slides }} <span class="nowrap">(<a href="{{ . }}">{{ T "slides" }}</a>)</span>{{ end }}
+    {{- if and $t.in_japanese (ne $lang "ja") }} {{ T "in_japanese" }}{{ end -}}
+    </span></li>
+{{- end }}
+</ul>

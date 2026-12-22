@@ -1,9 +1,7 @@
-{{- /* Award list from data/awards.yaml。1行目に賞の名前、2行目に会・場所・年月・タイトル */ -}}
+{{- /* Award list from data/awards.yaml。1行目に賞の名前、2行目に会・場所・年月・タイトル・受賞者のページ */ -}}
 {{- $lang := .Page.Language.Lang -}}
 <ul class="items awards">
 {{- range hugo.Data.awards }}
-  {{- $heading := partial "field.html" (dict "item" . "key" "award" "lang" $lang) }}
-  {{- with .award_url }}{{ $heading = printf `<a href="%s">%s</a>` . (htmlEscape $heading) | safeHTML }}{{ end }}
-  <li>{{ partial "event-item.html" (dict "item" . "lang" $lang "page" $.Page "heading" $heading) }}</li>
+  <li>{{ partial "event-item.html" (dict "item" . "lang" $lang "page" $.Page "heading" (partial "field.html" (dict "item" . "key" "award" "lang" $lang))) }}</li>
 {{- end }}
 </ul>

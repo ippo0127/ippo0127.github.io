@@ -1,0 +1,21 @@
+# 学位論文リスト。Research ページの「論文」の中の「学位論文」に、上から順に表示される。新しいものは先頭に追加する。
+# 1行目に題名（太字）、2行目に "種類, 大学, 掲載先 (スライド) (Japanese)" と出る。
+#   title / title_ja:            題名（英語ページ用 / 日本語ページ用）
+#   kind / kind_ja:              種類（Master's thesis / 修士論文）
+#   university / university_ja:  大学
+#   journal / journal_ja:        掲載先
+#   url:                         掲載先のページ
+#   slides:                      スライドの PDF（static/files/ に置いて /files/<ファイル名>）
+#   in_japanese:                 true にすると英語ページに "(Japanese)" と表示する
+
+- title: Topological Quantum Field Theory with Time-Reversal Symmetry
+  title_ja: 時間反転対称な位相的場の理論
+  kind: Master’s thesis
+  kind_ja: 修士論文
+  university: The University of Tokyo
+  university_ja: 東京大学
+  journal: Soryushiron Kenkyu 46-3 (2026)
+  journal_ja: 素粒子論研究 46-3 (2026)
+  url: https://www2.yukawa.kyoto-u.ac.jp/~soken.editorial/sokendenshi/vol46/sokendenshi_2026_46_3.html
+  slides: /files/master-thesis-slides.pdf
+  in_japanese: true

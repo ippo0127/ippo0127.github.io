@@ -39,7 +39,7 @@
 {{- with $item.date }}{{ $sep }}<span class="nowrap">{{ partial "month.html" (dict "date" . "lang" $lang) }}</span>{{ end -}}
 {{- if and $heading $title }}{{ $sep }}“{{ $title }}”{{ end -}}
 {{- if $item.upcoming }} {{ T "upcoming" }}{{ end -}}
-{{- range $key := slice "slides" "animated" "draft" "poster" "video" -}}
+{{- range $key := slice "slides" "animated" "draft" "poster" "video" "award_url" -}}
   {{- with index $item $key }} <span class="nowrap">(<a href="{{ . }}">{{ T $key }}</a>)</span>{{ end -}}
 {{- end -}}
 {{- if and $item.in_japanese (ne $lang "ja") }} {{ T "in_japanese" }}{{ end -}}

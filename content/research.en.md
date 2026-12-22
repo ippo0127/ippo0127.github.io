@@ -18,9 +18,9 @@ jump:
 
 {{< papers >}}
 
-## Thesis
+### Thesis
 
-- Master's thesis: [Topological Quantum Field Theory with Time-Reversal Symmetry](https://www2.yukawa.kyoto-u.ac.jp/~soken.editorial/sokendenshi/vol46/sokendenshi_2026_46_3.html) ([Slides](/files/master-thesis-slides.pdf)) (Japanese)
+{{< theses >}}
 
 ## Presentations
 
@@ -36,6 +36,6 @@ jump:
 
 {{< posters >}}
 
-## Awards
+### Awards
 
 {{< awards >}}

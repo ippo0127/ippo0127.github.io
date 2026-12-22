@@ -1,7 +1,7 @@
 # 受賞リスト。上から順に表示されるので、新しいものは先頭に追加する。
 #   award:     賞の名前（英語ページ用）
 #   award_ja:  日本語ページ用の賞の名前（英語と同じなら省略）
-#   award_url: 賞のページ
+#   award_url: 受賞者のページ。2行目の最後に "(Winners)"（日本語ページ:「(受賞者一覧)」）と出る
 # 残りのキーは data/talks.yaml と同じ（event, event_ja, event_url, place, date, title）。
 
 - award: Outstanding Performance Award

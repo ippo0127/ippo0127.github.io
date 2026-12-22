@@ -18,9 +18,9 @@ jump:
 
 {{< papers >}}
 
-## 学位論文
+### 学位論文
 
-- 修士論文：[時間反転対称な位相的場の理論](https://www2.yukawa.kyoto-u.ac.jp/~soken.editorial/sokendenshi/vol46/sokendenshi_2026_46_3.html) ([スライド](/files/master-thesis-slides.pdf))
+{{< theses >}}
 
 ## 発表実績
 
@@ -36,6 +36,6 @@ jump:
 
 {{< posters >}}
 
-## 受賞
+### 受賞
 
 {{< awards >}}
