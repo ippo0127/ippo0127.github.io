@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-22",
+ "papers": [
+  {
+   "id": "2612.31477",
+   "title": "On the classification of defects",
+   "authors": [
+    "Du Pei",
+    "Pavel Putrov"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "math-ph",
+    "math.AT"
+   ]
+  },
+  {
+   "id": "2612.32298",
+   "title": "Infrared fixed points of defect flows from fusion relations",
+   "authors": [
+    "Federico Ambrosino",
+    "Anatoly Konechny",
+    "Ingo Runkel",
+    "Gérard M. T. Watts"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.32617",
+   "title": "Higher-Spin Extensions of Higher-Form Symmetries: A Brane Perspective",
+   "authors": [
+    "Tung Tran"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.32618",
+   "title": "Deligne's product of pre-rigid multiring categories",
+   "authors": [
+    "Zhenbang Zuo"
+   ],
+   "categories": [
+    "math.CT"
+   ]
+  },
+  {
+   "id": "2612.32868",
+   "title": "Effective Field Theories of Topological Order and Fracton Order in Higher Dimensions",
+   "authors": [
+    "Peng Ye"
+   ],
+   "categories": [
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.33254",
+   "title": "Rational vertex operator algebras with $C_1$-cofinite modules",
+   "authors": [
+    "Jianqi Liu"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.33354",
+   "title": "Lattice anomaly in free fermions",
+   "authors": [
+    "Ken Shiozaki"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.mes-hall",
+    "hep-th",
+    "math-ph",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.33787",
+   "title": "Fusion Rings at Prime Height are Complete Intersections",
+   "authors": [
+    "Volker Braun"
+   ],
+   "categories": [
+    "hep-th",
+    "math.RA"
+   ]
+  },
+  {
+   "id": "2612.34043",
+   "title": "Polarized modules and quantum invariants of $3$-manifolds",
+   "authors": [
+    "Dmitry Solovyev"
+   ],
+   "categories": [
+    "math.RT",
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.34460",
+   "title": "Strong locality and sharp insertion radii for unitary vertex operator algebras",
+   "authors": [
+    "Hao Wang",
+    "Jiang Yang"
+   ],
+   "categories": [
+    "math-ph",
+    "math.OA"
+   ]
+  },
+  {
+   "id": "2612.34624",
+   "title": "$C_2$-cofiniteness of vertex operator algebras and their twisted modules",
+   "authors": [
+    "Yang Shen"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.34919",
+   "title": "From Casimir energies to thermal screening on a non-orientable quotient of Schwarzschild--AdS\\textsubscript{5}",
+   "authors": [
+    "Natthason Autthisin",
+    "Pongsapol Khumma",
+    "Phongpichit Channuie",
+    "Daris Samart"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ]
+  },
+  {
+   "id": "2612.34999",
+   "title": "Hitchin connections and quantization of observables",
+   "authors": [
+    "Jørgen Ellegaard Andersen"
+   ],
+   "categories": [
+    "math.DG",
+    "math.QA"
+   ]
+  }
+ ]
+}
