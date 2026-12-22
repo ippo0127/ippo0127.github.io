@@ -19,9 +19,6 @@
 <meta property="og:image" content="{{ . | absURL }}">
   {{- end }}
 {{- end }}
-{{- range slice "lmroman10-regular" "lmroman10-bold" "lmroman17-regular" }}
-<link rel="preload" href="{{ printf "fonts/%s.otf" . | relURL }}" as="font" type="font/otf" crossorigin>
-{{- end }}
 {{- /* 数式のあるページだけ KaTeX の CSS を読み込む（static/katex/ に同梱）。
        バージョンは Hugo 内蔵の KaTeX に揃える（Hugo v0.168 → KaTeX 0.18.4） */}}
 {{- $noop := .WordCount }}
