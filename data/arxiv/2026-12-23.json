@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-23",
+ "papers": [
+  {
+   "id": "2612.35605",
+   "title": "Reading fractional statistics from anyon bound-state spectra",
+   "authors": [
+    "Zhaoyu Han",
+    "Zhengyan Darius Shi",
+    "Steven A. Kivelson"
+   ],
+   "categories": [
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.35616",
+   "title": "Gauging Magnetic Higher-Form Symmetries as Homotopy Limits",
+   "authors": [
+    "Alonso Perez-Lona"
+   ],
+   "categories": [
+    "hep-th",
+    "math.CT"
+   ]
+  },
+  {
+   "id": "2612.35629",
+   "title": "The Art of Lifting $\\mathbb{Z}_2$ Bosonic symmetries into Fermionic CFTs",
+   "authors": [
+    "Chiara Altavista",
+    "Edoardo Anastasi",
+    "Roberta Angius"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.35632",
+   "title": "The Art of the Interface: Walls between 10d Heterotic Theories from Worldsheet Cobordisms",
+   "authors": [
+    "Chiara Altavista",
+    "Roberta Angius",
+    "Angel M. Uranga",
+    "Chuying Wang"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.35678",
+   "title": "Monopole-Higgs phase in a $2$d semi-Abelian Cardy--Rabinovici model on the modified Villain lattice",
+   "authors": [
+    "Nagare Katayama",
+    "Yui Hayashi",
+    "Yuya Tanizaki"
+   ],
+   "categories": [
+    "hep-th",
+    "hep-lat"
+   ]
+  },
+  {
+   "id": "2612.35845",
+   "title": "Diffeomorphisms and invariants of plumbed $3$-manifolds",
+   "authors": [
+    "Rostislav Akhmechet",
+    "Vyacheslav Krushkal"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.35998",
+   "title": "Microscopic--Macroscopic Correspondence for Higher Morita Theory",
+   "authors": [
+    "Rongge Xu"
+   ],
+   "categories": [
+    "math-ph",
+    "math.CT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.36096",
+   "title": "Subregular tensor categories of type $G_2$",
+   "authors": [
+    "Justin Greenough"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.36349",
+   "title": "Fusion Traces, Twisted Verlinde Formula and Holomorphic Extensions for Vertex Operator Algebras",
+   "authors": [
+    "Yuhan Gu",
+    "Wenbin Jiang"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.36352",
+   "title": "From Chiral Fermionic CFTs to TMF Torsions",
+   "authors": [
+    "Hao Y. Zhang"
+   ],
+   "categories": [
+    "hep-th",
+    "math.AT"
+   ]
+  },
+  {
+   "id": "2612.36661",
+   "title": "Witt Group of Two-Dimensional Lattice Systems",
+   "authors": [
+    "Youxuan Wang"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.other"
+   ]
+  },
+  {
+   "id": "2612.36977",
+   "title": "Defect entropy of derivative-coupled free-scalar interfaces I: Single interface, lattice regularization, and modular duality",
+   "authors": [
+    "Feiyu Deng",
+    "Zhe Feng",
+    "Zi-qian Hu",
+    "Jie-qiang Wu"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech"
+   ]
+  },
+  {
+   "id": "2612.37036",
+   "title": "Braiding universality in the Haagerup center",
+   "authors": [
+    "Ulrich Thiel"
+   ],
+   "categories": [
+    "math.QA",
+    "math-ph",
+    "math.RT",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.37221",
+   "title": "Differential K-Theory and SymTFTs in Type IIB Orbifolds",
+   "authors": [
+    "Saghar S. Hosseini",
+    "Hao Y. Zhang"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.37487",
+   "title": "2-Dimensional Topological Field Theories with Defects and Iterated K-Theory",
+   "authors": [
+    "Jacob Lebovic"
+   ],
+   "categories": [
+    "math.AT",
+    "math.KT"
+   ]
+  },
+  {
+   "id": "2612.37708",
+   "title": "Back to the chiral Bootstrap",
+   "authors": [
+    "António Antunes",
+    "Vasco Gonçalves",
+    "Gonçalo Lage"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  }
+ ]
+}
