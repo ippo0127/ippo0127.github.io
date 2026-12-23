@@ -10,7 +10,7 @@
 | 論文・Afterword（論文コメント） | `data/papers.yaml`（Afterword は各論文の `comment` / `comment_ja`。Research の論文一覧で「▸ Afterword」（日本語版は「▸ 後記」）を押すと開く。解説動画は `summary`。押すと動画・スライドのリンクが下に開く） |
 | 講演 | `data/talks.yaml`（`selected:` = Selected talks / 主な講演、`other:` = Other talks / その他の口頭発表） |
 | ポスター発表 | `data/posters.yaml` |
-| 受賞 | `data/awards.yaml` |
+| 受賞（1件だけなので今はサイトに出していない。出すときは `{{< awards >}}` を書く） | `data/awards.yaml` |
 | 開催地の日本語表記（Kyoto → 京都 など） | `data/places.yaml` |
 | 自己紹介（About） | `content/_index.en.md`, `content/_index.ja.md` |
 | 学位論文 | `data/theses.yaml` |
@@ -78,7 +78,7 @@
 - arXiv のタイトルの数式は `layouts/_partials/math-text-safe.html` で変換する（KaTeX が読めないときはビルドを止めずに元の文字列を出す）。研究会の日程の表示は `layouts/_partials/date-range.html`。
 
 - Hugo v0.168。新しいテンプレート構成（`layouts/baseof.html`, `home.html`, `page.html`, `_partials/`, `_shortcodes/`）で、外部テーマは使っていない。
-- Research ページのリストは shortcode（`{{< papers >}}`, `{{< theses >}}`, `{{< talks selected >}}`, `{{< posters >}}`, `{{< awards >}}`）が `data/` から作る。1件の表示形式は `layouts/_partials/event-item.html` と `layouts/_shortcodes/papers.html` で決まる。黒い帯は「論文」と「発表実績」の2つだけで，件数の少ない学位論文は「論文」の中，受賞は「発表実績」の中のグレーの小見出しにしている（1件だけの黒い帯は浮いて見えるため）。ページ先頭の目次（Papers / Presentations。黒い帯と同じ2つだけ）は `content/research.*.md` の front matter の `jump:`（見出しの名前を変えたら `id` も直す。無い見出しを書くとビルド時に警告が出る）。
+- Research ページのリストは shortcode（`{{< papers >}}`, `{{< theses >}}`, `{{< talks selected >}}`, `{{< posters >}}`, `{{< awards >}}`）が `data/` から作る。1件の表示形式は `layouts/_partials/event-item.html` と `layouts/_shortcodes/papers.html` で決まる。黒い帯は「論文」と「発表実績」の2つだけで，件数の少ない学位論文は「論文」の中のグレーの小見出しにしている（1件だけの黒い帯は浮いて見えるため）。受賞は1件だけなので載せていない（2026-12-24 に外した）。ページ先頭の目次（Papers / Presentations。黒い帯と同じ2つだけ）は `content/research.*.md` の front matter の `jump:`（見出しの名前を変えたら `id` も直す。無い見出しを書くとビルド時に警告が出る）。
 - ラベルの訳（Slides / スライド など）は `i18n/en.yaml`, `i18n/ja.yaml`。
 - デザインは本人の Beamer スライドと LaTeX ポスターに合わせたモノクロ基調（`assets/css/style.css` の先頭に説明あり）。ページの見出しはスライドのフレームタイトル風のグレーの帯。本文の `##` 見出しごとに、`layouts/page.html` がポスターのブロックの黒い見出し帯を付ける（本文は枠で囲まず、帯と同じ幅いっぱいに置く。2026-12 に黒枠をやめた）。トップページは、ポスターの見出し部分のように名前と所属をヘッダーの太い罫線の間に置く（`layouts/_partials/header.html`）。その下の「Recent」（日本語版は「最近の研究」）は，`data/papers.yaml` の先頭の2本と `data/talks.yaml` の `selected` の先頭の1件を自動で出す（`layouts/_partials/recent.html`）。
 - 文字の大きさは画面の幅で3段階（スマホ 15px／タブレット 16px／PC 20px）。`assets/css/style.css` の先頭近くの `@media` で `html` の `font-size` を変えると全体が一緒に変わる。スマホでは余白（`--gutter`, `--pad`）も詰めている。

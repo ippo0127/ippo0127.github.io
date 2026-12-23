@@ -9,7 +9,7 @@ jump:
   - { label: Presentations, id: presentations }
 ---
 
-<!-- 論文・講演・ポスター・受賞のリストは data/*.yaml から自動で表示される（日本語版と共通） -->
+<!-- 論文・講演・ポスターのリストは data/*.yaml から自動で表示される（日本語版と共通） -->
 
 ## Papers
 
@@ -32,7 +32,3 @@ jump:
 ### Posters
 
 {{< posters >}}
-
-### Awards
-
-{{< awards >}}
