@@ -42,7 +42,7 @@ enableRobotsTXT = true
     weight = 2
     [languages.ja.params]
       affiliation = "カブリ数物連携宇宙研究機構"
-      description = "折井 一歩（カブリ数物連携宇宙研究機構 博士課程）の研究ページ。一般化対称性，TQFT/CFT，時間反転対称性，量子トポロジーを研究しています。"
+      description = "折井 一歩（カブリ数物連携宇宙研究機構 博士課程）の研究ページ。一般化対称性，位相的場の理論，共形場理論，時間反転対称性，量子トポロジーを研究しています。"
     [[languages.ja.menus.main]]
       identifier = "digest"
       name = "新着情報"
