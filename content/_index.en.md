@@ -10,7 +10,7 @@ menus:
 
 **Supervisor**: Yuji Tachikawa
 
-**Research interests**: Generalized symmetries, TQFT/CFT, Time-reversal symmetry, Quantum topology
+**Research interests**: TQFT/CFT, Generalized symmetries, Time-reversal symmetry, Quantum topology
 
 **Specialty**: Topological quantum field theory on non-orientable manifolds
 
