@@ -1,26 +1,42 @@
-% トップページの図 static/images/mobius-product.svg の元。作り方:
+% トップページの図 static/images/mobius-product.svg の元。
+% arXiv:2611.29234 の導入部の積 [X,f]・[Y,g] の図（式 eq:skb-product）を、論文の TeX の描き方のまま切り出したもの。作り方:
 %   latex mobius-product.tex && dvisvgm --no-fonts --exact-bbox -o ../../static/images/mobius-product.svg mobius-product.dvi
-\documentclass[dvisvgm,tikz,border=2pt]{standalone}
+\documentclass[dvisvgm,tikz,12pt,border=1pt]{standalone}
 \usepackage{amsmath,amssymb}
 \usetikzlibrary{arrows.meta}
-\definecolor{arr}{RGB}{200,0,0}
+\newcommand{\sP}{\mathsf{P}}
+\tikzset{
+  mb/.style={x=8.5mm, y=7mm, line cap=round, line join=round,
+    every node/.append style={font=\scriptsize}},
+  mbar/.style={line width=0.8pt},
+  mbartop/.style={mbar, red, -{Stealth[length=2mm,width=1.8mm]}},
+  mbarbot/.style={mbar, red, {Stealth[length=2mm,width=1.8mm]}-},
+  mstr/.style={line width=0.6pt},
+  mover/.style={line width=0.6pt, preaction={draw, white, line width=4pt,
+    line cap=butt, shorten <=1.4pt, shorten >=4pt}},   % 論文では shorten >=1.4pt。拡大すると円柱の縁が欠けて見えるので長くした
+  mcpn/.style={draw, line width=0.6pt, fill=white, rectangle,
+    inner sep=1.4pt, minimum height=4.2mm, minimum width=5.2mm,
+    font=\scriptsize},
+}
+\newcommand{\sstr}[5][mstr]{\draw[#1] (#2,#3) .. controls (#2,{(#3+#5)/2}) and (#4,{(#3+#5)/2}) .. (#4,#5);}
+\newcommand{\skbcyl}[1][1]{%
+  \draw[black!45,line width=0.4pt] (-#1,0) -- (-#1,3) (#1,0) -- (#1,3);
+  \draw[black!45,line width=0.4pt] (0,3) ellipse ({#1} and 0.3);
+  \draw[black!45,line width=0.4pt] (-#1,0) arc (180:360:{#1} and 0.3);
+  \draw[black!45,line width=0.4pt,densely dashed] (#1,0) arc (0:180:{#1} and 0.3);
+  \draw[mbarbot] (-#1,0) -- (#1,0);
+  \draw[mbartop] (-#1,3) -- (#1,3);}
+\newcommand{\skbbot}[2]{\node[anchor=base,inner sep=0pt] at (#1,-0.78) {$#2$};}
+\newcommand{\skbtop}[2]{\node[anchor=base,inner sep=0pt] at (#1,3.45) {$#2$};}
 \begin{document}
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round]
-  % cylinder
-  \draw[gray,line width=.5pt] (0,2.45) ellipse (1 and .24);
-  \draw[gray,line width=.5pt] (-1,0) -- (-1,2.45) (1,0) -- (1,2.45);
-  \draw[gray,line width=.5pt] (-1,0) arc (180:360:1 and .24);
-  \draw[gray,line width=.5pt,dashed] (1,0) arc (0:180:1 and .24);
-  % glued with a reflection
-  \draw[arr,line width=1.3pt,-{Stealth[length=6pt,width=5pt]}] (-1,2.45) -- (1,2.45);
-  \draw[arr,line width=1.3pt,-{Stealth[length=6pt,width=5pt]}] (1,0) -- (-1,0);
-  % anyons a, b
-  \draw[line width=1.1pt] (.42,.12) -- (.42,.85) .. controls (.42,1.55) and (-.42,1.55) .. (-.42,2.57);
-  \begin{scope}\clip (-.3,1.2) rectangle (.3,1.9);\draw[white,line width=5pt] (-.42,.85) .. controls (-.42,1.55) and (.42,1.55) .. (.42,2.33);\end{scope}
-  \draw[line width=1.1pt] (-.42,-.12) -- (-.42,.85) .. controls (-.42,1.55) and (.42,1.55) .. (.42,2.33);
-  \node[below] at (-.42,-.2) {$a$};
-  \node[below] at (.42,-.17) {$b$};
-  \node[above] at (-.42,2.66) {$\mathsf{P}b$};
-  \node[above] at (.42,2.66) {$\mathsf{P}a$};
+\begin{tikzpicture}[mb]
+\skbcyl
+\draw[mstr] (0.5,0.2) -- (0.5,1.2);
+\sstr{0.5}{1.2}{-0.5}{3.2}
+\draw[mstr] (-0.5,-0.2) -- (-0.5,1.2);
+\sstr[mover]{-0.5}{1.2}{0.5}{2.8}
+\node[mcpn] at (-0.5,0.55) {$f$};
+\node[mcpn] at (0.5,0.75) {$g$};
+\skbbot{-0.5}{X}\skbbot{0.5}{Y}\skbtop{-0.5}{\sP Y}\skbtop{0.5}{\sP X}
 \end{tikzpicture}
 \end{document}

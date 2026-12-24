@@ -31,8 +31,8 @@
   arxiv: "2611.29234"
   categories: [math.QA, hep-th, math-ph, math.GT]
   figure: /images/mobius-product.svg
-  figure_alt: The product in the Möbius fusion algebra
-  figure_alt_ja: Möbius fusion algebra の積
+  figure_alt: "The product [X, f]·[Y, g] in the Möbius fusion algebra"
+  figure_alt_ja: "Möbius fusion algebra の積 [X, f]·[Y, g]"
   animations:
     - label: Prop. 4.23
       url: /movies/mobius_prop4_23.html
