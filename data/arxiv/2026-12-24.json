@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-24",
+ "papers": [
+  {
+   "id": "2612.37794",
+   "title": "Elliptic genera of class F and refined TQFTs",
+   "authors": [
+    "Shehab Hossam Fadda",
+    "Matteo Sacchi"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.37801",
+   "title": "Symmetry-protected multipartite entanglement detects SPTs",
+   "authors": [
+    "Michele Del Zotto",
+    "Abhijit Gadde",
+    "Pavel Putrov",
+    "Rajath Radhakrishnan"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "math-ph",
+    "math.QA",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.38418",
+   "title": "Twisted Regularity and Cofiniteness for Vertex Operator Algebras",
+   "authors": [
+    "Jianzhi Han",
+    "Yang Shen"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.38672",
+   "title": "$g$-Rationality, $g$-regularity and $C_2$-cofiniteness of unitary vertex operator algebras of CFT type",
+   "authors": [
+    "Jiancai Sun",
+    "Ruochen Yang"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.38971",
+   "title": "The Onsager algebra in conformal field theory I: The XX chain",
+   "authors": [
+    "Jared Heymann",
+    "Yuan Miao",
+    "Thomas Quella"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.39020",
+   "title": "Boundary interactions in bilayer fractional quantum Hall systems from a doubled Nappi-Witten Chern-Simons Theory",
+   "authors": [
+    "Young-Kwon Han",
+    "Giandomenico Palumbo",
+    "Arash Ranjbar",
+    "Patricio Salgado-Rebolledo"
+   ],
+   "categories": [
+    "cond-mat.mes-hall",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.39100",
+   "title": "Constraints on spontaneous symmetry breaking patterns with non-invertible symmetries",
+   "authors": [
+    "Eduardo García-Valdecasas",
+    "Katarina Trailović"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.39163",
+   "title": "Lieb-Schultz-Mattis theorem for Kramers-Wannier self-dual qubit chains",
+   "authors": [
+    "Jie-Yu Zhang",
+    "Xiang-You Huang",
+    "Peng Ye"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.39228",
+   "title": "Type II on $\\mathbb{C}^4/Γ$: K-theory, Symmetries, and Strings",
+   "authors": [
+    "Mirjam Cvetič",
+    "Max Hübner",
+    "Jiahua Tian",
+    "Yi-Nan Wang",
+    "Hao N. Zhang"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.KT"
+   ]
+  },
+  {
+   "id": "2612.39422",
+   "title": "Topological duality defect indices and modular units",
+   "authors": [
+    "Kazunobu Maruyoshi"
+   ],
+   "categories": [
+    "hep-th",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.39546",
+   "title": "Subsystem $\\mathbb{Z}_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$d",
+   "authors": [
+    "Jing-Hao Jin",
+    "Jin Chen",
+    "Qiang Jia"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el"
+   ]
+  }
+ ]
+}
