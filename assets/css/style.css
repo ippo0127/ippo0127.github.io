@@ -363,20 +363,27 @@ a:hover { color: var(--emph); }
 .recent-figure { min-height: 13rem; }
 .recent-figure img { box-sizing: border-box; padding: .5rem; object-fit: contain; }
 
+/* スマホの幅では、Profile → 写真と図を横に2つ → Recent の順に並べる（写真と図は同じ大きさ、左右の端は帯と揃う） */
 @media (max-width: 700px) {
-  .profile.has-photo { grid-template-columns: 1fr; }
-  .profile-photo {   /* 縦に並ぶときは写真全体を表示する */
+  .home {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.1rem .8rem;
+  }
+  .home .profile { display: contents; }
+  .home .block { grid-column: 1 / -1; order: 3; }
+  .home .profile:first-child .block { order: 1; }
+  .home .profile-photo {
+    order: 2;
+    justify-self: end;
     width: 100%;
-    max-width: 240px;
+    max-width: 15rem;
     min-height: 0;
-    margin: 0 auto;
+    aspect-ratio: 8 / 9;
+    box-sizing: border-box;
   }
-  .profile-photo img {
-    position: static;
-    width: 100%;
-    height: auto;
-  }
-  .recent-figure { display: none; }   /* 図は帯の右端を揃えるためのもの。縦に並ぶ幅では浮いて見えるので出さない */
+  .home .recent-figure { justify-self: start; }
+  .home:not(:has(.recent-figure)) .profile-photo { grid-column: 1 / -1; justify-self: center; }   /* 図のないとき */
 }
 
 /* ---------- Footer（ポスターの下端と同じ罫線） ---------- */

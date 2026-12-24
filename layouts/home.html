@@ -2,6 +2,7 @@
 {{- $photo := "" }}
 {{- with site.Params.photo }}{{ if fileExists (path.Join "static" .) }}{{ $photo = . }}{{ end }}{{ end }}
 {{- /* 名前と所属はヘッダーの中（_partials/header.html）に出す */}}
+<div class="home">
 <div class="profile{{ with $photo }} has-photo{{ end }}">
   <section class="block">
     <h2>{{ T "profile" }}</h2>
@@ -14,4 +15,5 @@
   {{- end }}
 </div>
 {{ partial "recent.html" . }}
+</div>
 {{ end }}
