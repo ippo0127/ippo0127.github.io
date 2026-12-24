@@ -376,7 +376,7 @@ a:hover { color: var(--emph); }
     width: 100%;
     height: auto;
   }
-  .recent-figure { max-width: 150px; min-height: 0; }
+  .recent-figure { display: none; }   /* 図は帯の右端を揃えるためのもの。縦に並ぶ幅では浮いて見えるので出さない */
 }
 
 /* ---------- Footer（ポスターの下端と同じ罫線） ---------- */
