@@ -29,7 +29,7 @@ enableRobotsTXT = true
     weight = 1
     [languages.en.params]
       affiliation = "Kavli Institute for the Physics and Mathematics of the Universe"
-      description = "Ippo Orii (折井 一歩), a doctoral student at Kavli IPMU working on TQFT/CFT, generalized symmetries, time-reversal symmetry, and quantum topology."
+      description = "Ippo Orii (折井 一歩), a doctoral student at Kavli IPMU working on generalized symmetries, TQFT/CFT, and quantum topology."
     # メニューの Digest: 開くと arXiv のページ。arXiv と Events のページは front matter で parent = "digest" にしてあり、ページ上部のタブで切り替える
     [[languages.en.menus.main]]
       identifier = "digest"
@@ -42,7 +42,7 @@ enableRobotsTXT = true
     weight = 2
     [languages.ja.params]
       affiliation = "カブリ数物連携宇宙研究機構"
-      description = "折井 一歩（カブリ数物連携宇宙研究機構 博士課程）の研究ページ。位相的場の理論，共形場理論，一般化対称性，時間反転対称性，量子トポロジーを研究しています。"
+      description = "折井 一歩（カブリ数物連携宇宙研究機構 博士課程）の研究ページ。一般化対称性，位相的場の理論，共形場理論，量子トポロジーを研究しています。"
     [[languages.ja.menus.main]]
       identifier = "digest"
       name = "新着情報"
