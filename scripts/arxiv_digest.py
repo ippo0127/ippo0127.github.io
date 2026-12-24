@@ -117,7 +117,7 @@ def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "ippo0127.github.io arXiv digest"})
     for attempt in range(5):
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=40) as r:
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             # arXiv の API は混んでいると 429 / 503 を返すので、少し待ってやり直す
@@ -125,6 +125,11 @@ def get(url):
                 raise
             wait = e.headers.get("Retry-After", "")
             time.sleep(int(wait) if wait.isdigit() else 30 * (attempt + 1))
+        except (TimeoutError, urllib.error.URLError):
+            # 発表の直後は返事が来ないまま止まることがある（2026-12-24）ので、間を空けてやり直す
+            if attempt == 4:
+                raise
+            time.sleep(10 * (attempt + 1))
 
 
 def list_entries(sec, cat):
