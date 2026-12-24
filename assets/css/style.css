@@ -359,6 +359,10 @@ a:hover { color: var(--emph); }
   object-fit: cover;
 }
 
+/* 「Recent」の右の図（写真と同じ幅の枠。図は切らずに中央に収める） */
+.recent-figure { min-height: 13rem; }
+.recent-figure img { box-sizing: border-box; padding: .5rem; object-fit: contain; }
+
 @media (max-width: 700px) {
   .profile.has-photo { grid-template-columns: 1fr; }
   .profile-photo {   /* 縦に並ぶときは写真全体を表示する */
@@ -372,6 +376,7 @@ a:hover { color: var(--emph); }
     width: 100%;
     height: auto;
   }
+  .recent-figure { max-width: 150px; min-height: 0; }
 }
 
 /* ---------- Footer（ポスターの下端と同じ罫線） ---------- */

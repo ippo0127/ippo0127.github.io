@@ -1,0 +1,26 @@
+% トップページの図 static/images/mobius-product.svg の元。作り方:
+%   latex mobius-product.tex && dvisvgm --no-fonts --exact-bbox -o ../../static/images/mobius-product.svg mobius-product.dvi
+\documentclass[dvisvgm,tikz,border=2pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta}
+\definecolor{arr}{RGB}{200,0,0}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round]
+  % cylinder
+  \draw[gray,line width=.5pt] (0,2.45) ellipse (1 and .24);
+  \draw[gray,line width=.5pt] (-1,0) -- (-1,2.45) (1,0) -- (1,2.45);
+  \draw[gray,line width=.5pt] (-1,0) arc (180:360:1 and .24);
+  \draw[gray,line width=.5pt,dashed] (1,0) arc (0:180:1 and .24);
+  % glued with a reflection
+  \draw[arr,line width=1.3pt,-{Stealth[length=6pt,width=5pt]}] (-1,2.45) -- (1,2.45);
+  \draw[arr,line width=1.3pt,-{Stealth[length=6pt,width=5pt]}] (1,0) -- (-1,0);
+  % anyons a, b
+  \draw[line width=1.1pt] (.42,.12) -- (.42,.85) .. controls (.42,1.55) and (-.42,1.55) .. (-.42,2.57);
+  \begin{scope}\clip (-.3,1.2) rectangle (.3,1.9);\draw[white,line width=5pt] (-.42,.85) .. controls (-.42,1.55) and (.42,1.55) .. (.42,2.33);\end{scope}
+  \draw[line width=1.1pt] (-.42,-.12) -- (-.42,.85) .. controls (-.42,1.55) and (.42,1.55) .. (.42,2.33);
+  \node[below] at (-.42,-.2) {$a$};
+  \node[below] at (.42,-.17) {$b$};
+  \node[above] at (-.42,2.66) {$\mathsf{P}b$};
+  \node[above] at (.42,2.66) {$\mathsf{P}a$};
+\end{tikzpicture}
+\end{document}

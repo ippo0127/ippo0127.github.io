@@ -15,6 +15,9 @@
 #                正式名は data/arxiv_categories.yaml（無い分野は略号だけ出る）
 #   journal:     掲載情報（INSPIRE の書き方。例: JHEP 08 (2026) 204, PTEP 2025, 123B02）。未掲載なら省略
 #   journal_url: 掲載誌の論文ページ（DOI のリンクなど）
+#   figure:      トップページの「Recent」の右に出す図（static/images/ に置いて /images/<ファイル名>）。先頭の2本のうち、図のある最初の論文のものが出る。
+#                押すと arXiv のページが開く。どちらにも無ければ図は出ず、Recent の帯が右端まで伸びる。新しい論文を足したら図も付ける
+#   figure_alt / figure_alt_ja:  図の説明（画面には出ない。読み上げ用）
 #   animations:  証明のアニメーションなど。各項目に label（例: Prop. 4.23）と url。"Animations: Prop. 4.23, Prop. 5.6" と出る
 #                ファイルは static/movies/ に置いて /movies/<ファイル名> と書く
 #   summary:     短い解説動画。label / label_ja（ボタンの文字）と links（label / label_ja / url のリスト）。
@@ -27,6 +30,9 @@
   authors: [Ippo Orii, Yuji Tachikawa]
   arxiv: "2611.29234"
   categories: [math.QA, hep-th, math-ph, math.GT]
+  figure: /images/mobius-product.svg
+  figure_alt: The product in the Möbius fusion algebra
+  figure_alt_ja: Möbius fusion algebra の積
   animations:
     - label: Prop. 4.23
       url: /movies/mobius_prop4_23.html

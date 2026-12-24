@@ -1,5 +1,6 @@
 {{- /*
   トップページの「Recent」/「最近の研究」。data/papers.yaml の先頭の2本と、data/talks.yaml の selected の先頭の1件を自動で出す。
+  右には、その2本のうち figure のある最初の論文の図を、写真と同じ幅の枠で出す（押すと arXiv）。
   1行目にタイトル、2行目に "Paper: 著者, arXiv:番号, 掲載誌" / "Talk: 会, 場所, 年月 (資料)"。
   Usage: partial "recent.html" .
 */ -}}
@@ -7,6 +8,9 @@
 {{- $lang := .Language.Lang -}}
 {{- $sep := cond (eq $lang "ja") "，" ", " -}}
 {{- $colon := cond (eq $lang "ja") "：" ": " -}}
+{{- $fig := "" -}}
+{{- range first 2 hugo.Data.papers }}{{ if and .figure (not $fig) }}{{ $fig = . }}{{ end }}{{ end -}}
+<div class="profile{{ if $fig }} has-photo{{ end }}">
 <section class="block">
   <h2>{{ T "recent" }}</h2>
   <div class="block-body">
@@ -26,3 +30,8 @@
     {{- end }}
   </div>
 </section>
+{{- with $fig }}
+{{- $img := printf `<img src="%s" alt="%s">` (.figure | relURL) (partial "field.html" (dict "item" . "key" "figure_alt" "lang" $lang) | htmlEscape) | safeHTML }}
+<figure class="profile-photo recent-figure">{{ with .arxiv }}<a href="https://arxiv.org/abs/{{ . }}">{{ $img }}</a>{{ else }}{{ $img }}{{ end }}</figure>
+{{- end }}
+</div>
