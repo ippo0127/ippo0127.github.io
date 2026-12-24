@@ -10,7 +10,7 @@ menus:
 
 **Supervisor**: Yuji Tachikawa
 
-**Research interests**: Generalized symmetries, TQFT/CFT, Quantum topology
+**Research interests**: Generalized symmetries, Topological quantum field theory, Conformal field theory, Quantum topology
 
 **Specialty**: Topological quantum field theory on non-orientable manifolds
 

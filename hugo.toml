@@ -29,7 +29,7 @@ enableRobotsTXT = true
     weight = 1
     [languages.en.params]
       affiliation = "Kavli Institute for the Physics and Mathematics of the Universe"
-      description = "Ippo Orii (折井 一歩), a doctoral student at Kavli IPMU working on generalized symmetries, TQFT/CFT, and quantum topology."
+      description = "Ippo Orii (折井 一歩), a doctoral student at Kavli IPMU working on generalized symmetries, topological quantum field theory, conformal field theory, and quantum topology."
     # メニューの Digest: 開くと arXiv のページ。arXiv と Events のページは front matter で parent = "digest" にしてあり、ページ上部のタブで切り替える
     [[languages.en.menus.main]]
       identifier = "digest"
