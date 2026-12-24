@@ -30,6 +30,19 @@
    ]
   },
   {
+   "id": "2612.38353",
+   "title": "Sutured instanton homology is isomorphic to sutured Heegaard Floer homology",
+   "authors": [
+    "John A. Baldwin",
+    "Zhenkun Li",
+    "Steven Sivek",
+    "Fan Ye"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
    "id": "2612.38418",
    "title": "Twisted Regularity and Cofiniteness for Vertex Operator Algebras",
    "authors": [
@@ -77,6 +90,18 @@
    "categories": [
     "cond-mat.mes-hall",
     "hep-th"
+   ]
+  },
+  {
+   "id": "2612.39050",
+   "title": "Existence and Continuity of the Thermodynamic Limit for Anyons",
+   "authors": [
+    "Alireza Ataei",
+    "Søren Fournais",
+    "Jan Philip Solovej"
+   ],
+   "categories": [
+    "math-ph"
    ]
   },
   {
@@ -142,6 +167,22 @@
    "categories": [
     "hep-th",
     "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.39619",
+   "title": "Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory",
+   "authors": [
+    "Yiming Li",
+    "Zimu Li",
+    "Zhengyi Han",
+    "Han Zheng",
+    "Zi-Wen Liu"
+   ],
+   "categories": [
+    "quant-ph",
+    "cs.IT",
+    "math-ph"
    ]
   }
  ]
