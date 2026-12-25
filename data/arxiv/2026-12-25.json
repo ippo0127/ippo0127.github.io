@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-25",
+ "papers": [
+  {
+   "id": "2612.39790",
+   "title": "Generalized Symmetries and Soft Gravitons",
+   "authors": [
+    "Saba Etezad-Razavi",
+    "Jaipratap Singh Grewal",
+    "Austin Joyce",
+    "Eric Y. Yang"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "hep-ph"
+   ]
+  },
+  {
+   "id": "2612.39798",
+   "title": "Holographic regularization for continuous symmetries in 6d SCFTs",
+   "authors": [
+    "Mufaro Chitoto",
+    "Enoch Leung"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.39805",
+   "title": "Pinning Topological Entanglement Entropy on the Torus by Lattice Symmetries",
+   "authors": [
+    "Nai Chao Hu"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.dis-nn",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.39863",
+   "title": "Replica probes of the chiral central charge in free fermion systems",
+   "authors": [
+    "Julian Gass",
+    "Michael Levin"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.39976",
+   "title": "Higher Dagger Category Theory I: Limits and Colimits of Dagger $(\\infty,n)$-categories",
+   "authors": [
+    "Keima Akasaka"
+   ],
+   "categories": [
+    "math.CT",
+    "math-ph",
+    "math.AT"
+   ]
+  },
+  {
+   "id": "2612.40899",
+   "title": "Defect entropy of derivative-coupled free-scalar interfaces II: Double, multiple, and $\\mathcal{PT}$-symmetric interfaces",
+   "authors": [
+    "Feiyu Deng",
+    "Zhe Feng",
+    "Jie-qiang Wu"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech"
+   ]
+  },
+  {
+   "id": "2612.40928",
+   "title": "Skein modules via perverse sheaves",
+   "authors": [
+    "Sam Gunningham",
+    "Pavel Safronov"
+   ],
+   "categories": [
+    "math.QA",
+    "math.AG",
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.40998",
+   "title": "Gauge theoretic approach can predict microscopically forbidden quantum phases of matter",
+   "authors": [
+    "Kangle Li",
+    "Liujun Zou"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.quant-gas"
+   ]
+  },
+  {
+   "id": "2612.41182",
+   "title": "B-twisted boundary VOAs for 3d $\\mathcal{N}=4$ non-abelian gauge theories: foundations",
+   "authors": [
+    "Yutaka Yoshida"
+   ],
+   "categories": [
+    "hep-th",
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.41188",
+   "title": "Conformal bootstrap for Conformal Loop Ensembles",
+   "authors": [
+    "Gefei Cai",
+    "Shengzhi Jin",
+    "Xin Sun",
+    "Baojun Wu",
+    "Zijie Zhuang"
+   ],
+   "categories": [
+    "math.PR",
+    "cond-mat.stat-mech",
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.41365",
+   "title": "New irrational 2d CFTs from boundary bootstrap",
+   "authors": [
+    "Dalimil Mazáč",
+    "Zechuan Zheng"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech"
+   ]
+  },
+  {
+   "id": "2612.41411",
+   "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+   "authors": [
+    "Po-Shen Hsin",
+    "Ryohei Kobayashi",
+    "Guanyu Zhu"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "cs.IT",
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.41424",
+   "title": "Finite groups as full automorphism groups of holomorphic vertex operator algebras",
+   "authors": [
+    "Chongying Dong",
+    "Li Ren",
+    "Haowu Wang"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.41433",
+   "title": "Volume conjecture for the Turaev-Viro invariants of certain nonorientable \\(3\\)-manifolds",
+   "authors": [
+    "Qingtao Chen",
+    "Shengmao Zhu"
+   ],
+   "categories": [
+    "math.GT",
+    "math.QA"
+   ]
+  }
+ ]
+}
