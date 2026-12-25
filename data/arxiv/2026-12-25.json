@@ -40,6 +40,18 @@
    ]
   },
   {
+   "id": "2612.39807",
+   "title": "On the bosonic - type 0 string dualities",
+   "authors": [
+    "Guillaume Bossard",
+    "Emilian Dudas",
+    "Antony Wendels"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
    "id": "2612.39863",
    "title": "Replica probes of the chiral central charge in free fermion systems",
    "authors": [
@@ -87,6 +99,17 @@
     "math.QA",
     "math.AG",
     "math.GT"
+   ]
+  },
+  {
+   "id": "2612.40939",
+   "title": "Gluing constructions of higher genus associators",
+   "authors": [
+    "Benjamin Enriquez",
+    "Toyo Taniguchi"
+   ],
+   "categories": [
+    "math.QA"
    ]
   },
   {
