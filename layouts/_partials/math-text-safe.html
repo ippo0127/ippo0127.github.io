@@ -1,10 +1,11 @@
 {{- /*
   math-text.html と同じく $...$ を KaTeX で数式にするが、自動で取り込む文字列（arXiv のタイトルなど）用。
+  arXiv のタイトルには \(...\) と書かれたものもあるので、それも数式にする。
   $ の数が合わない、KaTeX が読めないコマンドがある、などのときはビルドを止めずに元の文字列をそのまま出す。
   Usage: partial "math-text-safe.html" (dict "text" .title "page" $page)
 */ -}}
 {{- $text := string .text -}}
-{{- $parts := split $text "$" -}}
+{{- $parts := split (replaceRE `\\\((.+?)\\\)` "$$$1$$" $text) "$" -}}
 {{- $out := "" -}}
 {{- $ok := not (modBool (len $parts) 2) -}}
 {{- if $ok -}}
