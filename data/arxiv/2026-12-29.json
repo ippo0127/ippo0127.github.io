@@ -1,0 +1,256 @@
+{
+ "date": "2026-12-29",
+ "papers": [
+  {
+   "id": "2612.41499",
+   "title": "Heterotic selection rules, sheet by sheet, line by line",
+   "authors": [
+    "Paul-Konstantin Oehlmann",
+    "Sunit Patil"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.41694",
+   "title": "Higgsless Lagrangian SCFTs, VOAs, and Macdonald indices",
+   "authors": [
+    "Hongliang Jiang"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.42138",
+   "title": "Partial time-reversal transformation and associated string order parameter to diagnose symmetry-protected topological phases",
+   "authors": [
+    "Kai-Ming Zhang",
+    "Li-Xiang Cen",
+    "Jianwei Xu"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.42256",
+   "title": "Probing non-orientable black hole spacetimes with finite-time quantum detectors",
+   "authors": [
+    "Pongsapol Khumma",
+    "Natthaphat Lunrasri",
+    "Jaturaporn Watanakampolkij",
+    "Natthason Autthisin",
+    "Pruet Kalasuwan",
+    "Daris Samart"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ]
+  },
+  {
+   "id": "2612.42326",
+   "title": "Presentation of Skein Algebras",
+   "authors": [
+    "Luis Kim",
+    "Thang Le",
+    "Xiaoming Yu"
+   ],
+   "categories": [
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.42487",
+   "title": "Lattice Model Construction of 4+1D Interacting Fermionic Symmetry-Protected Topological Phases: Towards a Complete Classification",
+   "authors": [
+    "Xing-Yu Ren",
+    "Yu-An Chen",
+    "Qing-Rui Wang",
+    "Zheng-Cheng Gu"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.42609",
+   "title": "Dual symmetries in equivariant TMF and the symmetries of Gepner models",
+   "authors": [
+    "Hirosi Ooguri",
+    "Mayuko Yamashita"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.AT"
+   ]
+  },
+  {
+   "id": "2612.43078",
+   "title": "A Toda bracket for three-dimensional quantum cellular automata",
+   "authors": [
+    "Bowen Yang"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.str-el",
+    "math.AT",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.43127",
+   "title": "A supergroup series for knot complements II",
+   "authors": [
+    "John Chae"
+   ],
+   "categories": [
+    "math.GT",
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.43429",
+   "title": "Fermionic negativity dynamics after a quench from a crosscap thermal pure state",
+   "authors": [
+    "Hui-Huang Chen",
+    "Jun-Jie Cai"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech"
+   ]
+  },
+  {
+   "id": "2612.43641",
+   "title": "Centers, ideals, and graded extensions of modular lattice vertex algebras",
+   "authors": [
+    "Haihua Huang"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.44418",
+   "title": "Knot holders for braided open books",
+   "authors": [
+    "Sunghyuk Park"
+   ],
+   "categories": [
+    "math.GT",
+    "math.DS",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.44730",
+   "title": "Finite type invariants of exotic four spheres and string links",
+   "authors": [
+    "Zhenghan Wang"
+   ],
+   "categories": [
+    "math.GT",
+    "math.DG",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.44792",
+   "title": "Cyclic Algebras, cp-Rigidity and Davydov-Yetter Homology",
+   "authors": [
+    "Lukas Müller",
+    "Lukas Woike",
+    "Deniz Yeral"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.44793",
+   "title": "The isomorphism problem for odd-prime cyclic orbifolds of lattice vertex operator algebras",
+   "authors": [
+    "Takara Kondo"
+   ],
+   "categories": [
+    "math.QA",
+    "math.GR"
+   ]
+  },
+  {
+   "id": "2612.44798",
+   "title": "Generalized Lieb-Schultz-Mattis theorem in one-dimensional aperiodic systems",
+   "authors": [
+    "Peiyao Liu",
+    "Yixin Ma",
+    "Xiao-Qi Sun"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "math-ph",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.44830",
+   "title": "Vertex algebras of Higgsless Lagrangian SCFTs",
+   "authors": [
+    "Siqi Chen",
+    "Anirudh Deb"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.44915",
+   "title": "The equivalence of rationality and C2-cofiniteness for unitary vertex operator algebras",
+   "authors": [
+    "Chongying Dong",
+    "Li Ren",
+    "Feng Xu",
+    "Yiyi Zhu"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.45099",
+   "title": "Nonisomorphic hyperfinite subfactors with the same Jones index and $A_\\infty$ principal graphs",
+   "authors": [
+    "Dietmar Bisch",
+    "Remus Nicoara"
+   ],
+   "categories": [
+    "math.OA",
+    "math-ph",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.45162",
+   "title": "Reconstructing 2D CFT Spectra with the Iterative Modular Bootstrap",
+   "authors": [
+    "Zechuan Zheng"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech"
+   ]
+  }
+ ]
+}
