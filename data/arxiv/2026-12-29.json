@@ -251,6 +251,33 @@
     "hep-th",
     "cond-mat.stat-mech"
    ]
+  },
+  {
+   "id": "2612.45274",
+   "title": "Filling punctures in quantum Teichmüller theory",
+   "authors": [
+    "Corey Lunsford",
+    "Gus Schrader",
+    "Alexander Shapiro"
+   ],
+   "categories": [
+    "math.QA",
+    "math-ph",
+    "math.GT",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.45367",
+   "title": "Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory",
+   "authors": [
+    "Hyungrok Kim"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "math-ph"
+   ]
   }
  ]
 }
