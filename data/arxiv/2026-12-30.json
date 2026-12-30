@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-30",
+ "papers": [
+  {
+   "id": "2612.45538",
+   "title": "Generalized Wakimoto modules and opers: $\\mathfrak{sl}_2$",
+   "authors": [
+    "Andrea Raimondo"
+   ],
+   "categories": [
+    "math-ph",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.45644",
+   "title": "Tensor categories of prime Frobenius-Perron dimension",
+   "authors": [
+    "Pavel Etingof",
+    "Shlomo Gelaki",
+    "Dmitri Nikshych",
+    "Victor Ostrik"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.46059",
+   "title": "Crystalline symmetry fractionalization",
+   "authors": [
+    "Susmit Walve",
+    "Naren Manjunath",
+    "Avijit Maity",
+    "Vikram Tripathi"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.46273",
+   "title": "Fundamental limits on locality-preserving logical gates of quantum codes",
+   "authors": [
+    "Koki Ehara",
+    "Junichi Haruna"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "hep-lat",
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.46596",
+   "title": "The Haagerup center at central charge eight via conformal nets",
+   "authors": [
+    "Cédric Arhancet"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.46733",
+   "title": "Fusion categories of prime global dimension",
+   "authors": [
+    "Yue Meng",
+    "Andrew Schopieray",
+    "Zhiqiang Yu"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.46932",
+   "title": "Chiral central charge from modular flow",
+   "authors": [
+    "Nikita Sopenko"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.46981",
+   "title": "On Parameterized Families of Critical Lattice Systems",
+   "authors": [
+    "Shuhei Ohyama",
+    "Akira Furusaki"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.47014",
+   "title": "Higgsless Argyres-Douglas SCFTs and non-rational VOAs",
+   "authors": [
+    "Hongliang Jiang"
+   ],
+   "categories": [
+    "hep-th",
+    "math.QA"
+   ]
+  }
+ ]
+}
