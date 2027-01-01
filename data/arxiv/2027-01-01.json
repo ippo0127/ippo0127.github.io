@@ -1,0 +1,317 @@
+{
+ "date": "2027-01-01",
+ "papers": [
+  {
+   "id": "2612.49147",
+   "title": "The Full Diagonal Clifford Hierarchy for Any Prime-Dimensional Qudit from Cyclotomic Quantum Double Codes",
+   "authors": [
+    "Xiaochuan Cheng",
+    "Juven Wang",
+    "Haiqi Wu"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.49180",
+   "title": "Anomaly Bounds on Central Charge in Quantum Spin Chains",
+   "authors": [
+    "Ryohei Kobayashi",
+    "Maissam Barkeshli"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "math-ph",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.49182",
+   "title": "Categorical eigenstate thermalization",
+   "authors": [
+    "Kristan Jensen",
+    "Sridip Pal",
+    "Moshe Rozali"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.49203",
+   "title": "Symmetry operators from non-BPS branes and Freed-Witten anomalies",
+   "authors": [
+    "Oren Bergman",
+    "Diego Rodriguez-Gomez"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.49443",
+   "title": "Propagation of vacua and its generalizations as a Galois-type correspondence",
+   "authors": [
+    "Angela Gibney",
+    "Daniel Krashen"
+   ],
+   "categories": [
+    "math.QA",
+    "math.AG",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.49573",
+   "title": "On Zhu's Algebra and the Rationality of Vertex Operator Algebras",
+   "authors": [
+    "Angela Gibney",
+    "Daniel Krashen"
+   ],
+   "categories": [
+    "math.QA",
+    "math.CT",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.49653",
+   "title": "The Landscape of Rational Conformal Field Theories I: Bootstrapping Characters",
+   "authors": [
+    "Yu-Ping Wang",
+    "Yu-tin Huang",
+    "Sungjay Lee"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.49655",
+   "title": "The Landscape of Rational Conformal Field Theories II: Constructing VOAs",
+   "authors": [
+    "Yu-Ping Wang",
+    "Yu-tin Huang",
+    "Sungjay Lee"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.49939",
+   "title": "The Higman ideal as a Weil representation",
+   "authors": [
+    "Liang Chang",
+    "You Qi",
+    "Yilong Wang"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.50089",
+   "title": "Quantum higher Teichmüller invariants detect link complements",
+   "authors": [
+    "Zhe Sun",
+    "Zhihao Wang"
+   ],
+   "categories": [
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.50104",
+   "title": "Quantum higher Teichmüller invariants detect closed three-manifolds",
+   "authors": [
+    "Zhe Sun",
+    "Zhihao Wang"
+   ],
+   "categories": [
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.50636",
+   "title": "Proof of a shifted volume conjecture for cables of connected sums of figure-eight knots",
+   "authors": [
+    "Pratik Roy"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.50706",
+   "title": "Strong Universality of the Andersen-Kashaev TQFT",
+   "authors": [
+    "Jørgen Ellegaard Andersen",
+    "Konstantin Wernli"
+   ],
+   "categories": [
+    "quant-ph",
+    "math-ph",
+    "math.OA",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.50749",
+   "title": "How to Build a Commuting Projector Model",
+   "authors": [
+    "Toshinori P. Takama",
+    "Andrea Grigoletto",
+    "Kantaro Ohmori"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "math.CT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.50767",
+   "title": "Zhu's algebra and $C_2$-cofiniteness of vertex operator algebras",
+   "authors": [
+    "Chongying Dong",
+    "Xu Gao",
+    "Li Ren",
+    "Yiyi Zhu"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.50823",
+   "title": "Volume and phase of cable knots near a root of unity",
+   "authors": [
+    "Vishnu Jejjala"
+   ],
+   "categories": [
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.50846",
+   "title": "Deforming exact Kramers-Wannier duality in finite-range spin chains",
+   "authors": [
+    "Rintaro Masaoka",
+    "Weiguang Cao"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.50906",
+   "title": "Arbitrarily large primary gaps in generic bosonic chiral algebras",
+   "authors": [
+    "Zhe-fei Yu",
+    "Peng-Xiang Hao"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.50935",
+   "title": "Chiral primary growth and Virasoro symmetry in two dimensions",
+   "authors": [
+    "Peng-Xiang Hao",
+    "Zhe-fei Yu"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.51031",
+   "title": "Lieb-Schultz-Mattis Anomalies in Aperiodic Systems: Gauging Obstructions and Renormalization",
+   "authors": [
+    "Yixin Ma",
+    "Peiyao Liu",
+    "Xiao-Qi Sun"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "math-ph",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.51052",
+   "title": "Cauchy completeness and dualizability in higher category theory",
+   "authors": [
+    "David Reutter",
+    "Markus Zetto"
+   ],
+   "categories": [
+    "math.AT",
+    "math.CT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.51077",
+   "title": "Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids",
+   "authors": [
+    "Ya-Cheng Chang",
+    "Ruben Verresen",
+    "Ramanjit Sohal"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.51131",
+   "title": "On modular data of Lie type",
+   "authors": [
+    "Andrew Schopieray"
+   ],
+   "categories": [
+    "math.QA",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.51149",
+   "title": "Bootstrapping 2d unitary rational CFTs",
+   "authors": [
+    "Ning Su"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.51170",
+   "title": "Flux through a Möbius strip revisited: electrodynamics in non-orientable space(time)",
+   "authors": [
+    "Manuel Hohmann"
+   ],
+   "categories": [
+    "math-ph",
+    "hep-th",
+    "physics.class-ph"
+   ]
+  }
+ ]
+}
