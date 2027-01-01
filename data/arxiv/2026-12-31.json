@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-31",
+ "papers": [
+  {
+   "id": "2612.47300",
+   "title": "Magnetic Vortex Lines and Their Fractional Endpoints",
+   "authors": [
+    "Sven Harder",
+    "Adar Sharon"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.47302",
+   "title": "On t-continuation of quantum knot invariants",
+   "authors": [
+    "E. Lanina",
+    "A. Morozov"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.GT",
+    "math.MP"
+   ]
+  },
+  {
+   "id": "2612.47540",
+   "title": "Gapped boundaries of abelian anyon theories with no Lagrangian subgroup",
+   "authors": [
+    "Jeongwan Haah"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.47720",
+   "title": "Sub-structure in module categories of affine VOAs of types $A$, $C$, $B$ and $D$",
+   "authors": [
+    "Qirui Fang",
+    "Yu Teng",
+    "Yukun Xiao",
+    "Wen Zheng"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.48330",
+   "title": "Edge spins and the low-energy spectrum of open quantum spin chains",
+   "authors": [
+    "Stefan Teufel"
+   ],
+   "categories": [
+    "math-ph",
+    "cond-mat.other",
+    "math.MP",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.48339",
+   "title": "On Coulomb branches arising from surfaces of genus one",
+   "authors": [
+    "Dylan G. L. Allegretti",
+    "Hyun Kyu Kim",
+    "Peng Shan"
+   ],
+   "categories": [
+    "math.RT",
+    "hep-th",
+    "math.GT",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.48361",
+   "title": "Proof of connection between associators and 6j-symbols for $\\mathfrak{sl}_2$ Lie algebra",
+   "authors": [
+    "Elena Lanina",
+    "Artem Novokhatnii",
+    "Alexey Sleptsov",
+    "Radomir Stepanov"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.MP",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.48448",
+   "title": "Tensor categories of Frobenius-Perron dimension $pq$",
+   "authors": [
+    "Pavel Etingof",
+    "Dmitri Nikshych"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.48604",
+   "title": "Automorphisms of the fixed point vertex operator algebra $(V^\\natural)^{\\mathbb M}$",
+   "authors": [
+    "Zhiguang Cui",
+    "Chongying Dong",
+    "Binghui Li",
+    "Li Ren"
+   ],
+   "categories": [
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.48679",
+   "title": "Conformal Embeddings from the Magic Triangle at Negative Levels",
+   "authors": [
+    "Kimyeong Lee",
+    "Kaiwen Sun"
+   ],
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.MP",
+    "math.QA"
+   ]
+  },
+  {
+   "id": "2612.48683",
+   "title": "Higher-Form Fermionic Symmetry-Protected Topological Phases: Lattice Models, Complete Classification, and Stacking Rules",
+   "authors": [
+    "Weizhen Jia",
+    "Xing-Yu Ren",
+    "Hao-Ran Zhang",
+    "Shuo Yang",
+    "Qing-Rui Wang",
+    "Zheng-Cheng Gu"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "hep-th",
+    "math-ph",
+    "math.MP"
+   ]
+  },
+  {
+   "id": "2612.48863",
+   "title": "Module categories for vertex superalgebras with a large centre and generic semisimplicity",
+   "authors": [
+    "Thomas Creutzig",
+    "Andrea E. V. Ferrari",
+    "Aiden Suter"
+   ],
+   "categories": [
+    "math.QA",
+    "hep-th",
+    "math-ph",
+    "math.MP",
+    "math.RT"
+   ]
+  },
+  {
+   "id": "2612.49040",
+   "title": "Enhanced and Asymptotic Symmetries from Higher Gauging and Condensation Defects",
+   "authors": [
+    "Fabio Apruzzi",
+    "Danilo Bonaccorso",
+    "Nicola Dondi"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.49059",
+   "title": "Lieb-Schultz-Mattis-Oshikawa-Hastings anomalies in quasicrystalline quantum magnets",
+   "authors": [
+    "Yunchao Zhang"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.dis-nn",
+    "math-ph",
+    "math.MP",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.49072",
+   "title": "Existential Modular Bootstrap",
+   "authors": [
+    "Simeon Hellerman",
+    "Sage Xu"
+   ],
+   "categories": [
+    "hep-th"
+   ]
+  },
+  {
+   "id": "2612.49106",
+   "title": "Volume conjecture for the Reshetikhin-Turaev invariants of hyperbolic Dehn fillings of the figure-eight sister manifold",
+   "authors": [
+    "Qingtao Chen",
+    "Shengmao Zhu"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  },
+  {
+   "id": "2612.49127",
+   "title": "When Do Topological $\\mathbb Z_N$ CSS Codes Decompose into Toric Codes?",
+   "authors": [
+    "Hao Song"
+   ],
+   "categories": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "math-ph",
+    "math.MP"
+   ]
+  },
+  {
+   "id": "2612.49146",
+   "title": "Agentic exploration of topological quantum matter",
+   "authors": [
+    "Qicheng Tang",
+    "Liangdong Hu",
+    "Naixu Guo",
+    "Wei Zhu",
+    "Jiaqi Cai"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "math-ph",
+    "math.MP",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.49150",
+   "title": "On the asymptotic expansion of quantum invariants related to surgeries of Whitehead link III: the Reshetikhin-Turaev invariants at the root of unity exp(4 pi sqrt(-1)/r)",
+   "authors": [
+    "Qingtao Chen",
+    "Shengmao Zhu"
+   ],
+   "categories": [
+    "math.GT"
+   ]
+  }
+ ]
+}
